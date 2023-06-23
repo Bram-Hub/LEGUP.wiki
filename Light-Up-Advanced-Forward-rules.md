@@ -15,5 +15,5 @@ A 3 square that is diagonal from a 1 square must have 2 lightbulbs on the sides 
 A 2 square that is diagonal from a 0 square must have 2 lightbulbs on the sides away from the 1 
 
 
-<img width="127" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/6d2df197-2ae7-428c-9f51-fb390f1db0ef">
+<img width="128" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/e6097409-9c73-40df-ac14-6688ca740c3f">
 
