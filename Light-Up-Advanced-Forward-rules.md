@@ -7,7 +7,9 @@ A 2 and a 3 square that are in each other path, and whose ‘side paths’ are u
 Two 2 squares that have open ‘side paths’ must have a lightbulb on opposite ends 
 ### 1-3 Rule 
 A 3 square that is diagonal from a 1 square must have 2 lightbulbs on the sides away from the 1 
-<img width="124" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/e3574b34-e8ea-4697-95b9-2c5a8e6836e6">
+
+<img width="124" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/e1fdf8ef-2f9c-409e-b776-097e6bc2b409">
+
 
 ### 0-2 Rule
 A 2 square that is diagonal from a 0 square must have 2 lightbulbs on the sides away from the 1 
