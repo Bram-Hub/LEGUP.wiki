@@ -5,6 +5,12 @@ There is only 1 way to satisfy two number 3 squares that are a knight move away 
 A 2 and a 3 square that are in each other path, and whose ‘side paths’ are unblocked as well, must have a lightbulb on their opposite ends 
 ### 2-2 Rule
 Two 2 squares that have open ‘side paths’ must have a lightbulb on opposite ends 
+
+<img width="151" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/445289f6-2004-4385-bfd3-73ab1a4d3856">
+
+
+
+
 ### 1-3 Rule 
 A 3 square that is diagonal from a 1 square must have 2 lightbulbs on the sides away from the 1 
 
