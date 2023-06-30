@@ -6,7 +6,10 @@ A 2 and a 3 square that are in each other path, and whose ‘side paths’ are u
 ### 2-2 Rule
 Two 2 squares that have open ‘side paths’ must have a lightbulb on opposite ends 
 
-<img width="147" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/a983bfcb-9f6b-4cb8-af15-19cccbbc529a">
+
+
+<img width="145" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/936b4aa5-9fe8-4077-85f0-a6e890ebbc13">
+
 
 
 
