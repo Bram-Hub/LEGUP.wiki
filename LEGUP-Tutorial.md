@@ -1,3 +1,6 @@
+After running the `Legup.jar` file, 
+<img width="335" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/61c0a410-54ed-4e70-90bd-2ac6eb14e4f5">
+
 LEGUP has multiple puzzles. Each puzzle has its own set of rules, but they all share common elements to make defining or interpreting a new puzzle fairly straightforward.
 
 ### Common Definitions
