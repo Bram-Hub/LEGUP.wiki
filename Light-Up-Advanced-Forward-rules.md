@@ -4,6 +4,10 @@ There is only 1 way to satisfy two number 3 squares that are a knight move away 
 
 
 
+
+
+
+
 <img width="180" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/232b2795-8229-48d6-9592-832aa953aa7a">
 
 
