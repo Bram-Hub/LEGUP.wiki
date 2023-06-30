@@ -1,6 +1,15 @@
 # Light Up Advanced rules/Strategies (Tutorial WIP)
 ### 3-Knight Rule 
 There is only 1 way to satisfy two number 3 squares that are a knight move away from each other
+
+
+
+<img width="180" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/117249183/232b2795-8229-48d6-9592-832aa953aa7a">
+
+
+
+
+
 ### 2-3 Rule 
 A 2 and a 3 square that are in each other path, and whose ‘side paths’ are unblocked as well, must have a lightbulb on their opposite ends 
 
