@@ -5,7 +5,7 @@ a simple puzzle game played on a rectangular grid.
 
 *Note.* All project files can be found in the [tutorial repository](https://github.com/armendbm/Legup/tree/master/src/main/java/edu/rpi/legup/puzzle/nurikabe).
 
-**Table of Contents:**
+###Table of Contents
 - [Organization and Classes](#organization-and-classes)
 - [Adding Rules](#adding-rules)
   - [Case Rule(s)](#case-rules)
