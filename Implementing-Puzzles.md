@@ -8,6 +8,7 @@ a simple puzzle game played on a rectangular grid.
 ### Table of Contents
 - [Organization and Classes](#organization-and-classes)
 - [Adding Rules](#adding-rules)
+  - [Contradiction Rule(s)](#contradiction-rules)
   - [Case Rule(s)](#case-rules)
   - [Basic Rule(s)](#basic-rules)
 - [GUI](#gui)
