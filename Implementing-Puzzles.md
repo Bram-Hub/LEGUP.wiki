@@ -12,7 +12,6 @@ a simple puzzle game played on a rectangular grid.
   - [Basic Rule(s)](#basic-rules)
 - [GUI](#gui)
 - [Puzzle Files, Importing, and Exporting](#puzzle-files-importing-and-exporting)
-- [General Tips and Tricks](#general-tips-and-tricks)
 - [Next Steps](#next-steps)
 
 ## Organization and Classes
