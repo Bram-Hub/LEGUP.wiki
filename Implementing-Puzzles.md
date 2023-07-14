@@ -5,14 +5,14 @@ a simple puzzle game played on a rectangular grid.
 
 *Note.* All project files can be found in the [tutorial repository](https://github.com/armendbm/Legup/tree/master/src/main/java/edu/rpi/legup/puzzle/nurikabe).
 
-[Organization and Classes](#organization-and-classes)
-[Adding Rules](#adding-rules)
-- [Case Rule(s)](#case-rules)
-- [Basic Rule(s)](#basic-rules)
-[GUI](#gui)
-[Puzzle Files, Importing, and Exporting](#puzzle-files-importing-and-exporting)
-[General Tips and Tricks](#general-tips-and-tricks)
-[Next Steps](#next-steps)
+- [Organization and Classes](#organization-and-classes)
+- [Adding Rules](#adding-rules)
+  - [Case Rule(s)](#case-rules)
+  - [Basic Rule(s)](#basic-rules)
+- [GUI](#gui)
+- [Puzzle Files, Importing, and Exporting](#puzzle-files-importing-and-exporting)
+- [General Tips and Tricks](#general-tips-and-tricks)
+- [Next Steps](#next-steps)
 
 ## Organization and Classes
 We begin by creating a new directory under `src/main/java/edu/rpi/legup/puzzle` called `nurikabe`.
