@@ -1,3 +1,5 @@
+As an end user, your objective after opening a solvable puzzle board is to logically prove your solving of the board.
+
 ### Common Definitions
 
  - **Grid:** A coordinate plane where each coordinate consists of a single cell.
@@ -41,6 +43,14 @@ For this example we use a Light Up puzzle. Light Up Rules: [https://github.com/B
 
 <img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/c94b81ad-d50a-42d6-a544-9e5f8cd1bc48">
 
-# Board Solver Window Description
-## d
+# "Solve Board" Window Description
 
+In the Rules section of the window, there are two kinds of rules that must be used to justify each individual step made to advance the solving of the board: direct rules and case rules. Another kind of rule is a contradiction rule, which lets you rule out a case. You may select one of these in the Rules section to find each category's rules, and you may search for them if you wish by selecting Search Rules.
+
+The first thing you will do is make a move on the board by clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently being selected. Choose a rule that can justify all of these changes, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move.
+
+Note: 
+* Hovering over an arrow in the proof tree with your cursor shows - next to your cursor - the image corresponding to the rule you justified that move with. It also outlines in red the cells in the board which were changed that step.
+* Hovering over a circle reveals the instance of the board that it represents, in the board window.
+
+d
