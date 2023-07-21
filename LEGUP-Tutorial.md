@@ -1,3 +1,5 @@
+### Common Definitions
+
  - **Grid:** A coordinate plane where each coordinate consists of a single cell.
  - **Cell:** An element in a grid (usually in the form of a square).
    * A cell is unknown if its content is unknown.
@@ -34,5 +36,3 @@ and then open the folder of what grid size for your chosen puzzle you desire to 
 
 
 Then select a puzzle and press Open to begin solving it. Note that depending on the puzzle, as well as the specific instance of the grid for that puzzle (each exact file opened), certain functionalities may be in development and thus not fully complete.
-
-### Common Definitions
