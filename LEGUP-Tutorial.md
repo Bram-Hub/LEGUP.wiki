@@ -45,12 +45,25 @@ For this example we use a Light Up puzzle. Light Up Rules: [https://github.com/B
 
 # "Solve Board" Window Description
 
-In the Rules section of the window, there are two kinds of rules that must be used to justify each individual step made to advance the solving of the board: direct rules and case rules. Another kind of rule is a contradiction rule, which lets you rule out a case. You may select one of these in the Rules section to find each category's rules, and you may search for them if you wish by selecting Search Rules.
+In the Rules section of the window, there are two kinds of rules that must be used to justify each individual step made to advance the solving of the board: direct rules and case rules. Another kind of rule is a contradiction rule, which lets you rule out a case. You may select one of these in the Rules section to find each category's rules, and you may search for them if you wish by selecting Search Rules. You may also hover over one of them with your cursor, see a tiny popup of a description of the rule appear near your cursor.
 
-The first thing you will do is make a move on the board by clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently being selected. Choose a rule that can justify all of these changes, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move.
+## Create tree element
+
+The first thing you will do is make a move on the board by right-clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently selected. Choose a rule that can justify all of these changes made since the last board state, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move. Ex:
+
+<img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/b9ca9f94-aa6c-4f10-acb2-eacd8713ce68">
 
 Note: 
 * Hovering over an arrow in the proof tree with your cursor shows - next to your cursor - the image corresponding to the rule you justified that move with. It also outlines in red the cells in the board which were changed that step.
 * Hovering over a circle reveals the instance of the board that it represents, in the board window.
 
-d
+## Remove tree element
+
+To remove a circle (board instance) or a step (arrow), have it selected by left clicking on it, and then press the `-` button in the proof tree section of the window.
+
+## Merge tree element
+
+To combine 2 or more identical board states that appear on the proof tree, select them all by holding Ctrl while clicking on them. Then press the 
+<img width="30" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/698c636a-0572-4094-aff7-89b17830bcb4"> button to branch them both out to 1 new single board state.
+
+Check 
