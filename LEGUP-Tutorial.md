@@ -36,3 +36,8 @@ and then open the folder of what grid size for your chosen puzzle you desire to 
 
 
 Then select a puzzle and press Open to begin solving it. Note that depending on the puzzle, as well as the specific instance of the grid for that puzzle (each exact file opened), certain functionalities may be in development and thus not fully complete.
+
+For this example we use a LIGHTUP puzzle.
+
+<img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/c49ddd67-3e96-433e-b227-005250ac9d42">
+
