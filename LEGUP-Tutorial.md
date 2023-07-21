@@ -6,7 +6,18 @@ click Solve Puzzle. In the file navigation popup window, navigate to the differe
 
 <img width="443" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/3f741e06-b95a-4800-9ccb-18d93d645817">
 
-LEGUP has multiple puzzles. Each puzzle has its own set of rules, but they all share common elements to make defining or interpreting a new puzzle fairly straightforward. Open one of the folder of which puzzle you desire to open
+LEGUP has multiple puzzles. Each puzzle has its own set of rules, but they all share common elements to make defining or interpreting a new puzzle fairly straightforward. Open the folder of what puzzle you desire to solve, 
+
+<img width="444" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/80e04850-c117-462a-9f98-30c45919820d">
+
+and then open the folder of what grid size for your chosen puzzle you desire to solve. 
+
+<img width="445" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/8ce7c295-4ef3-4e9b-a333-4337a6b3c93a">
+
+
+Then select a puzzle and press Open to begin solving it. Note that depending on the puzzle, as well as the specific instance of the grid for that puzzle (each exact file opened), certain functionalities may be in development and thus not fully complete.
+
+Note that depending on the puzzle, as well as the specific board grid instance of the puzzle, certain functionalities may be in development and thus not fully complete.
 
 ### Common Definitions
  - **Grid:** A coordinate plane where each coordinate consists of a single cell.
