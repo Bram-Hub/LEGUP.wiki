@@ -49,6 +49,8 @@ Navigate to `bin/main/edu/rpi/legup/legup/config` and change the corresponding `
 ```
 `qualifiedClassName` is the name of the class of the puzzle, `fileType` is the file format of the puzzle file, and `fileCreationDisabled` specifies whether or not you want to disable file creation for the puzzle. `fileType` should, for the most part, always be `.xml`.
 
+**IMPORTANT:** the above changes must also be made to `src/main/resources/edu/rpi/legup/legup/config`
+
 ## Specifying Valid Board Dimensions
 In the `Puzzle` class (found at `src/main/java/edu/rpi/legup/model/Puzzle.java`), we find the following method:
 
