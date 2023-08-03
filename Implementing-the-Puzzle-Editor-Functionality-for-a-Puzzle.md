@@ -421,30 +421,30 @@ public class NurikabeCell extends GridCell<Integer> {
 ```
 
 ## Implementing the Ability to Save Files
-The `PuzzleExporter` class made for the puzzle (assuming the [Guide to Implementing Puzzles](wiki/Implementing-Puzzles) tutorial has been followed) will take care of most of the work in saving puzzles. However, it was assumed that a tree for the proof would exist. This is not the case for the puzzle editor. Instead, the board should be retrieved via the `BoardView`. For example, this
+The `PuzzleExporter` class made for the puzzle (assuming the [Guide to Implementing Puzzles](Implementing-Puzzles) tutorial has been followed) will take care of most of the work in saving puzzles. However, it was assumed that a tree for the proof would exist. This is not the case for the puzzle editor. Instead, the board should be retrieved via the `BoardView`. For example, this
 
 ```java
 @Override
-    protected org.w3c.dom.Element createBoardElement(Document newDocument) {
-        NurikabeBoard board = (NurikabeBoard) puzzle.getTree().getRootNode().getBoard();
+protected org.w3c.dom.Element createBoardElement(Document newDocument) {
+    NurikabeBoard board = (NurikabeBoard) puzzle.getTree().getRootNode().getBoard();
 
-        ...
+    ...
 ```
 
 should become this
 
 ```java
 @Override
-    protected org.w3c.dom.Element createBoardElement(Document newDocument) {
-        NurikabeBoard board;
-        if (puzzle.getTree() != null) {
-            board = (NurikabeBoard) puzzle.getTree().getRootNode().getBoard();
-        }
-        else {
-            board = (NurikabeBoard) puzzle.getBoardView().getBoard();
-        }
+protected org.w3c.dom.Element createBoardElement(Document newDocument) {
+    NurikabeBoard board;
+    if (puzzle.getTree() != null) {
+        board = (NurikabeBoard) puzzle.getTree().getRootNode().getBoard();
+    }
+    else {
+        board = (NurikabeBoard) puzzle.getBoardView().getBoard();
+    }
 
-        ...
+    ...
 ```
 
 
