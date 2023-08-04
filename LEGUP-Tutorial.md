@@ -65,6 +65,7 @@ After selecting the node you will progress from, go to the Rules section of the 
 * Case Rules let you split up your node into multiple newly branched valid nodes, to reflect multiple possibilities that are available on the board.
 * Direct Rules let you convert your current node from its current form to just one new form, to reflect changes to the board that must happen given the state it is in.
 * Contradiction Rules let you bring a node to a dead end, representing a board state that progressed to the point of a contradiction, which would therefore be eliminated from the Proof Tree's valid branches (this looks like a node pointing to a red 'X').
+
 Left click on one.
 
 
