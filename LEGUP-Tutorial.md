@@ -49,6 +49,11 @@ In the Rules section of the window, there are two kinds of rules that must be us
 
 ## Create tree element
 
+Before branching off from your initial board state you always want to ensure you have the board state you wish to branch from selected. After clicking on any starting node in the Proof Tree (initially there will only be one), when the node turns blue, it means you have selected it.
+_NOTE: You may select multiple by holding Ctrl while clicking._
+
+
+
 The first thing you will do is make a move on the board by right-clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently selected. Choose a rule that can justify all of these changes made since the last board state, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move. Ex:
 
 <img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/b9ca9f94-aa6c-4f10-acb2-eacd8713ce68">
