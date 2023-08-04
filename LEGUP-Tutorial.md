@@ -43,16 +43,21 @@ For this example we use a Light Up puzzle. Light Up Rules: [https://github.com/B
 
 <img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/c94b81ad-d50a-42d6-a544-9e5f8cd1bc48">
 
-# "Solve Board" Window Description
+# Solving the Board
 
 In the Rules section of the window, there are two kinds of rules that must be used to justify each individual step made to advance the solving of the board: direct rules and case rules. Another kind of rule is a contradiction rule, which lets you rule out a case. You may select one of these in the Rules section to find each category's rules, and you may search for them if you wish by selecting Search Rules. You may also hover over one of them with your cursor, see a tiny popup of a description of the rule appear near your cursor.
 
 ## Create tree element
 
-Before branching off from your initial board state you always want to ensure you have the board state you wish to branch from selected. After clicking on any starting node in the Proof Tree (initially there will only be one), when the node turns blue, it means you have selected it.
+Tutorial on how to progress your proof tree:
+
+### Select starting node (board state)
+
+First you always want to ensure you have selected the board state you wish to progress from- to either branch from, merge, or bring to a dead end via contradiction. After clicking on any node you wish to start with in the Proof Tree (initially there will only be one, representing the initial board state), when the node turns blue, it means you have selected it.
+
 _NOTE: You may select multiple by holding Ctrl while clicking._
 
-
+_NOTE: The state of the board in the top-right section of the program will change as you click on different nodes to reflect their different board state representations.
 
 The first thing you will do is make a move on the board by right-clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently selected. Choose a rule that can justify all of these changes made since the last board state, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move. Ex:
 
