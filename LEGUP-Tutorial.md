@@ -64,9 +64,17 @@ _NOTE: The state of the board in the top-right section of the program will chang
 After selecting the node you will progress from, go to the Rules section of the window and find a rule that can be applied given the node's current board state. 
 * Case Rules let you split up your node into multiple newly branched valid nodes, to reflect multiple possibilities that are available on the board.
 * Direct Rules let you convert your current node from its current form to just one new form, to reflect changes to the board that must happen given the state it is in.
-* Contradiction Rules let you bring a node to a dead end, representing a board state that progressed to the point of a contradiction, which would therefore be eliminated from the Proof Tree's valid branches (this looks like a node pointing to a red 'X').
+* Contradiction Rules let you bring a node to a dead end, representing a board state that progressed to the point of a contradiction, which would therefore be eliminated from the Proof Tree's valid branches. After this rule is applied properly, you would see the node in question turn red in the Proof Tree and also point with a green arrow to a red 'X'.
 
 Left click on one.
+
+### Choose cell to apply rule to
+
+Then left click on the numbered cell which you wish to apply the rule to in the 'Board' section in the top-right. (Selecting just the node you're applying it to is not enough- since LightUp's rules all have to do with its numbered cells, it's mandatory to specify which numbered cell of your selected node's board state you wish to apply the rule too.)
+
+### After creating this transition...
+
+If you applied your rule on a numbered cell which doesn't have a logical reason to have that rule applied, you will see a red arrow branch off from the selected node into a red 'X', symbolizing a failure to branch off a new valid node from your current node.
 
 
 The first thing you will do is make a move on the board by right-clicking on tiles to change them accordingly. After changing at least one tile, you will see an arrow branch out from the circle that was there in the proof tree, your initial board state. This arrow will be highlighted, to show it is currently selected. Choose a rule that can justify all of these changes made since the last board state, and click on that rule. Ideally, in the Proof Tree, you will see a new circle form on the tip of the arrow, indicating your new board state, and the arrow will have turned green to indicate a justified move. Ex:
