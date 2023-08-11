@@ -40,4 +40,4 @@
 [Tree_Tent_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Tree-Tent-Rules
 [Skyscrapers_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Skyscrapers-Rules
 [Short-Truth-Table_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules
-[Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill-A-Pix-Rules
+[Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill%E2%80%90A%E2%80%90Pix-Rules
