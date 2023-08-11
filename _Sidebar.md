@@ -19,7 +19,7 @@
         * [Tree Tent Tutorial][Tree_Tent_tutorial]
         * [Skyscrapers Tutorial][Skyscrapers_tutorial]
         * [Short Truth Table Tutorial][Short-Truth-Table_tutorial]
-        * [Fill-A-Pix][Fill-A-Pix_tutorial]
+        * [Fill-A-Pix Tutorial][Fill-A-Pix_tutorial]
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
@@ -40,4 +40,4 @@
 [Tree_Tent_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Tree-Tent-Rules
 [Skyscrapers_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Skyscrapers-Rules
 [Short-Truth-Table_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules
-[Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Fill-A-Pix-Rules
+[Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill-A-Pix-Rules
