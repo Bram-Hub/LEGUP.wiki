@@ -4,7 +4,7 @@
 
 ### Step 1: Fill all cells that are explicitly forced black
 
-This includes filling all cells around a 9, all cells around a 6 on a side, and all cells around a 4 in the corner.
+During the first moves, this includes filling all cells around a 9, all cells around a 6 on a side, and all cells around a 4 in the corner. For later moves, this includes any cell that is forced black because of the clue(s) surrounding it.
 
 This
 
