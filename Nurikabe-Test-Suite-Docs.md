@@ -48,7 +48,7 @@ Test Case 5 - False Black Between Regions:
 WBW  
 XXX  
 
-*Checks that the rule does not erroneously detect black between regions at (1,1)
+* Checks that the rule does not erroneously detect black between regions at (1,1)
 
 ### Black Bottle Neck - NURI-BASC-0002
 
@@ -265,13 +265,21 @@ XXXX
 
 * Checks if the rule correctly detects a black square in the middle of the board
 
-Test Case 2 - Corner Black Square:
-XXXX
-XXXX
-XXBB
-XXBB
+Test Case 2 - Corner Black Square:  
+XXXX  
+XXXX  
+XXBB  
+XXBB  
 
 * Checks if the rule correctly detects a black square in the corner of the board
+
+Test Case 3 - False Black Square:  
+XXXX  
+XBBX  
+XBXX  
+XXXX  
+
+* Checks that the rule does not erroneously detect a contradiction
 
 ### Unreachable White Cell - NURI-CONT-0002
 
@@ -306,6 +314,13 @@ WBW
 XWB  
 
 * Checks if the rule correctly detects diagonally connected isolated black squares at (0,0) (1,1) and (2,2)
+
+Test Case 3 - False Isolate Black:  
+BXB  
+XXX  
+XXX  
+
+* Checks that the rule does not erroneously detect a contradiction
 
 ### Multiple Numbers - NURI-CONT-0004
 
@@ -342,10 +357,18 @@ XBX
 
 * Checks if the rule correctly detects a white region at (1,1) surrounded by black
 
-Test Case 2 - No Number Reachable:  
+Test Case 2 - All Cells Reachable:  
 WB7  
 XBX  
 XWX  
+
+* Checks if the rule correctly detects no contradiction in the board
+
+Test Case 3 - False No Number:  
+XBBX  
+BWXB  
+BX3B  
+XBBX  
 
 * Checks if the rule correctly detects no contradiction in the board
 
@@ -364,6 +387,15 @@ W4W
 BBB  
 
 * Checks if the rule correcly detects a region with insifficient space
+
+Test Case 3 - False Too Few Spaces:  
+XBXXX  
+B2BXX  
+BWBX4  
+XBXXX  
+XXXXX  
+
+* Checks if the rule correctly detects no contradiction in the board
 
 ### Too Many Spaces - NURI-CONT-0007
 
