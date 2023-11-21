@@ -43,6 +43,12 @@ X5X
 
 * Checks if the rule correctly detects black between regions, when the regions are vertically opposite
 
+Test Case 5 - False Black Between Regions:  
+5WW  
+WBW  
+XXX  
+
+*Checks that the rule does not erroneously detect black between regions at (1,1)
 
 ### Black Bottle Neck - NURI-BASC-0002
 
@@ -76,6 +82,13 @@ BBX
 
 * Checks if the rule correctly detects a corner black at (2,0)
 
+Test Case 2 - False Corner Black:  
+BXB  
+B2X  
+BXX  
+
+* Checks that the rule does not erroneously detect a valid application of the rule at (2,0)
+
 ### Fillin Black - NURI-BASC-0004
 
 Test Case 1 - Unknown Surround Black:  
@@ -99,6 +112,13 @@ XBB
 
 * Checks if the rule correctly detects a black fillin in the corner at (2,2)
 
+Test Case 4 - False Fillin Black:  
+XBX  
+BBX  
+XB2  
+
+* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
+
 ### Fillin White - NURI-BASC-0005
 
 Test Case 1 - Unknown Surround White:  
@@ -121,6 +141,13 @@ XBW
 XWW  
 
 * Checks if the rule correctly detects a white fillin in the corner at (2,2)
+
+Test Case 4 - False Fillin White:  
+2WX  
+WWW  
+XXX  
+
+* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
 
 ### Prevent Black Square - NURI-BASC-0006
 
@@ -148,6 +175,13 @@ BB
 
 * Checks if the rule correctly detects a prevented black square, with white inserted at (1,0)
 
+Test Case 5 - False Black Square:  
+BBX  
+WXX  
+XXX  
+
+* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
+
 ### Surround Region - NURI-BASC-0007
 
 Test Case 1 - Surround Region Black:  
@@ -163,6 +197,13 @@ BXX
 XXX
 
 * Checks if the white cell in the corner at (0,0) is entirely surrounded by black 
+
+Test Case 3 - False Surround Region:  
+XXX  
+XWX  
+XXX  
+
+* Checks that the rule does erroneously detect a valid application of the rule
 
 ### Cannot Reach Cell - NURI-BASC-0008
 
@@ -204,6 +245,13 @@ XXXXXXXXXX
 WXXXXXXXXX  
 
 * Checks if the rule correctly detects that there is no bottle neck at (0,0)
+
+Test Case 3 - Secondary False Bottle Neck:  
+XBX  
+X2W  
+XBX  
+
+* Checks that the rule does not erroneously detect a valid application of the rule at (2,1)
 
 # Contradiction Rule Tests
 
