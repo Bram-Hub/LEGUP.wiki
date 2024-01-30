@@ -14,16 +14,19 @@ These are the puzzles that are fully functioning. If you are new to LEGUP and wa
 ### Actively In Development
 These are the puzzles that are midway through development. They are at various points in the development process.
 
-#### Just started development
+### Just started development
 We do not recommend using these puzzles to get acquainted with the software, as they have major functionality that has not been implemented yet.
 * Battleship
 
 ### Mid-way through development
 While you can use these puzzles to get acquainted with the software, expect there to be bugs (documenting these bugs would be greatly appreciated).
-* Fillapix
 * Hey Awake
 * Masyu
 * Sudoku
+
+### Mostly through development
+These puzzles are mostly done and are only missing a test suite. You can use these puzzles to get acquainted with the software, and you may come across a few bugs (documenting these bugs would be greatly appreciated).
+* Fillapix
 
 ## Where exactly is the code?
 Most likely, the path for the code you are looking for from the repository root is located in `src/main/java/edu/rpi/legup`. 
