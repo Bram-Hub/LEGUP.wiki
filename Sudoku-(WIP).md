@@ -1,0 +1,1 @@
+No Solution for Cell -> No Number for Cell
