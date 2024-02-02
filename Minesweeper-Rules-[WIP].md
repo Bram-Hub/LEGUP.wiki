@@ -61,7 +61,7 @@ If the number of remaining bombs around a flag are covered by another flag, fill
 
 ### Difference of Three
 
-[![J0JRRRI.md.jpg](https://iili.io/J0JRRRI.md.jpg)](https://freeimage.host/i/J0JRRRI)
+[![J0JtU3N.jpg](https://iili.io/J0JtU3N.jpg)](https://freeimage.host/i/J0JtU3N)
 
 If the numbers of two adjacent cells (sharing an edge, not a vertex) have a difference of three, fill the outside of the lower flag with non-bombs and the outside of the higher flag with bombs.
 
