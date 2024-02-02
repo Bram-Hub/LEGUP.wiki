@@ -33,13 +33,9 @@ Every region, row, and column in a Star Battle puzzle must satisfy the puzzle nu
 
 The puzzle number isn't satisfied in a specific row/column/region and there is no possible way to satisfy it(Rule #2).
 
-### Clashing Orbit/Adjacent Stars
+### Clashing Orbit
 
 There are multiple stars directly adjacent to each other(Rule #3).
-
-### Gridlocked
-
-Placing a star prevents another star from being placed in a row/column/region to satisfy the puzzle number(Derivation of rules #2 and #3).
 
 ## Direct Rules
 
@@ -50,6 +46,10 @@ The remaining unknown space around a known star must be a black space.
 ### Region Has Entire Row/Column
 
 If a region contains an entire row/column, the puzzle number of stars must lie in that row/column, and the rest of the region is empty, no matter the number of stars.
+
+### Gridlocked
+
+Placing a star prevents another star from being placed in a row/column/region to satisfy the puzzle number(Derivation of rules #2 and #3).
 
 ### Blackout
 
