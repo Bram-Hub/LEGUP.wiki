@@ -44,7 +44,10 @@ If a row or column has the needed number of mercury tiles, the other remaining s
 ### Finish with mercury
 _Derived from rules 1 and 2_  
 If in one row or column, all the other tiles are blocked, and if the remaining unassigned tiles matches the number of the mercury tiles assigned outside of the grid, then all the remaining unassigned tiles need to be filled out with mercury.
-### Finalize column or row
+### Minimum fill
 _Derived from rules 2 and 3_  
-If there is only one remaining thermometer in a row/column that can be filled out and the row/column needs more mercury tiles, then the head of that thermometer must be filled out. 
+If every other tile in a row or column besides the tiles in one thermometer being filled would not satisfy a row or column then the remaining thermometer must be filled at least the remaining amount.
+### Thermometer too large
+_Derived from rule 2_
+If a thermometer has more unassigned tiles then needed to satisfy a row or column the additional tiles can be blocked off.
 
