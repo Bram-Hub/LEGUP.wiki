@@ -65,3 +65,8 @@ If the number of remaining bombs around a flag are covered by another flag, fill
 
 If the numbers of two adjacent cells (sharing an edge, not a vertex) have a difference of three, fill the outside of the lower flag with non-bombs and the outside of the higher flag with bombs.
 
+### 1-2-1 Rule
+
+[![J13642a.jpg](https://iili.io/J13642a.jpg)](https://freeimage.host/i/J13642a)
+
+If there are three flags in a line with numbers 1, 2, and 1 respectively, then fill the outside and middle columns with non-bombs.
