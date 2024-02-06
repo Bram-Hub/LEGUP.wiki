@@ -1,9 +1,9 @@
 # Game Overview:
-Star battle is a puzzle with unfilled squares show in white. The goal is to match the specified number of stars in each row, column, and region.
+Star battle is a puzzle with unfilled squares shown in white and the grid divided into several irregular regions. The goal is to match the specified number of stars in each row, column, and region of the grid.
 
 Clicking on a white space places a star.
 Clicking on a star space changes it to a black space, denoting an empty space/where a star cannot be.
-Clicking on a black space changes it to white.
+Clicking on a black space changes it to a white unfilled space.
 
 ### Definitions specific to Star Battle
 Puzzle number: the number of stars to be placed in each column, row and region, and satisfying it means you have placed the correct number of stars.
