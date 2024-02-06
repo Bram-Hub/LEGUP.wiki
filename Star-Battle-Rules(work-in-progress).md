@@ -13,7 +13,7 @@ Puzzle number: the number of stars to be placed in each column, row and region, 
 
 1) Blank spaces have to be a star or an empty space
 2) A row/column/region must satisfy the puzzle number
-3) Two stars may not touch each other (vertically, horizontally, or diagonally)
+3) Two stars may not touch each other (be directly adjacent vertically, horizontally, or diagonally)
 
 # LEGUP Proof Rules
 
@@ -21,27 +21,31 @@ Puzzle number: the number of stars to be placed in each column, row and region, 
 
 ### Star or Empty
 
-Every space in the final solution to any Star Battle puzzle must have a star or be a black space(Rule #1).
+Create a branch where a specific square is a black empty square in one branch and has a star in the other (Rule #1).
 
 ### Satisfy Number
 
-Every region, row, and column in a Star Battle puzzle must satisfy the puzzle number(Rule #2).
+Create a branch for each possible combination of stars for a specific row, column, or region (Rule #2). If there are too many options, this rule cannot be applied.
 
 ## Contradiction Rules
 
-### Too Many/Few Stars
+### Too Many Stars
 
-The puzzle number isn't satisfied in a specific row/column/region and there is no possible way to satisfy it(Rule #2).
+A specific row/column/region has more stars than the puzzle number (Rule #2).
+
+### Too Few Stars
+
+A specific row/column/region has fewer stars than the puzzle number and there are not enough empty spaces to make up the difference (Rule #2).
 
 ### Clashing Orbit
 
-There are multiple stars directly adjacent to each other(Rule #3).
+There are multiple stars directly adjacent to each other (Rule #3).
 
 ## Direct Rules
 
 ### Surround Star
 
-The remaining unknown space around a known star must be a black space.
+The remaining unknown space around a known star must be a black space. (Rule #3)
 
 ### Region Has Entire Row/Column
 
