@@ -29,7 +29,7 @@ Cannot have the filled tiles in one row or column exceed the assigned number out
 ### Too few mercury tiles
 _Derived from rule 2_  
 Cannot have less filled tiles in one row or column than the assigned number outside the grid.
-### Mercury in body
+### Discontinuous mercury
 _Derived from rule 3_  
 The thermometer cannot have mercury in a body tile while a previous tile is blocked.
 
