@@ -99,14 +99,7 @@ The puzzle editor allows for the creation of new puzzles or editing previously c
  - **Grid:** A coordinate plane where each coordinate consists of a single cell.
  - **Cell:** An element in a grid (usually in the form of a square).
    * A cell is unknown if its content is unknown.
-   * A cell is adjacent to another cell if they are orthogonally adjacent (orthogonal directions consist of left, right, up, and down).
-   * A cell adjoins another cell if they are either orthogonally or diagonally adjacent.
  - **Content:** The content or data inside a single cell.
- - **Adjacency Path:** A path of cells that are adjacent to each other.
-   * i.e. A sequence of cells where any two successive cells in the sequence are adjacent to each other.
- - **Adjacency Region:** A set of cells that are all adjacent to each other.
-   * i.e. For any two cells of the set there is an adjacency path from one to the other.
- - **Dimensions:** The size of the board, formatted as rows * columns.
 
 ### Available Puzzles
  - [Nurikabe](https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules)
@@ -115,7 +108,7 @@ The puzzle editor allows for the creation of new puzzles or editing previously c
  - [Skyscrapers](https://github.com/Bram-Hub/Legup/wiki/Skyscrapers-Rules)
  - [Short Truth Table](https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules)
 
-### Creating a new Puzzle
+## Creating a new Puzzle
 
 After running the `Legup.jar` file,
 
@@ -127,18 +120,18 @@ click Create Puzzle. The popup window will differ based on whether the puzzle ac
 
 <img width="452" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/731844ad-bd58-45c5-a117-337df678502a">
 
-Some puzzles may have restrictions on the size of the board created. For example, when creating nurikabe puzzles, the number of rows and columns must both be greater than 1.
+Some puzzles may have restrictions on the size of the board created. For example, when creating nurikabe puzzles, the number of rows and columns must both be greater than 1. Check the rules of the type of puzzle you want to create.
 
-Once valid dimensions are given, an empty board is created. In this example, we will create a new Nurikabe puzzle of size 3 by 4. Nurikabe puzzle Rules: 
-[https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules](https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules)
+
+Once valid dimensions are given, an empty board is created. In the image below, a Nurikabe puzzle with 3 rows and 4 columns is created.
 
 <img width="800" alt="Puzzle Editor with Empty Nurikabe Board" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/e13d40d3-fb2c-4879-aa47-474d580c2b4c">
 
-To start adding rules, skip to the Adding Rules section.
+To start adding rules, skip ahead to the Adding Rules section.
 
 ## Editing an existing Puzzle
 
-Click Edit Puzzle and select the premade puzzle file to edit. There are several pre-created puzzles in the LEGUP directory. Unless the local path was changed, they can be found in `C:\Users\your_username\Documents\GitHub\LEGUP\puzzles files`. 
+Click Edit Puzzle and select the premade puzzle file to edit. There are several pre-created puzzles in the LEGUP directory. Unless the local path was changed, they can be found in `C:\Users\your_username\Documents\GitHub\LEGUP\puzzles files`. Or, you can continue to edit a puzzle that you have recently created.
 
 <img width="443" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/3f741e06-b95a-4800-9ccb-18d93d645817">
 
