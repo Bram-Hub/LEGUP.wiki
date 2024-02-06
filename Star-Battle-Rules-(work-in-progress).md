@@ -49,11 +49,7 @@ The remaining unknown space around a known star must be a black space. (Rule #3)
 
 ### Region Has Entire Row/Column
 
-If a region contains an entire row/column, the puzzle number of stars must lie in that row/column, and the rest of the region is empty, no matter the number of stars.
-
-### Gridlocked
-
-Placing a star prevents another star from being placed in a row/column/region to satisfy the puzzle number(Derivation of rules #2 and #3).
+If a region contains an entire row/column, the puzzle number of stars must lie in that row/column, and the rest of the region is filled.
 
 ### Blackout
 
