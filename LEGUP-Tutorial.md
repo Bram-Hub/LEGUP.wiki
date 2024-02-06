@@ -91,3 +91,69 @@ To remove a circle (board instance) or a step (arrow), have it selected by left 
 Once you have completed your proof tree, click 'Check' at the top, and it will display a message indicating if you did.
 
 # Puzzle Editor Tutorial
+
+The puzzle editor allows for the creation of new puzzles or editing previously created puzzles.
+
+### Common Definitions
+
+ - **Grid:** A coordinate plane where each coordinate consists of a single cell.
+ - **Cell:** An element in a grid (usually in the form of a square).
+   * A cell is unknown if its content is unknown.
+   * A cell is adjacent to another cell if they are orthogonally adjacent (orthogonal directions consist of left, right, up, and down).
+   * A cell adjoins another cell if they are either orthogonally or diagonally adjacent.
+ - **Content:** The content or data inside a single cell.
+ - **Adjacency Path:** A path of cells that are adjacent to each other.
+   * i.e. A sequence of cells where any two successive cells in the sequence are adjacent to each other.
+ - **Adjacency Region:** A set of cells that are all adjacent to each other.
+   * i.e. For any two cells of the set there is an adjacency path from one to the other.
+ - **Dimensions:** The size of the board, formatted as rows * columns.
+
+### Available Puzzles
+ - [Nurikabe](https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules)
+ - [Light Up](https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules)
+ - [Tree Tent](https://github.com/Bram-Hub/Legup/wiki/Tree-Tent-Rules)
+ - [Skyscrapers](https://github.com/Bram-Hub/Legup/wiki/Skyscrapers-Rules)
+ - [Short Truth Table](https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules)
+
+### Creating a new Puzzle
+
+After running the `Legup.jar` file,
+
+<img width="335" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/61c0a410-54ed-4e70-90bd-2ac6eb14e4f5">
+
+click Create Puzzle. The popup window will differ based on whether the puzzle accepts text input or grid size to initialize the board. The two images below show the input for a Nurikabe puzzle and a Short Truth Table puzzle.
+
+<img width="450" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/36fdb609-7589-46b6-926f-3f659e629f81">
+
+<img width="452" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/731844ad-bd58-45c5-a117-337df678502a">
+
+Some puzzles may have restrictions on the size of the board created. For example, when creating nurikabe puzzles, the number of rows and columns must both be greater than 1.
+
+Once valid dimensions are given, an empty board is created. In this example, we will create a new Nurikabe puzzle of size 3 by 4. Nurikabe puzzle Rules: 
+[https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules](https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules)
+
+<img width="800" alt="Puzzle Editor with Empty Nurikabe Board" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/e13d40d3-fb2c-4879-aa47-474d580c2b4c">
+
+To start adding rules, skip to the Adding Rules section.
+
+## Editing an existing Puzzle
+
+Click Edit Puzzle and select the premade puzzle file to edit. There are several pre-created puzzles in the LEGUP directory. Unless the local path was changed, they can be found in `C:\Users\your_username\Documents\GitHub\LEGUP\puzzles files`. 
+
+<img width="443" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/3f741e06-b95a-4800-9ccb-18d93d645817">
+
+# Adding Rules
+
+In the Rules section of the window, there are two types of elements that can be added to a puzzle: Placeable elements and Non-placeable elements. Placeable elements are elements that the puzzle solver can edit. In our case, the player can toggle cells between white, black, and unknown. Non-placeable elements are tiles that the player cannot edit. The clue tiles are immutable by the player when they are solving the puzzle. Hovering over any tiles gives the name of the tile, along with a short description.
+
+Click on an element, then click on a corresponding cell in the grid to set the content of the cell to the selected element. For a nurikabe clue tile, clicking on the tile advances the value by one, while right-clicking decreases the value by one.
+
+<img width="802" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/f6cd9349-28bf-4e9b-8b64-f25452b9163c">
+
+## Saving the puzzle
+
+Go to File > Save As in the context menu. In the file navigation popup window, select a location to save your new puzzle. To leave the puzzle editor, go to File > Exit.
+
+<img width="157" alt="Context Menu with the File dropdown selected" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/7a08b275-2a5d-4fe5-9186-5904936e1bdd">
+
+Now all that's left to do is prove whether or not the puzzle is solvable! To solve the puzzle, click on Solve Puzzle, open your newly created puzzle, and follow the Proof Editor Tutorial to create a solution.
