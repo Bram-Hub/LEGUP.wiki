@@ -1,3 +1,5 @@
+# Proof Editor Tutorial
+
 As an end user, your objective after opening a solvable puzzle board is to logically prove your solving of the board.
 
 ### Common Definitions
@@ -87,3 +89,5 @@ To remove a circle (board instance) or a step (arrow), have it selected by left 
 ## To check if you properly solved the puzzle
 
 Once you have completed your proof tree, click 'Check' at the top, and it will display a message indicating if you did.
+
+# Puzzle Editor Tutorial
