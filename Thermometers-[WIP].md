@@ -27,7 +27,7 @@ There are multiple ways to fill with mercury in order to satisfy the target numb
 ### Too many mercury tiles
 _Derived from rule 2_  
 Cannot have the tiles of mercury in one row or column exceed the assigned number outside the grid.
-### Not enough mercury
+### Too few mercury tiles
 _Derived from rule 2_  
 Cannot have less tiles of mercury in one row or column than the assigned number outside the grid.
 ### Mercury in body
