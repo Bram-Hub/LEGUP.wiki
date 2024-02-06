@@ -51,5 +51,5 @@ _Derived from rules 2 and 3_
 If every other tile in a row or column besides the tiles of one thermometer being filled would not meet or exceed a row or column's number then the remaining thermometer must be filled at least the remaining amount.
 ### Thermometer too large
 _Derived from rule 2_  
-If a thermometer has more unassigned tiles than needed to satisfy a row or column the additional tiles can be blocked off.
+If a thermometer has more unassigned tiles than needed to satisfy a row or column the additional tiles must be blocked off.
 
