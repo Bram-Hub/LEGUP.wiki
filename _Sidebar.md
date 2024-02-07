@@ -38,7 +38,8 @@
 [implementing_puzzles]: https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles
 [implementing-puzzle-editor-functionality]: https://github.com/Bram-Hub/Legup/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle
 [windows_installer_compilation]: https://github.com/Bram-Hub/Legup/wiki/Windows-Installer-Compilation
-[legup_tutorial]: https://github.com/Bram-Hub/Legup/wiki/LEGUP-Tutorial
+[puzzle_editor_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Puzzle-Editor-Tutorial
+[proof_editor_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Proof-Editor-Tutorial
 [nurikabe_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules
 [nurikabe_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Nurikabe-Strategy-Guide
 [light_up_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules
