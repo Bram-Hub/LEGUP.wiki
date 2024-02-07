@@ -1,5 +1,3 @@
-# Puzzle Editor Tutorial
-
 The puzzle editor allows for the creation of new puzzles or editing previously created puzzles.
 
 ### Common Definitions
