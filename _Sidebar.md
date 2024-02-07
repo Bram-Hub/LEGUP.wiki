@@ -12,7 +12,7 @@
     * [User Setup Guide][user_setup]
         * [Troubleshooting on Windows][windows_troubleshooting]
         * [Troubleshooting on macOS][macos_troubleshooting]
-    * [Tutorials]
+    * Tutorials
         * [Proof Editor Tutorial][proof_editor_tutorial]
         * [Puzzle Editor Tutorial][puzzle_editor_tutorial]
         * [Nurikabe Tutorial][nurikabe_tutorial]
