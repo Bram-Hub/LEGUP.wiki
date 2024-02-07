@@ -1,5 +1,3 @@
-# Proof Editor Tutorial
-
 As an end user, your objective after opening a solvable puzzle board is to logically prove your solving of the board.
 
 ### Common Definitions
