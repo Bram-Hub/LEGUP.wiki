@@ -47,10 +47,18 @@ There are multiple stars directly adjacent to each other (Rule #3).
 
 The remaining unknown space around a known star must be a black space. (Rule #3)
 
-### Region Has Entire Row/Column
+### Rows/Columns Within Regions
 
-If a region contains an entire row/column, the puzzle number of stars must lie in that row/column, and the rest of the region is filled.
+If a number of regions entirely contain an equal number of rows/columns, all of the stars for those regions must lie in those rows/columns. Mark the rest of those regions as black and empty.
+
+### Regions Within Rows/Columns
+
+If a number of rows/columns entirely contain an equal number of regions, all of the stars for those rows/columns must lie in those regions. Mark the spaces in those rows/columns that are not in those regions as black and empty.
 
 ### Blackout
 
-If a region/row/column is finished, then fill out the rest of that region/row/column with black spaces to indicate that stars cannot be placed there.
+If a region/row/column is finished, i.e. has enough stars, then fill out the rest of that region/row/column with black spaces to indicate that stars cannot be placed there.
+
+### Finish With Stars
+
+If a region/row/column has exactly enough empty spaces left to fulfill the puzzle number, finish it by adding stars to those spaces.
