@@ -46,7 +46,7 @@
 [light_up_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules
 [light_up_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Light-Up-Advanced-Forward-rules
 [Tree_Tent_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Tree-Tent-Rules
-[Star_Battle_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Star-Battle-Rules(work-in-progress)
+[Star_Battle_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Star-Battle-Rules-(work-in-progress)
 [Star_Battle_Strategy_Guide]: https://github.com/Bram-Hub/LEGUP/wiki/Star-Battle-Strategy-Guide(work-in-progress)
 [Skyscrapers_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Skyscrapers-Rules
 [Short-Truth-Table_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules
