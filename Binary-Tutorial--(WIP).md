@@ -21,11 +21,18 @@ A Correctly Completed Puzzle has all cells filled with either a 1 or 0 such that
 
 ### One or Zero
 
+If a tile can be filled with a 1 or a 0 based on the current state of the board, create a split in the tree where the tile is a 1 in one path, and white in the other to show two possible cases
+
 ## Contradiction Rules
 
 ### Three in a Row
 
+This rule is a direct consequence of rule #2. If a sequence of three of the same digit exists on the board and there is no rule supporting the placement of the third digit, then the board is in a state of contradiction.
+
 ### Unbalanced Row/Column Rule
+
+
+This rule is a direct consequence of rule #1. If a row or column exists on the board and there is no rule supporting the placement of the final digit in the row or column, then the board is in a state of contradiction.
 
 ## Direct Rules
 
