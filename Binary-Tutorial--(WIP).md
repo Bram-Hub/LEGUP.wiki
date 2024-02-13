@@ -1,5 +1,5 @@
 # Binary
-Binary is a grid based puzzle game akin to Sudoku. You are given a grid of empty squares and squares filled with a 1 or a 0. Your task is fill the board with 1s and 0s while adhering to the rules of the game.
+Binary is a grid based puzzle game akin to Sudoku. You are given a grid of empty squares and squares filled with 1 or 0. Your task is fill the board with 1s and 0s while adhering to the rules of the game.
 
 ### Interacting with the Binary Board
 
@@ -27,17 +27,23 @@ If a tile can be filled with a 1 or a 0 based on the current state of the board,
 
 ### Three in a Row
 
-This rule is a direct consequence of rule #2. If a sequence of three of the same digit exists on the board and there is no rule supporting the placement of the third digit, then the board is in a state of contradiction.
+This rule is a direct consequence of Rule #2. If a sequence of three of the same digit exists on the board and there is no rule supporting the placement of the third digit, then the board is in a state of contradiction.
 
 ### Unbalanced Row/Column Rule
 
 
-This rule is a direct consequence of rule #1. If a row or column exists on the board and there is no rule supporting the placement of the final digit in the row or column, then the board is in a state of contradiction.
+This rule is a direct consequence of Rule #1. If a row or column exists on the board and there is no rule supporting the placement of the final digit in the row or column, then the board is in a state of contradiction.
 
 ## Direct Rules
 
 ### Surround Pair
 
+This rule is a direct consequence of Rule #2. If two of the same digit exist adjacent to each other in any given row or column, then in order to avoid violating Rule #2, the pair must be surrounded with other digit on both sides.
+
 ### One Tile Gap 
 
+This rule is a direct consequence of Rule #2. If two of the same digit exist with a one tile gap between them, then in order to avoid violating Rule #2, the pair must be separated by placing the other digit between them.
+
 ### Complete Row/Column 
+
+This rule is a direct consequence of Rules #2 and #3. If a row or column is completely filled with 1s and 0s, there does not exist a grouping of three 1s or 0s anywhere in the row, and 
