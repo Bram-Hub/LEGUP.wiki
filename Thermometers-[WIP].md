@@ -18,7 +18,6 @@ Thermometers is a game that combines the fun of grid puzzles with the thrill of 
 ### Mercury or blocked
 _Derived from rule 1_  
 <img width="120" alt="image" src="https://raw.githubusercontent.com/Bram-Hub/LEGUP/master/src/main/resources/edu/rpi/legup/images/battleship/BottomCap.png">
-
 Each empty tile must be filled with mercury or blocked.
 ### Satisfy mercury
 _Derived from rule 2_  
