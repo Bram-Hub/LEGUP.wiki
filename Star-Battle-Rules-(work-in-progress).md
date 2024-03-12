@@ -23,10 +23,6 @@ Puzzle number: the number of stars to be placed in each column, row and region, 
 
 Create a branch where a specific square is a black empty square in one branch and has a star in the other (Rule #1).
 
-### Add One Star
-
-When there are multiple open spaces in a row/column/region, add one star to the row/column/region and create a branch where the star is in each possible location.
-
 ## Contradiction Rules
 
 ### Too Many Stars
