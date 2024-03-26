@@ -43,13 +43,26 @@ There are multiple stars directly adjacent to each other (Rule #3).
 
 The remaining unknown space around a known star must be a black space. (Rule #3)
 
-### Rows/Columns Within Regions
+### Columns Within Regions
 
-If a number of regions entirely contain an equal number of rows/columns, all of the stars for those regions must lie in those rows/columns. Mark the rest of those regions as black and empty.
+If a number of regions entirely contain an equal number of columns, or a potentially non-equal number of columns with an equal number of missing stars, all of the stars for those regions must lie in those columns. Mark the rest of those regions as black and empty.
 
-### Regions Within Rows/Columns
+### Rows Within Regions
 
-If a number of rows/columns entirely contain an equal number of regions, all of the stars for those rows/columns must lie in those regions. Mark the spaces in those rows/columns that are not in those regions as black and empty.
+If a number of regions entirely contain an equal number of rows, or a potentially non-equal number of rows with an equal number of missing stars, all of the stars for those regions must lie in those rows. Mark the rest of those regions as black and empty.
+
+
+### Regions Within Columns
+
+If a number of columns entirely contain an equal number of regions, or a potentially non-equal number of regions with an equal number of missing stars, all of the stars for those columns must lie in those regions. Mark the spaces in those columns that are not in those regions as black and empty.
+
+### Columns Within Rows
+
+If a number of rows entirely contain an equal number of columns, or a potentially non-equal number of columns with an equal number of missing stars, all of the stars for those rows must lie in those columns. Mark the rest of those rows as black and empty.
+
+### Rows Within Columns
+
+If a number of columns entirely contain an equal number of rows, or a potentially non-equal number of rows with an equal number of missing stars, all of the stars for those columns must lie in those rows. Mark the rest of those columns as black and empty.
 
 ### Blackout
 
