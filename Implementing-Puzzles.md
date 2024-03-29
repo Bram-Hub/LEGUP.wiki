@@ -1064,9 +1064,11 @@ public class NurikabeCellFactory extends ElementFactory {
 
 ### Note: Puzzles with modifiable non-cell objects
 
-By default, the proof tree handles any changes made while solving the puzzle using the exporter class defined for the puzzle. By default, the only allowed modifications in the tree are changes made to a <cell> object. However, in Tree Tent puzzles, the user can place a line while solving, which is then saved in the proof tree. To stop the program from crashing, the getImporterElements function must be overloaded to let the importer know that other elements may be stored within the proof tree. 
+_This is only necessary if the user can make non-cell changes while solving the puzzle_
 
-```
+By default, the proof tree handles any changes made while solving the puzzle using the exporter class defined for the puzzle. The only allowed modifications in the tree are changes made to a <cell> object. However, in Tree Tent puzzles, the user can place a line while solving, which is then saved in the proof tree. To stop the program from crashing, the getImporterElements function must be overloaded to let the importer know that other elements may be stored within the proof tree. 
+
+```java
 @Override
 public List<String> getImporterElements() {
     List<String> elements = new ArrayList<>();
@@ -1074,9 +1076,9 @@ public List<String> getImporterElements() {
     elements.add("line");
     return elements;
 }
-```
+``` 
+(Example from Tree Tent implementation)
 
-The default implementation is to return a List that only contains the string "cell".
 
 We can finish the `Nurikabe` class!
 ```java
