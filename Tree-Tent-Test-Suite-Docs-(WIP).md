@@ -10,6 +10,7 @@ Individual cells within grids are referenced with (x,y), where x is the column n
 Row indexing begins with 0 at the top, and increases towards the bottom.  
 Column indexing begins with 0 at the left, and increases towards the right.  
 Clue values are omitted for tests that don't rely on them.  
+For rules that rely on creating or placing lines, they are listed as two points
 
 # Direct Rule Tests
 
@@ -46,26 +47,26 @@ XXX
 ### Finish With Grass - TREE-BASC-0002
 
 Test Case 1 - Horizontal Test with One Tent:  
-XXX 0  
+XXX x  
 GTG 1  
-XXX 0  
-0 1 0
+XXX x  
+xxx
 
 * Checks if the rule detects the middle row to be filled in correctly
 
 Test Case 2 - Vertical Test with One Tent:  
-TXX 1  
-GXX 0  
-GXX 0  
-1 0 0
+TXX x  
+GXX x  
+GXX x  
+1 x x
 
 * Checks if the rule detects the leftmost column to be filled in correctly
 
 Test Case 3 - Both Directions One Tent:  
 TGG 1  
-GXX 0  
-GXX 0  
-1 0 0
+GXX x  
+GXX x  
+1xx
 
 * Checks if the rule detects the top row and leftmost column to be filled in correctly
 
@@ -78,10 +79,10 @@ GGG 0
 * Checks if the rule allows all cells to be filled when the clue for all rows and columns is zero.
 
 Test Case 5 - Middle Tent:  
-XGX 0  
+XGX x  
 GTG 1  
-XGX 0  
-0 1 0
+XGX x  
+x1x
 
 * Checks if the rule correctly allows the central row and column to be filled with grass.
 
@@ -89,21 +90,194 @@ Test Case 6 - Missing Tent:
 GGG 1  
 GGG 1  
 GGG 1  
-1 1 1
+111
 
 * Checks if the rule is not valid when a row or column does not have the required number of tents but is filled with grass
 
 Test Case 7 - Spaced Out Tents:  
-XXXXXXX 0  
-XXXXXXX 0  
-XXXXXXX 0  
+XXXXXXX x  
+XXXXXXX x  
+XXXXXXX x  
 TGTGTGT 4  
-XXXXXXX 0  
-XXXXXXX 0  
-XXXXXXX 0   
-1 0 1 0 1 0 # 1
+XXXXXXX x  
+XXXXXXX x  
+XXXXXXX x   
+xxxxxxx
 
 * Checks if applying the rule on row 3 is valid
+
+### Finish with Tents Direct Rule - TREE-BASC-0003  
+
+Test Case 1 - Horizontal Test  
+GTT 2  
+XXX x  
+XXX x  
+xxx
+
+* Checks that the rule correctly fills in the first row
+
+Test Case 2 - Vertical Test  
+GXX x  
+TXX x  
+TXX x  
+2xx
+
+* Checks that the rule correctly fills in the first column
+
+Test Case 3 - Horizontal and Vertical Simultaneous  
+GTT 2  
+TXX x  
+TXX x  
+2xx  
+
+* Checks that the rule correctly fills both the first row and first column
+
+Test Case 4 - Surrounding Tents Test  
+XTX x  
+TTT 3  
+XTX x  
+x3x  
+
+* Checks that the rule correctly fills in the middle row and column when a tent starts at (1, 1)
+
+Test Case 5 - Way Too Many Tents  
+TTT 0  
+TTT 0  
+TTT 0  
+000
+
+* Checks that the rule does not allow for more tents in any of the rows or columns
+
+Test Case 6 - Too Many Tents  
+XTX x
+TTT 1
+XTX x
+x1x
+
+* Checks that the rule does not allow for more tents in the central row or central column  
+
+Test Case 7 - Ambiguous Tents  
+XTX x
+TTT 2
+XTX x
+x2x
+
+* Checks that the rule is not satisfied because there are multiple configurations of tents for the central row and central column  
+
+### Last Camping Spot Direct Rule - TREE-BASC-0004  
+
+Test Case 1 - Test Above  
+XTX  
+RRG  
+XGX  
+
+* Checks that a tent must be placed above the central tree
+
+Test Case 2 - Test Down  
+XGX  
+RRG  
+XTX  
+
+* Checks that a tent must be placed below the central tree
+
+Test Case 3 - Test Left  
+XGX  
+TRR  
+XGX  
+
+* Checks that a tent must be placed on the left of the central tree
+
+Test Case 4 - Test Right  
+XGX  
+GRT  
+XRX  
+
+* Checks that a tent must be placed to the right of the central tree
+
+### Surround Tent With Grass Direct Rule - TREE-BASC-0005  
+
+Test Case 1 - Fill in Missing Test  
+RGR  
+RTR  
+GRR  
+
+* Checks that the rule detects unknown adjacent and diagonal tiles correctly
+
+Test Case 2 - Full Surround   
+GGG  
+GTG  
+GGG  
+
+* Checks that the rule detects all adjacent and diagonal tiles correctly
+
+Test Case 3 - No Missing Tiles  
+RRR  
+RTR  
+RRR  
+
+* Checks that the rule correctly detects no missing tiles
+
+### Tent For Tree Direct Rule - TREE-BASC-0006  
+
+Test Case 1 - Single Tent  
+XRX  
+XTX  
+XXX  
+
+* Checks that the rule correctly detects the central tent as the only possible connection
+
+Test Case 2 - Arbitrary Tree  
+XRX  
+XTX  
+XRX  
+
+* Checks that the rule works when connecting a line between the tree at (1, 0) and (1, 1)
+
+Test Case 3 - Preexisting Line  
+Line Connects (1, 0) and (1, 1)  
+XRX  
+XTX  
+XRX  
+
+* Checks that the rule fails for the tree at (1, 2) because there are no valid tents to connect to
+
+Test Case 4 - Two Adjacent Tents  
+XTX  
+XRX  
+XTX  
+
+* Checks that the rule fails for the tree at (1, 1) because there are two valid tents to connect to
+
+### Tree For Tent Direct Rule - TREE-BASC-0007  
+
+Test Case 1 - Single Tree  
+XTX  
+XRX  
+XXX  
+
+* Checks that the rule correctly detects the central tree as the only possible connection
+
+Test Case 2 - Arbitrary Tent  
+XTX  
+XRX  
+XTX  
+
+* Checks that the rule works when connecting a line between the tent at (1, 0) and tree at (1, 1)
+
+Test Case 3 - Preexisting Line  
+Line Connects (1, 0) and (1, 1)  
+XRX  
+XTX  
+XRX  
+
+* Checks that the rule fails for the tent at (1, 2) because there are no valid tree to connect to
+
+Test Case 4 - Two Adjacent Trees  
+XRX  
+XTX  
+XRX  
+
+* Checks that the rule fails for the tent at (1, 1) because there are two valid trees to connect to
 
 # Contradiction Rule Tests
 
