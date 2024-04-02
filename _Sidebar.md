@@ -26,6 +26,7 @@
         * [Short Truth Table Tutorial][Short-Truth-Table_tutorial]
         * [Fill-A-Pix Tutorial][Fill-A-Pix_tutorial]
             * [Fill-A-Pix Strategy Guide][fillapix_strategies]
+        * [Sudoku Tutorial][Sudoku_Tutorial]
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
@@ -52,3 +53,4 @@
 [Short-Truth-Table_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Short-Truth-Table-Rules
 [Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill%E2%80%90A%E2%80%90Pix-Rules
 [fillapix_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Fillapix-Strategy-Guide
+[Sudoku_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Sudoku-Tutorial
