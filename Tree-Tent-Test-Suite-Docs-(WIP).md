@@ -149,17 +149,17 @@ TTT 0
 * Checks that the rule does not allow for more tents in any of the rows or columns
 
 Test Case 6 - Too Many Tents  
-XTX x
-TTT 1
-XTX x
-x1x
+XTX x  
+TTT 1  
+XTX x  
+x1x  
 
 * Checks that the rule does not allow for more tents in the central row or central column  
 
 Test Case 7 - Ambiguous Tents  
-XTX x
-TTT 2
-XTX x
+XTX x  
+TTT 2  
+XTX x  
 x2x
 
 * Checks that the rule is not satisfied because there are multiple configurations of tents for the central row and central column  
