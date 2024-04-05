@@ -281,4 +281,247 @@ XRX
 
 # Contradiction Rule Tests
 
+###  No Tent For Tree Contradiction Rule - TREE-CONT-0001  
+//TODO Add test for tents that are already connected to another tree
+
+Test Case 1 - Simple Lone Tree  
+RG  
+GG  
+
+* Checks that the tree at (0, 0) does not have an adjacent tent
+
+Test Case 2 - Diagonal Tent to Lone Tree  
+RG  
+GT  
+
+* Checks that the rule does not detect a diagonal tent as a valid tent
+
+Test Case 3 - Adjacent Trees  
+RR  
+GG  
+
+* Checks that the rule does not detect an adjacent tree as a valid connection
+
+Test Case 4 - One Invalid, One Valid  
+RR  
+GT
+
+* Checks that the rule correctly detects the tree at (0, 0) as a contradiction, but not at (1, 0)
+
+### No Tree For Tent Contradiction Rule - TREE-CONT-0002  
+//TODO Add test for trees that are already connected to another tent
+
+Test Case 1 - (0, 0) Tent  
+TG  
+GG  
+
+* Checks that the rule is valid for the tent at (0, 0)
+
+Test Case 2 - (1, 0) Tent  
+GT  
+GG  
+
+* Checks that the rule is valid for the tent at (1, 0)
+
+Test Case 3 - (0, 1) Tent  
+GG  
+TG  
+
+* Checks that the rule is valid for the tent at (0, 1)
+
+Test Case 4 - (1, 1) Tent  
+GG  
+GT  
+
+* Checks that the rule is valid for the tent at (1, 1)
+
+Test Case 5 - Central Tent  
+GGG  
+GTG  
+GGG  
+
+* Checks that the rule is valid for the tent at (1, 1)
+
+Test Case 6 - Diagonal Trees  
+RGR  
+GTG  
+RGR  
+
+* Checks that the rule does not erroneously detect a contradiction
+
+Test Case 7 - Valid Tent Tree Pair  
+GGG  
+RTG  
+GGG  
+
+* Checks that the rule does not erroneously detect a contradiction
+
+Test Case 8 - Tent Pair  
+GGG  
+TTG  
+GGG  
+
+* Checks that the rule is valid for both tents, as neither has an adjacent tree
+
+### Too Few Tents Contradiction Rule - TREE-CONT-0003  
+
+Test Case 1 - Missing One Without Tent  
+G 0  
+1  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 2 - Missing One With Tent  
+T 0  
+2  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 3 - Both Axis Fail  
+G 1  
+1  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 4 - Missing Second Column  
+XR 0  
+XG 0  
+01  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 5 - Missing First Row  
+RG 1  
+XX 0  
+00  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 6 - Missing Middle Column  
+XRX 0  
+XGX 0  
+XGX 0  
+010  
+
+* Checks that the rule correctly identifies a missing tent
+
+Test Case 7 - Missing First Two Columns  
+GRG 0  
+GXG 0  
+GRG 0  
+101
+
+* Checks that the rule correctly identifies two missing tents
+
+Test Case 8 - No Contradiction  
+TX 1  
+RX 0  
+10
+
+* Checks that the rule does not erroneously detect a contradiction
+
+### Too Many Tents Contradiction Rule - TREE-CONT-0004  
+All test cases use the same board but with different row/column rules
+
+Test Case 1 - Expected No Tents  
+XTX 0  
+XRX 0  
+XXT 0  
+000  
+
+* Checks that the rule correctly identifies too many tents everywhere except (0, 1)
+
+Test Case 2 - First Row Tent  
+XTX 1  
+XRX 0  
+XXT 0  
+000
+
+* Checks that the rule correctly identifies too many tents everywhere except (0, 0) and (0, 1)
+
+Test Case 3 - Last Row Tent  
+XTX 0  
+XRX 0  
+XXT 1  
+000
+
+* Checks that the rule correctly identifies too many tents everywhere except (0, 1) and (0, 2)
+
+Test Case 4 - Central Column Tent  
+XTX 0  
+XRX 0  
+XXT 0  
+010
+
+* Checks that the rule correctly identifies too many tents everywhere except (0, 1) and (1, 1)
+
+Test Case 4 - Last Column Tent  
+XTX 0  
+XRX 0  
+XXT 0  
+001
+
+* Checks that the rule correctly identifies too many tents everywhere except (0, 1) and (2, 1)
+
+Test Case 5 - Valid Top Tent Invalid Bottom Tent
+XTX 1  
+XRX 0  
+XXT 0  
+001
+
+* Checks that the rule correctly identifies too many tents when the bottom right tent is in the row/column
+
+Test Case 6 - Valid Bottom Tent Invalid Top Tent
+XTX 0  
+XRX 0  
+XXT 1  
+001
+
+* Checks that the rule correctly identifies too many tents when the top tent is in the row/column
+
+### Touching Tents Contradiction Rule - TREE-CONT-0005  
+
+Test Case 1 - Diagonally Touching Tents  
+TX  
+XT  
+
+* Checks that the rule detects diagonal touching tents
+
+Test Case 2 - Diagonally Touching Tents  
+XT  
+TX  
+
+* Checks that the rule detects diagonal touching tents
+
+Test Case 3 - Vertically Adjacent Tents  
+TX  
+TX  
+
+* Checks that the rule detects vertically adjacent tents
+
+Test Case 4 - Horizontally Adjacent Tents  
+TT  
+XX  
+
+* Checks that the rule detects horizontally adjacent tents
+
+Test Case 5 - Full 2x2  
+TT  
+TT  
+
+* Checks that the rule detects a contradiction
+
+Test Case 6 - Adjacent Tree  
+TR  
+XX  
+
+* Checks that the rule does not erroneously detect a contradiction
+
+Test Case 7 - Diagonal Tree  
+TX  
+XR  
+
+* Checks that the rule does not erroneously detect a contradiction
+
 # Case Rule Tests
+
