@@ -1,14 +1,15 @@
 # Symbol Key
 
-X - Unknown Cell 
-G - Grass 
-T - Tent
-R - Tree
-2,3,... - Clue Value   
+X - Unknown Cell  
+G - Grass  
+T - Tent 
+R - Tree 
+2,3,... - Clue Value  
+x (referring to clue value) - Unused clue value  
 
 Individual cells within grids are referenced with (x,y), where x is the column number and y is the row number.  
 Row indexing begins with 0 at the top, and increases towards the bottom.  
-Column indexing begins with 0 at the left, and increases towards the right.  
+Column indexing begins with 0 at the left and increases towards the right.  
 Clue values are omitted for tests that don't rely on them.  
 For rules that rely on creating or placing lines, they are listed as two points
 
@@ -525,3 +526,294 @@ XR
 
 # Case Rule Tests
 
+### Fill In Row Case Rule - TREE-CASE-0001  
+Note: The rule is somewhat smart; it does not create cases where two tents are next to each other, which would fail the Touching Tents contradiction rule.  
+Every test case also tests the equivalent column call, but only the cases for one direction are generated.  
+
+Test Case 1 - Zero Tent Clue
+
+Input Board:  
+XXX x  
+XXX 0  
+XXX x  
+x0x
+
+Generated Boards:  
+XXX x  
+GGG 0  
+XXX x  
+x0x
+
+* Checks that the case rule creates one case that is the equivalent of the Fill with Grass Direct Rule
+
+Test Case 2 - One Tent Clue
+
+Input Board:  
+XXX x  
+XXX 1  
+XXX x  
+x1x
+
+Generated Boards:  
+XXX x  
+TGG 1  
+XXX x  
+xxx  
+
+XXX x  
+GTG 1  
+XXX x  
+xxx  
+
+XXX x  
+GGT 1  
+XXX x  
+xxx  
+
+* Checks that three cases are created, each having one tent in the row
+* Checks that all other cells are untouched.
+
+Test Case 3 - Two Tent Clue
+
+Input Board:  
+XXX x  
+XXX 2  
+XXX x  
+xxx
+
+Generated Boards:  
+XXX x  
+TGT 2  
+XXX x  
+xxx  
+
+* Checks that one case is created, where the outer two columns hold the tents.
+* Checks that all other cells are untouched.
+
+Test Case 4 - Three Tent Clue
+
+Input Board:  
+XXX x  
+XXX 3  
+XXX x  
+xxx
+
+Generated Boards:  
+null
+
+* Checks that no cases are created, as the only case would result in touching tents.
+
+Test Case 5 - Larger Two Tent Clue
+
+Input Board:  
+XXXXX x  
+XXXXX x  
+XXXXX 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+Generated Boards:  
+XXXXX x  
+XXXXX x  
+TGTGG 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+XXXXX x  
+XXXXX x  
+TGGTG 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+XXXXX x  
+XXXXX x  
+TGGGT 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+XXXXX x  
+XXXXX x  
+GTGTG 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+XXXXX x  
+XXXXX x  
+GTGGT 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+XXXXX x  
+XXXXX x  
+GGTGT 2  
+XXXXX x  
+XXXXX x  
+xx2xx  
+
+* Checks that six cases are created, each having two tents in the central row.
+* Checks that all other cells are untouched.
+
+Test Case 6 - Partially Filled Column
+
+Input Board:  
+XGX x  
+XXX x  
+XGX x  
+XXX x  
+XGX x  
+XXX x  
+XGX x  
+x3x
+
+Generated Boards:  
+XGX x  
+XTX x  
+XGX x  
+XTX x  
+XRX x  
+XTX x  
+XRX x  
+x3x
+
+* Checks that one case is created, where all unknown tiles are replaced with a tent.
+* Checks that all other cells are untouched.
+
+### Link Tent Case Rule - TREE-CASE-0002  
+
+Test Case 1 - One Tree
+
+Input Board:  
+XRX  
+XTX  
+XXX  
+
+Generated Boards:  
+Line connecting (1, 0) and (1, 1)
+
+* Checks that one case is created which links the tent to the tree.
+* Checks that all cells are untouched.
+
+Test Case 2 - Four Trees
+
+Input Board:  
+XRX  
+RTR  
+XRX  
+
+Generated Boards:  
+Line connecting (1, 0) and (1, 1)  
+
+Line connecting (0, 1) and (1, 1)  
+
+Line connecting (1, 2) and (1, 1)  
+
+Line connecting (2, 1) and (1, 1)  
+
+* Checks that four cases are created, each linking the tree to one tent.
+* Checks that all cells are untouched.
+
+Test Case 3 - No Trees
+
+Input Board:  
+XXX  
+XTX  
+XXX  
+
+Generated Boards:  
+null
+
+* Checks that no cases are created.
+
+Test Case 4 - Diagonal Trees
+
+Input Board:  
+RXR  
+XTX  
+RXR  
+
+Generated Boards:  
+null
+
+* Checks that the rule does not link to diagonal trees.
+
+### Link Tree Case Rule - TREE-CASE-0003  
+
+Test Case 1 - One Tent
+
+Input Board:  
+XTX  
+XRX  
+XXX  
+
+Generated Boards:  
+Line connecting (1, 0) and (1, 1)
+
+* Checks that one case is created which links the tree to the tent.
+* Checks that all cells are untouched.
+
+Test Case 2 - Two Tents
+
+Input Board:  
+XTX  
+XRX  
+XTX  
+
+Generated Boards:  
+Line connecting (1, 0) and (1, 1)  
+
+Line connecting (1, 2) and (1, 1)  
+
+* Checks that two cases are created, linking the tree to one tent.
+* Checks that all cells are untouched.
+
+Test Case 3 - No Tents
+
+Input Board:  
+XXX  
+XRX  
+XXX  
+
+Generated Boards:  
+null
+
+* Checks that no cases are created.
+
+Test Case 4 - Diagonal Tents
+
+Input Board:  
+TXT  
+XRX  
+TXT  
+
+Generated Boards:  
+null
+
+* Checks that the rule does not link to diagonal tents.
+
+### Tent or Grass Case Rule - TREE-CASE-0004  
+
+Test Case 1 - Simple Tent or Grass
+
+Input Board:  
+XXX  
+XXX  
+XXX  
+
+Generated Boards:  
+TXX  
+XXX  
+XXX  
+
+RXX  
+XXX  
+XXX  
+
+* Checks that the rule correctly generates two boards the same size as the initial board.
+* Checks that the two boards are identical except for cell (0,0) which must be a tree or a tent.
+* Checks that (0,0) is different for both boards.
