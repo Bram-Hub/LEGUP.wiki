@@ -43,6 +43,8 @@ This rule is a direct consequence of Rule #3. If a row or column contains more o
 
 ### Identical Row/Column Rule
 
+[![JvzrpUJ.th.png](https://iili.io/JvzrpUJ.th.png)](https://freeimage.host/i/JvzrpUJ)
+
 This rule is a direct consequence of Rule #4. If a row is identical to another row or a column is identical to another column, then the board is in a state of contradiction.
 
 ## Direct Rules
