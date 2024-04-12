@@ -23,6 +23,8 @@ Clicking on a square with a 1 returns it white
 
 ### One or Zero
 
+[![JvzOzNe.th.png](https://iili.io/JvzOzNe.th.png)](https://freeimage.host/i/JvzOzNe)
+
 This rule is a direct consequence of rule #1. If a tile can be filled with a 0 or a 1 based on the current state of the board, create a split in the tree where the tile is a 0 in one path and 1 in the other to show two possible cases.
 
 ## Contradiction Rules
