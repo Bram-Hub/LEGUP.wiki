@@ -37,7 +37,7 @@ This rule is a direct consequence of Rule #2. If a sequence of three of the same
 
 ### Unbalanced Row/Column Rule
 
-[![Jvzr9Z7.th.png](https://iili.io/Jvzr9Z7.th.png)](https://freeimage.host/i/Jvzr9Z7)
+[![J8xhyNV.th.png](https://iili.io/J8xhyNV.th.png)](https://freeimage.host/i/J8xhyNV)
 
 This rule is a direct consequence of Rule #3. If a row or column contains more of one digit than the other, then the board is in a state of contradiction.
 
