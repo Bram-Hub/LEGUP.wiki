@@ -66,3 +66,11 @@ This rule is a direct consequence of Rule #2. If two of the same digit exist wit
 [![J8xwLYb.th.png](https://iili.io/J8xwLYb.th.png)](https://freeimage.host/i/J8xwLYb)
 
 This rule is a direct consequence of Rules #2 and #3. If a row or column is completely filled with 1s and 0s, there does not exist a grouping of three 1s or 0s anywhere in the row or column, and the row or column is unique then the row contains no contradictions.
+
+##A NOTE TO FUTURE DEVS
+Here is a list of some places to start when continuing to develop the binary puzzle
+1) Implement puzzle creation/editor for the binary puzzle
+2) Create a comprehensive test suite for the proof rules
+3) Add code specifications
+4) Write a binary strategy guide on the bramhub wiki
+5) Create more puzzle files for testing
