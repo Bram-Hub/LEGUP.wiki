@@ -51,7 +51,7 @@ This rule is a direct consequence of Rule #4. If a row is identical to another r
 
 ### Surround Pair
 
-[![Jvzs8an.th.png](https://iili.io/Jvzs8an.th.png)](https://freeimage.host/i/Jvzs8an)
+[![J8xwyCP.th.png](https://iili.io/J8xwyCP.th.png)](https://freeimage.host/i/J8xwyCP)
 
 This rule is a direct consequence of Rule #2. If two of the same digit exist adjacent to each other in any given row or column, then in order to avoid violating Rule #2, the pair must be surrounded with other digit on both sides.
 
@@ -63,6 +63,6 @@ This rule is a direct consequence of Rule #2. If two of the same digit exist wit
 
 ### Complete Row/Column 
 
-[![JvztVKN.th.png](https://iili.io/JvztVKN.th.png)](https://freeimage.host/i/JvztVKN)
+[![J8xwLYb.th.png](https://iili.io/J8xwLYb.th.png)](https://freeimage.host/i/J8xwLYb)
 
 This rule is a direct consequence of Rules #2 and #3. If a row or column is completely filled with 1s and 0s, there does not exist a grouping of three 1s or 0s anywhere in the row or column, and the row or column is unique then the row contains no contradictions.
