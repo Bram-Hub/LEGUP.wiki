@@ -31,7 +31,7 @@ This rule is a direct consequence of rule #1. If a tile can be filled with a 0 o
 
 ### Three in a Row
 
-[![Jvz8tYQ.th.png](https://iili.io/Jvz8tYQ.th.png)](https://freeimage.host/i/Jvz8tYQ)
+[![J8xwarg.th.png](https://iili.io/J8xwarg.th.png)](https://freeimage.host/i/J8xwarg)
 
 This rule is a direct consequence of Rule #2. If a sequence of three of the same digit exists on the board, then the board is in a state of contradiction.
 
