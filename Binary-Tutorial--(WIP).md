@@ -57,7 +57,7 @@ This rule is a direct consequence of Rule #2. If two of the same digit exist adj
 
 ### One Tile Gap 
 
-[![JvzLAFt.th.png](https://iili.io/JvzLAFt.th.png)](https://freeimage.host/i/JvzLAFt)
+[![J8xN6tp.th.png](https://iili.io/J8xN6tp.th.png)](https://freeimage.host/i/J8xN6tp)
 
 This rule is a direct consequence of Rule #2. If two of the same digit exist with a one tile gap between them, then in order to avoid violating Rule #2, the pair must be separated by placing the other digit between them.
 
