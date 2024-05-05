@@ -1,4 +1,4 @@
-If it is ever decided that one day that LEGUP needs a massive rewrite, here are a few of the features that should be considered when designing the new engine and user interface:
+If it is ever decided that one day that LEGUP needs a massive rewrite, here are a few of the features that should be kept in mind:
 * Native support for the puzzle editor
    * The puzzle editor right now is sort of "hacking" the proof editor's engine to get it to work. Hopefully the next engine can support the puzzle editor more fluidly.
 * Support for regions
