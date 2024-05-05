@@ -55,4 +55,4 @@
 [Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill%E2%80%90A%E2%80%90Pix-Rules
 [fillapix_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Fillapix-Strategy-Guide
 [Sudoku_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Sudoku-Tutorial
-[rewrite_notes]: https://github.com/Bram-Hub/LEGUP/wiki/Features-for-a-Future-Rewrite-of-LEGUP
+[rewrite_notes]: https://github.com/Bram-Hub/LEGUP/wiki/Notes-for-a-Future-Rewrite-of-LEGUP
