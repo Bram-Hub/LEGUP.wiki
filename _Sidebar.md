@@ -8,6 +8,7 @@
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
     * [Test Suite Documentation][test_docs]
+    * [Notes for a Future Rewrite][rewrite_notes]
 * For End Users
     * [User Setup Guide][user_setup]
         * [Troubleshooting on Windows][windows_troubleshooting]
@@ -54,3 +55,4 @@
 [Fill-A-Pix_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Fill%E2%80%90A%E2%80%90Pix-Rules
 [fillapix_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Fillapix-Strategy-Guide
 [Sudoku_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Sudoku-Tutorial
+[rewrite_notes]: https://github.com/Bram-Hub/LEGUP/wiki/Features-for-a-Future-Rewrite-of-LEGUP
