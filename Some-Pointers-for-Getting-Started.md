@@ -23,6 +23,9 @@ While you can use these puzzles to get acquainted with the software, expect ther
 * Hey Awake
 * Masyu
 * Sudoku
+* Star Battle
+* Binary
+* Thermometer
 
 ### Mostly through development
 These puzzles are mostly done and are only missing a test suite. You can use these puzzles to get acquainted with the software, and you may come across a few bugs (documenting these bugs would be greatly appreciated).
