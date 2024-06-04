@@ -24,12 +24,12 @@ While you can use these puzzles to get acquainted with the software, expect ther
 * Masyu
 * Sudoku
 * Star Battle
-* Binary
 * Thermometer
 
 ### Mostly through development
 These puzzles are mostly done and are only missing a test suite. You can use these puzzles to get acquainted with the software, and you may come across a few bugs (documenting these bugs would be greatly appreciated).
 * Fill-A-Pix
+* Binary
 
 ## Where exactly is the code?
 Most likely, the path for the code you are looking for from the repository root is located in `src/main/java/edu/rpi/legup`. 
