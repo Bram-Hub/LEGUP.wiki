@@ -9,7 +9,7 @@
 6. [Implementing the ability to save files](#implementing-the-ability-to-save-files)
 
 ## Enabling Puzzle File Creation
-Navigate to `bin/main/edu/rpi/legup/legup/config` and change the corresponding `fileCreationDisabled` parameter to `false`. For example, if we want to enable file creation for Nurikabe, and the configurations file looked like this...
+Navigate to `src/main/resources/edu/rpi/legup/legup/config` and change the corresponding `fileCreationDisabled` parameter to `false`. For example, if we want to enable file creation for Nurikabe, and the configurations file looked like this...
 ```xml
 <Legup version="3.0">
     <puzzles>
@@ -48,8 +48,6 @@ Navigate to `bin/main/edu/rpi/legup/legup/config` and change the corresponding `
 </Legup>
 ```
 `qualifiedClassName` is the name of the class of the puzzle, `fileType` is the file format of the puzzle file, and `fileCreationDisabled` specifies whether or not you want to disable file creation for the puzzle. `fileType` should, for the most part, always be `.xml`.
-
-**IMPORTANT:** the above changes must also be made to `src/main/resources/edu/rpi/legup/legup/config`
 
 ## Specifying Valid Board Dimensions
 In the `Puzzle` class (found at `src/main/java/edu/rpi/legup/model/Puzzle.java`), we find the following method:
@@ -115,7 +113,22 @@ Next, this is what `nurikabe_elements_reference_sheet.txt` should look like afte
 NURI-PLAC-0001 : BlackTile
 ```
 
-Note that each puzzle must have a `UnknownTile.java` class, which allows users to clear cells on the board in the puzzle editor. For an example, see `src/main/java.edu/rpi/legup/puzzle/nurikabe/elements/UnknownTile.java`.
+Note that each puzzle must have a `UnknownTile.java` class, which allows users to clear cells on the board in the puzzle editor. For an example, see `src/main/java.edu/rpi/legup/puzzle/nurikabe/elements/UnknownTile.java`:
+```java
+package edu.rpi.legup.puzzle.nurikabe.elements;
+
+import edu.rpi.legup.model.elements.NonPlaceableElement;
+
+public class UnknownTile extends NonPlaceableElement {
+    public UnknownTile() {
+        super(
+                "NURI-UNPL-0002",
+                "Unknown Tile",
+                "A blank tile",
+                "edu/rpi/legup/images/nurikabe/tiles/UnknownTile.png");
+    }
+}
+```
 
 ## Initializing an Empty Puzzle From Row and Column Input
 For this step, all sample code excerpts will use Nurikabe.
@@ -449,7 +462,7 @@ protected org.w3c.dom.Element createBoardElement(Document newDocument) {
 
 
 
-Depending on the puzzle you may need to implement `setCell(int x, int y, Element e, MouseEvent m)` in its board class. To identify puzzles where it may be necessary you should check for additional puzzle class objects in the board class. In the example `ShortTruthTableBoard` below you can see that `ShortTruthTableStatement[] statements` needed to accounted for in the `setCell(int x, int y, Element e, MouseEvent m)` implementation. You can check the `createBoardElement()` function of the puzzle to help determine what needs to be accounted for.
+Depending on the puzzle, you may need to implement `setCell(int x, int y, Element e, MouseEvent m)` in its board class. To identify puzzles where that may be necessary, you should check for additional puzzle class objects in the board class. In the example `ShortTruthTableBoard` below, you can see that `ShortTruthTableStatement[] statements` needed to accounted for in the `setCell(int x, int y, Element e, MouseEvent m)` implementation. You can check the `createBoardElement()` function of the puzzle to help determine what needs to be accounted for.
 
 ```java
 public class ShortTruthTableBoard extends GridBoard {
