@@ -20,7 +20,8 @@ Puzzle number: the number of stars to be placed in each column, row and region, 
 ## Case Rules
 
 ### Star or Empty
-![Star or Empty](C:\Users\stein\Documents\GitHub\LEGUP\build\resources\main\edu\rpi\legup\images\starbattle\cases\StarOrEmptyCaseRule.png)
+
+![Star or Empty](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/cases/StarOrEmptyCaseRule.png)
 Create a branch where a specific square is a black empty square in one branch and has a star in the other (Rule #1).
 
 ## Contradiction Rules
