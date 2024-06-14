@@ -22,19 +22,26 @@ Puzzle number: the number of stars to be placed in each column, row and region, 
 ### Star or Empty
 
 ![Star or Empty](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/cases/StarOrEmptyCaseRule.png)
+
 Create a branch where a specific square is a black empty square in one branch and has a star in the other (Rule #1).
 
 ## Contradiction Rules
 
 ### Too Many Stars
 
+![Too Many Stars](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/contradictions/TooManyStarsContradictionRule.png)
+
 A specific row/column/region has more stars than the puzzle number (Rule #2).
 
 ### Too Few Stars
 
+![Too Few Stars](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/contradictions/TooFewStarsContradictionRule.png)
+
 A specific row/column/region has fewer stars than the puzzle number and there are not enough empty spaces to make up the difference (Rule #2).
 
 ### Clashing Orbit
+
+![Clashing Orbit](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/contradictions/ClashingOrbitContradictionRule.png)
 
 There are multiple stars directly adjacent to each other (Rule #3).
 
