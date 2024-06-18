@@ -44,7 +44,7 @@
 [windows_installer_compilation]: https://github.com/Bram-Hub/Legup/wiki/Windows-Installer-Compilation
 [puzzle_editor_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Puzzle-Editor-Tutorial
 [proof_editor_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Proof-Editor-Tutorial
-[binary_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Binary
+[binary_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Binary-Rules
 [nurikabe_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules
 [nurikabe_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Nurikabe-Strategy-Guide
 [light_up_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules
