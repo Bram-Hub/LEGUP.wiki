@@ -88,7 +88,7 @@ Test Case 5: False Surround Star
 
 ### Too Few Stars - STBL-CONT-0002
 
-Test Case 1: Column
+Test Case 1: Column  
 +----+----+  
 | B X | X X |  
 | B X | X X |  
@@ -98,7 +98,7 @@ Test Case 1: Column
 +----+----+  
 
 
-Test Case 2: Row
+Test Case 2: Row  
 +----+----+  
 | B B | B B |  
 | X X | X X |  
@@ -107,7 +107,7 @@ Test Case 2: Row
 | X X | X X |  
 +----+----+  
 
-Test Case 3: Region
+Test Case 3: Region  
 +----+----+  
 | X X | X X |  
 | X X | X X |  
@@ -116,7 +116,7 @@ Test Case 3: Region
 | X X | X X |  
 +----+----+  
 
-Test Case 4: False Contradiction
+Test Case 4: False Contradiction  
 +----+----+  
 | X X | X X |  
 | X X | X X |  
