@@ -97,33 +97,40 @@ Test Case 1: Column
 | B X | X X |  
 +----+----+  
 
+* Checks if the rule correctly detects too few stars in column 0.
 
 Test Case 2: Row  
 +----+----+  
 | B B | B B |  
+| X S | X X |  
++----+----+  
+| X X | X S |  
 | X X | X X |  
 +----+----+  
-| X X | X X |  
-| X X | X X |  
-+----+----+  
+
+* Checks if the rule correctly detects too few stars in row 0.
 
 Test Case 3: Region  
 +----+----+  
-| X X | X X |  
-| X X | X X |  
+| B B | X X |  
+| B B | X S |  
 +----+----+  
 | X X | X X |  
-| X X | X X |  
+| X X | S X |  
 +----+----+  
+
+* Checks if the rule correctly detects too few stars in the top left region.
 
 Test Case 4: False Contradiction  
 +----+----+  
-| X X | X X |  
-| X X | X X |  
+| B S | X B |  
+| B X | B S |  
 +----+----+  
-| X X | X X |  
-| X X | X X |  
+| S B | B B |  
+| B B | S B |  
 +----+----+  
+
+* Checks that the rule does not incorrectly detect too few stars.
 
 ### Clashing Orbit - STBL-CONT-0003
 
