@@ -28,6 +28,7 @@ Column indexing begins with 0 at the left, and increases towards the right.
 ### Surround Star - STBL-BASC-0009
 
 Test Case 1: Center Star One Tile  
+1 star  
 +------+  
 | X B X |  
 +------+  
@@ -39,6 +40,7 @@ Test Case 1: Center Star One Tile
 * Checks if the rule correctly detects surround star when a cell directly adjacent to a star is made black.
 
 Test Case 2: Center Star One Tile Diagonal  
+1 star  
 +------+  
 | B X X |  
 +------+  
@@ -50,6 +52,7 @@ Test Case 2: Center Star One Tile Diagonal
 * Checks if the rule correctly detects surround star when a cell diagonally adjacent to a star is made black.
 
 Test Case 3: Center Star All Tiles  
+1 star  
 +------+  
 | B B B |  
 +------+  
@@ -61,6 +64,7 @@ Test Case 3: Center Star All Tiles
 * Checks if the rule correctly detects surround star when every cell adjacent to a star is made black.
 
 Test Case 4: Corner Star  
+1 star  
 +------+  
 | S B X |  
 +------+  
@@ -72,6 +76,7 @@ Test Case 4: Corner Star
 * Checks if the rule correctly detects surround star when every cell adjacent to a star that is at the corner of the board is made black.
 
 Test Case 5: False Surround Star  
+1 star  
 +------+  
 | S X B |  
 +------+  
@@ -89,6 +94,7 @@ Test Case 5: False Surround Star
 ### Too Few Stars - STBL-CONT-0002
 
 Test Case 1: Column  
+1 star  
 +----+----+  
 | B X | X X |  
 | B X | X X |  
@@ -100,6 +106,7 @@ Test Case 1: Column
 * Checks if the rule correctly detects too few stars in column 0.
 
 Test Case 2: Row  
+1 star  
 +----+----+  
 | B B | B B |  
 | X S | X X |  
@@ -111,6 +118,7 @@ Test Case 2: Row
 * Checks if the rule correctly detects too few stars in row 0.
 
 Test Case 3: Region  
+1 star  
 +----+----+  
 | B B | X X |  
 | B B | X S |  
@@ -122,6 +130,7 @@ Test Case 3: Region
 * Checks if the rule correctly detects too few stars in the top left region.
 
 Test Case 4: False Contradiction  
+1 star  
 +----+----+  
 | B S | X B |  
 | B X | B S |  
@@ -131,6 +140,18 @@ Test Case 4: False Contradiction
 +----+----+  
 
 * Checks that the rule does not incorrectly detect too few stars.
+
+Test Case 5: Not Enough Space  
+5 stars  
++----+----+  
+| B S | X B |  
+| B X | B S |  
++----+----+  
+| S B | B B |  
+| B B | S B |  
++----+----+  
+
+* Checks that the rule correctly detects too few stars in every cell.
 
 ### Clashing Orbit - STBL-CONT-0003
 
