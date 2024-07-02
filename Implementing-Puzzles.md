@@ -623,6 +623,7 @@ we use `checkRuleRaw()` to make sure the rule has been applied correctly to the 
 that we use in `getCaseBoard()` is the special-state board from above, and its use is rather simple.
 Finally, the `getCases()` method duplicates the board for each branch
 of the proof tree, setting the cell to white in one, and black in the other.
+
 *Note.* Make sure when implementing the `getCases()` function for your case rule that you implement 
 ```java 
 if (puzzleElement == null) {
