@@ -33,7 +33,7 @@ If a tile can be colored either white or black based on the current state of the
 
 ### Finish Room
 
-![FinishRoom](https://github.com/Bram-Hub/LEGUP/assets/157537291/20456fc8-ce48-454d-a194-e4abda956d0d)
+![FinishRoom](https://github.com/Bram-Hub/LEGUP/assets/157537291/616088f0-31f6-443d-98b0-4c7b00e22bc0)
 
 If a room can be finished in up to two ways but less than ten ways, create a split in the tree with branches of each possible way white tiles can be added to finish the room.
 
