@@ -31,6 +31,12 @@ Clicking on a black tile returns it to gray
 
 If a tile can be colored either white or black based on the current state of the board, create a split in the tree where the tile is black in one path, and white in the other to show the different cases
 
+### Finish Room
+
+![FinishRoom](https://github.com/Bram-Hub/LEGUP/assets/157537291/20456fc8-ce48-454d-a194-e4abda956d0d)
+
+If a room can be finished in up to two ways but less than ten ways, create a split in the tree with branches of each possible way white tiles can be added to finish the room.
+
 ## Contradiction Rules
 ### Black Square
 [![Dwvrmv.th.jpg](https://iili.io/Dwvrmv.th.jpg)](https://freeimage.host/i/Dwvrmv)
