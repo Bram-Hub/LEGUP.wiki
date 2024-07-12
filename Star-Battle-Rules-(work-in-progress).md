@@ -101,8 +101,8 @@ If a region/row/column is finished, i.e. has enough stars, then fill out the res
 
 If a region/row/column has exactly enough empty spaces left to fulfill the puzzle number, finish it by adding stars to those spaces.
 
-### Pushout Adjacent
+### Empty Adjacent
 
-![Pushout Adjacent](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/rules/PushoutAdjacentDirectRule.png)
+![Empty Adjacent](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/rules/EmptyAdjacentDirectRule.png)
 
 If all the possible spaces in a region/row/column would require adjacent spaces to not have stars to meet the puzzle number, add black spaces to indicate that stars can't be placed there.
