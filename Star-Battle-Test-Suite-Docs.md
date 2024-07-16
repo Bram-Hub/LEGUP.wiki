@@ -21,7 +21,15 @@ Test Case 3: Partial Column Two Cells
 
 Test Case 4: Two Columns 
 
-Test Case 5: Two Col
+Test Case 5: Two Columns Star Overlap
+
+Test Case 6: False Columns Within Regions 1
+
+Test Case 7: False Columns Within Regions 2
+
+Test Case 8: False Columns Within Regions 3
+
+Test Case 9: False Columns Within Regions 4
 
 ### Columns Within Rows - STBL-BASC-0003
 
