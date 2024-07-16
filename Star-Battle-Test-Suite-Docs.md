@@ -13,6 +13,16 @@ Column indexing begins with 0 at the left, and increases towards the right.
 
 ### Columns Within Regions - STBL-BASC-0002
 
+Test Case 1: Single Column One Cell 
+
+Test Case 2: Partial Column One Cell 
+
+Test Case 3: Partial Column Two Cells 
+
+Test Case 4: Two Columns 
+
+Test Case 5: Two Col
+
 ### Columns Within Rows - STBL-BASC-0003
 
 ### Finish With Stars - STBL-BASC-0004
