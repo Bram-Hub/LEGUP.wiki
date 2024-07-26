@@ -35,6 +35,7 @@
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
 [dev]: https://github.com/Bram-Hub/Legup/wiki/For-Developers
 [dev_setup]: https://github.com/Bram-Hub/Legup/wiki/Developer-Setup-Guide
+[dev_setup]: https://github.com/Bram-Hub/Legup/wiki/Developer-Setup-Guide
 [user_setup]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide
 [test_docs]: https://github.com/Bram-Hub/LEGUP/wiki/Test-Suite-Docs
 [windows_troubleshooting]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide#troubleshooting-on-windows
