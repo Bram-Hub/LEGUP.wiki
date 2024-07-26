@@ -1,0 +1,1 @@
+Developer setup guide aimed to help linux users get set up and ready to contribute to LEGUP.
