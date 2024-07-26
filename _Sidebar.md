@@ -3,6 +3,7 @@
 * [For Developers][dev]
     * [Programming Standards][standards]
     * [Developer Setup Guide][dev_setup]
+    * [Alternative Developer Setup Guide (linux)][dev_setup]
     * [Pointers for Getting Started][pointers_for_getting_started]
     * [Guide to Implementing Puzzles][implementing_puzzles]
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
