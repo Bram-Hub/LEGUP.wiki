@@ -10,6 +10,7 @@ required software:
 
 
 ### 1. Installing text editor
+_________________________________________________________________________________________________________
 
 The first step of any software installation process on linux should be a quick package update, so open your terminal and enter the following command:
 
