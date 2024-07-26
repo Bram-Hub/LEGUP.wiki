@@ -21,7 +21,7 @@ sudo apt install snapd
 
 sudo snap install nvim --classic
 
-###2. Installing Git
+### 2. Installing Git
 
 sudo apt install git
 
