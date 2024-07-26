@@ -26,7 +26,7 @@ sudo snap install nvim --classic
 sudo apt install git
 
 
-###3. Installing Java
+### 3. Installing Java
 
 even if you already have java on your system you may need to check your version with the "java -version" command, to contribute to legup you will need java 21, which you can get through the following commands:
 
@@ -40,7 +40,7 @@ now entering "java -version" should show
         openjdk version "21.0.3"
 
 
-###4. Installing Gradle
+### 4. Installing Gradle
 
 sudo apt install curl
 
@@ -51,10 +51,10 @@ source "$HOME/.sdkman/bin/sdkman-init.sh"
 sdk install gradle
 
 
-###5. Forking the repository
+### 5. Forking the repository
 
 
-###6. Downloading the project
+### 6. Downloading the project
 
 git clone "https://github.com/*YOUR USERNAME*/*YOUR FORK OF LEGUP*"
 
@@ -65,7 +65,7 @@ ssh-keygen -t ed25519 -C "your_email@example.com"
 
 you will then need to open the file and add it to your github account in security/ssh keys
 
-###7. Opening the project with your text editor
+### 7. Opening the project with your text editor
 
 go to where the project is, go to the directory where the files are then do
 
@@ -73,7 +73,7 @@ nvim filename
 
 to exit and save in neovim you must do Esc, :, w, q, Enter
 
-###8. running legup
+### 8. running legup
 
 to run legup, you have to go to the directory where the "build.gradle file is"
 assuming you cloned the repository into your Documents/GitHub directory, you
