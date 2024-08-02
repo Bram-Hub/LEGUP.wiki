@@ -73,7 +73,7 @@ If a number of columns entirely contain an equal number of regions, or a potenti
 
 ### Regions Within Rows
 
-![Regions Within Rows](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/rules/RegionsWithinColumnsDirectRule.png)
+![Regions Within Rows](https://github.com/Bram-Hub/LEGUP/blob/star-battle/src/main/resources/edu/rpi/legup/images/starbattle/rules/RegionsWithinRowsDirectRule.png)
 
 If a number of rows entirely contain an equal number of regions, or a potentially non-equal number of regions with an equal number of missing stars, all of the stars for those rows must lie in those regions. Mark the spaces in those rows that are not in those regions as black and empty.
 
