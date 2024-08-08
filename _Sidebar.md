@@ -18,6 +18,7 @@
         * [Proof Editor Tutorial][proof_editor_tutorial]
         * [Puzzle Editor Tutorial][puzzle_editor_tutorial]
         * [Binary Tutorial][binary_tutorial]
+            * [Binary Strategy Guide][binary_strategies]
         * [Nurikabe Tutorial][nurikabe_tutorial]
             * [Nurikabe Strategy Guide][nurikabe_strategies]
         * [Light Up Tutorial][light_up_tutorial]
