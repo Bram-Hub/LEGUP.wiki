@@ -83,10 +83,8 @@ public boolean isValidDimensions(int rows, int columns) {
 ```
 
 ## Creating Tiles
-For each puzzle, you will need to create two types of tiles: ones that support placeable elements and ones that support non-placeable elements. A placeable element is any element a user can place down on the board while working in the proof editor. A non-placeable element is any element a user cannot place down on the board while working in the proof editor. For example, in Nurikabe specifically, `BlackTile` and `WhiteTile` will be placeable elements while `NumberTile` will be a non-placeable element.
-
-All tiles must go in the corresponding `elements` folder for the corresponding puzzle (`src/main/java.edu/rpi/legup/puzzle/<PUZZLE_NAME>/elements`). For each tile, the following steps must be completed:
-1. The class must inherit from `PlaceableElements` or `NonPlaceableElement`.
+For each puzzle, you will need to create tiles. All tiles must go in the corresponding `elements` folder for the corresponding puzzle (`src/main/java.edu/rpi/legup/puzzle/<PUZZLE_NAME>/elements`). For each tile, the following steps must be completed:
+1. The class must inherit from `PlaceableElements`.
 2. An ID must be assigned to the tile and specified in the `<PUZZLE_NAME>_elements_reference_sheet.txt` (which should be located at `src/main/java.edu/rpi/legup/puzzle/<PUZZLE_NAME>/elements`).
 3. An icon for the tile must be created and stored in the folder located at `edu/rpi/legup/images/<PUZZLE_NAME>/tiles`.
 4. A name and description for the tile must be passed into the constructor.
@@ -102,7 +100,7 @@ import edu.rpi.legup.model.elements.PlaceableElement;
 
 public class BlackTile extends PlaceableElement {
     public BlackTile() {
-        super("NURI-PLAC-0001", "Black Tile", "The black tile", "edu/rpi/legup/images/nurikabe/tiles/BlackTile.png");
+        super("NURI-ELEM-0001", "Black Tile", "The black tile", "edu/rpi/legup/images/nurikabe/tiles/BlackTile.png");
     }
 }
 ```
@@ -110,19 +108,19 @@ Note that `BlackTile.png` is an image file containing the icon that will be used
 
 Next, this is what `nurikabe_elements_reference_sheet.txt` should look like after we created `BlackTile.java`:
 ```
-NURI-PLAC-0001 : BlackTile
+NURI-ELEM-0001 : BlackTile
 ```
 
-Note that each puzzle must have a `UnknownTile.java` class, which allows users to clear cells on the board in the puzzle editor. For an example, see `src/main/java.edu/rpi/legup/puzzle/nurikabe/elements/UnknownTile.java`:
+Note that each puzzle must have an `UnknownTile.java` class, which allows users to clear cells on the board in the puzzle editor. For an example, see `src/main/java.edu/rpi/legup/puzzle/nurikabe/elements/UnknownTile.java`:
 ```java
 package edu.rpi.legup.puzzle.nurikabe.elements;
 
-import edu.rpi.legup.model.elements.NonPlaceableElement;
+import edu.rpi.legup.model.elements.PlaceableElement;
 
-public class UnknownTile extends NonPlaceableElement {
+public class UnknownTile extends PlaceableElement {
     public UnknownTile() {
         super(
-                "NURI-UNPL-0002",
+                "NURI-ELEM-0003",
                 "Unknown Tile",
                 "A blank tile",
                 "edu/rpi/legup/images/nurikabe/tiles/UnknownTile.png");
@@ -384,7 +382,7 @@ class ShortTruthTableImporter extends PuzzleImporter {
 ```
 
 ## Implementing Cell Modification Functionality
-In the puzzle's cell class, you will need to implement `setType(Element e, MouseEvent m)`. You should use `getElementByID()` when you are referencing an element.
+In the puzzle's cell class, you will need to implement `setType(Element e, MouseEvent m)`. You should use `getElementByName()` when you are referencing an element.
 ```java
 public class NurikabeCell extends GridCell<Integer> {
 /**
