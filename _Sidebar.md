@@ -48,6 +48,7 @@
 [puzzle_editor_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Puzzle-Editor-Tutorial
 [proof_editor_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Proof-Editor-Tutorial
 [binary_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Binary-Rules
+[binary_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Binary-Strategy-Guide
 [nurikabe_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Nurikabe-Rules
 [nurikabe_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Nurikabe-Strategy-Guide
 [light_up_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules
