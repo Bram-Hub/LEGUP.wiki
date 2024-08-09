@@ -39,25 +39,25 @@ This can be easily derived from Rule #1. Use this when a number appears twice in
 
 ![UnresolvedNumber](https://github.com/user-attachments/assets/5419da04-c98d-4802-8284-92561bc74666)
 
-Comes from Rule #1. Use this when Cell For Number returns no cases.
+Comes from Rule #1. Use this when Cell For Number returns no cases. No possible cell for a number without a duplicate contradiction.
 
 ### Unresolved Cell
 
 ![UnresolvedCell](https://github.com/user-attachments/assets/e6e4cdfc-0e9b-496d-83e6-4e90f2c3d7c5)
 
-Comes from Rule #1. Use this when Number For Cell returns no cases.
+Comes from Rule #1. Use this when Number For Cell returns no cases. Elimination leaves no possible number for a cell.
 
 ### Too Few Visible
 
 ![InsufficientVisibility](https://github.com/user-attachments/assets/4eb07ddd-8ff7-44d9-9ebe-21f6f4dcad8b)
 
-Derived from Rule #2. Use this when a full row/col has fewer buildings visible than the rule.
+Derived from Rule #2. Use this when there are less skyscrapers visible in a row or column than there should be.
 
 ### Too Many Visible
 
 ![ExceedingVisibility](https://github.com/user-attachments/assets/accf12ed-d4e8-49bb-b045-2d66c427b3c3)
 
-Derived from Rule #2. Use this when a full row/col has more buildings visible than the rule.
+Derived from Rule #2. Use this when there are more skyscrapers visible in a row or column than there should be.
 
 ### Preemptive Visibility
 
