@@ -17,16 +17,13 @@ Clicking on a tile of max height returns it to blank.
 
 ### Cell For Number 
 
-![CellForNumber](https://user-images.githubusercontent.com/98851950/202821671-47455459-ac44-47dd-9724-0693d63352d4.png)
-
+![CellForNumber](https://github.com/user-attachments/assets/0dcecd0e-906e-4127-935c-747c16160962)
 
 Use this rule to create a branch in the proof for each possible location of the given number along the given row of column. Does not branch into cases that create a duplicate contradiction.
 
-
 ### Number For Cell
 
-![NumberForCell](https://user-images.githubusercontent.com/98851950/202821690-a66e8f13-857a-4924-977a-87874ffb961a.png)
-
+![NumberForCell](https://github.com/user-attachments/assets/92a67af7-8264-418b-b5d5-2932bffae532)
 
 Use this rule to create a branch in the proof for each possible value of the given cell. Does not branch into cases that create a duplicate contradiction.
 
@@ -34,43 +31,37 @@ Use this rule to create a branch in the proof for each possible value of the giv
 
 ### Duplicate Number
 
-![DuplicateNumber](https://user-images.githubusercontent.com/98851950/202822278-f6d2f943-4f42-40d4-9bd1-75692b4fab5d.png)
-
+![DuplicateNumber](https://github.com/user-attachments/assets/eb89e398-27a4-4044-853e-b6da5e0ff860)
 
 This can be easily derived from Rule #1. Use this when a number appears twice in a row or column
 
 ### Unresolved Number
 
-![UnresolvedNumber](https://user-images.githubusercontent.com/98851950/202822254-82d585be-f55d-4041-a257-2d040522975e.png)
-
+![UnresolvedNumber](https://github.com/user-attachments/assets/5419da04-c98d-4802-8284-92561bc74666)
 
 Comes from Rule #1. Use this when Cell For Number returns no cases.
 
 ### Unresolved Cell
 
-![UnresolvedCell](https://user-images.githubusercontent.com/98851950/202822264-e9e21ef7-91ca-44e0-898c-3f9f6069af25.png)
-
+![UnresolvedCell](https://github.com/user-attachments/assets/e6e4cdfc-0e9b-496d-83e6-4e90f2c3d7c5)
 
 Comes from Rule #1. Use this when Number For Cell returns no cases.
 
 ### Too Few Visible
 
-![InsufficientVisibility](https://user-images.githubusercontent.com/98851950/202822465-b5925c84-97e5-4aeb-b8e6-ac681cdf5e02.png)
-
+![InsufficientVisibility](https://github.com/user-attachments/assets/4eb07ddd-8ff7-44d9-9ebe-21f6f4dcad8b)
 
 Derived from Rule #2. Use this when a full row/col has fewer buildings visible than the rule.
 
 ### Too Many Visible
 
-![ExceedingVisibility](https://user-images.githubusercontent.com/98851950/202822483-576203d2-e460-45b2-b7e7-5e25b1ede9e5.png)
-
+![ExceedingVisibility](https://github.com/user-attachments/assets/accf12ed-d4e8-49bb-b045-2d66c427b3c3)
 
 Derived from Rule #2. Use this when a full row/col has more buildings visible than the rule.
 
 ### Preemptive Visibility
 
-![PreemptiveVisibility](https://user-images.githubusercontent.com/98851950/202822588-cc098bf3-6fe2-4fc1-8e9f-418a35ac2160.png)
-
+![PreemptiveVisibility](https://github.com/user-attachments/assets/f82f0452-d433-4002-ad36-cd490587cebc)
 
 Derived Rule #2. Use this when the row/col isn't full yet, but a visibility contradiction is inevitable.
 
@@ -78,35 +69,30 @@ Derived Rule #2. Use this when the row/col isn't full yet, but a visibility cont
 
 ### N-Edge
 
-![NEdge](https://user-images.githubusercontent.com/98851950/202823052-366ba057-c863-4f65-a376-6cfee62aac5c.png)
-
+![NEdge](https://github.com/user-attachments/assets/3ee2027e-b952-4b2c-92a7-6cb1a3a56982)
 
 A combination of Rules #1 and #2. Use this when N, the width of the board, appears as a clue. The numbers must appear in order increasing away from that clue.
 
 ### Last Non-Duplicate Cell
 
-![LastCell](https://user-images.githubusercontent.com/98851950/202823048-57f768a5-73a3-48a0-9355-fb338fd2d657.png)
-
+![LastCell](https://github.com/user-attachments/assets/f1887ed2-5988-4bbe-a1ef-c096c6a8c1bc)
 
 From Rule #1. Use this when there is only one Cell For Number that does not create a Duplicate Contradiction.
 
 ### Last Non-Duplicate Number
 
-![LastNumber](https://user-images.githubusercontent.com/98851950/202823038-94899ffb-4f38-4305-875e-052369bd0c66.png)
-
+![LastNumber](https://github.com/user-attachments/assets/ebe4aa8d-324f-4ef0-ad39-6d210855b98f)
 
 From Rule #1. Use this when there is only one Number For Cell that does not create a Duplicate Contradiction.
 
 ### Last Visible Cell
 
-![FixedMax](https://user-images.githubusercontent.com/98851950/202823022-7b011609-749b-49b3-8cf6-39dd5d207bc3.png)
-
+![FixedMax](https://github.com/user-attachments/assets/d9511111-a629-451b-aabf-1e22f04a2ac1)
 
 From Rule #2. Use this when there is only one Cell For Number that does not create a Preemptive Visibility Contradiction.
 
 ### Last Visible Number
 
-![OneEdge](https://user-images.githubusercontent.com/98851950/202823012-e52a2df3-fa0b-4dbf-b6b9-f2be046d5e8c.png)
-
+![OneEdge](https://github.com/user-attachments/assets/7b051d33-09eb-44d5-a4cf-f073afb82808)
 
 From Rule #2. Use this when there is only one Number For Cell that does not create a Preemptive Visibility Contradiction.
