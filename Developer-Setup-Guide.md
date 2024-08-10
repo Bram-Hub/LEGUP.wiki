@@ -50,6 +50,9 @@ NOTE: If the Legup.jar file or the build folder does not appear after running th
 
 Right click the `Legup.jar` file and then press "Run 'Legup.jar'" to launch your build of LEGUP.
 
+## Update Work Directory
+After running LEGUP, you will be presented with the home screen. At the top left, you will see a "Settings" menu button. Select that button, and click the "Preferences" option in the drop-down menu. Once you are in preferences, you will see at the top your "Work Directory." For convenience, you can change this directory to "C:\Users\(your_username)\Documents\GitHub\Legup\puzzles files" directory to always have the puzzle files directory opened first, instead of having to manually go through the folders each time you run LEGUP.
+
 ## Setting Up checkstyle within IntelliJ
 ### Installing the CheckStyle Plugin
 Within IntelliJ, click on `File > Settings`. After the settings dialog pops up, click on "Plugins" on the menu on the left side. Go to the marketplace and search for "CheckStyle-IDEA" and install the plugin. The item within the marketplace should look like the attachment below:
