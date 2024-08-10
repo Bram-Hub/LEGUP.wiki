@@ -18,6 +18,8 @@ Look for rows and columns that contain a lot of 0's or a lot of 1's. If the tota
 ### Step 3: Compare finished rows/columns with other rows/columns
 Compare finished rows or columns with those that are nearly finished. Check if they are identical, ignoring any empty cells. If they are almost identical, verify if the remaining empty cells can be filled without duplicating the pattern. This will ensure that each row and column remains unique.
 
+![BSG_S3](https://github.com/user-attachments/assets/46c20cbf-ab88-4e78-917f-d68376a02d75)
+
 *Apply the Unique Row/Column Direct Rule for this step.*
 
 ### Step 4: Eliminate impossible combinations
