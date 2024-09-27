@@ -3,7 +3,8 @@ This page aims to be a straightforward guide for developers in creating a new pu
 In this example, we will create <a href="https://en.wikipedia.org/wiki/Nurikabe_(puzzle)">Nurikabe</a>,
 a simple puzzle game played on a rectangular grid.
 
-*Note.* All project files can be found in the [tutorial repository](https://github.com/armendbm/Legup/tree/master/src/main/java/edu/rpi/legup/puzzle/nurikabe).
+*Note.* All project files can be found in the [tutorial repository]
+(https://github.com/Bram-Hub/LEGUP/tree/master/src/main/java/edu/rpi/legup/puzzle/nurikabe).
 
 ### Table of Contents
 - [Organization and Classes](#organization-and-classes)
