@@ -80,3 +80,18 @@ If you see this message do the following:
 2. Right click the Legup.jar
 3. Hold down the option key and click "Open"
 4. Now you can click Open on the new message and LEGUP should be running
+
+### No files visible
+The file select screen may appear empty even when there are files within a given directory. This is because LEGUP does not have access to the corresponding folder.
+
+Normally, when LEGUP first attempts to read the file system, there is a popup that requests access. If you accidentally clicked "Do not allow", then you will have to manually allow access.
+1. Open System Settings -> Privacy and Security -> Full Disk Access
+<img width="715" alt="Screenshot 2024-10-03 at 2 48 50 PM" src="https://github.com/user-attachments/assets/fed61d42-804b-43c6-b6de-e71980cabcd7">
+
+2. Scroll down the list of applications and click on the '+' icon at the bottom.
+<img width="723" alt="Screenshot 2024-10-03 at 2 49 14 PM" src="https://github.com/user-attachments/assets/1ccf756b-037e-4748-a1f9-f147f1870238">
+
+3. Navigate to /System/Library/CoreServices/JavaLauncher.app either through the UI or using Cmd+Shift+H and pasting the address. If the app doesn't exist, you likely don't have Java installed (in which case how did you open the application?).
+<img width="455" alt="Screenshot 2024-10-03 at 2 49 32 PM" src="https://github.com/user-attachments/assets/a7752df6-182d-4f41-8847-a92a5a6558f3">
+Make sure that the slider is set to on (like the image above).
+4. Try reopening LEGUP.
