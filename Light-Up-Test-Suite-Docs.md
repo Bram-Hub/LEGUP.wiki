@@ -18,7 +18,39 @@ Test Case 1 - Empty Corners Test:
 
 ### Finish with Bulbs - LTUP-BASC-0003
 
-TODO: HERE
+Test Case 1 - Finish Bulb Test:  
+
+<img width="314" alt="FinishWithBulbs" src="https://github.com/user-attachments/assets/a86f8b3b-2af5-4469-b60e-6653b4b628e7">
+
+* TODO: HERE
+
+Test Case 2 - Finish Bulb Test with Three:  
+
+<img width="314" alt="FinishWithBulbsWithThree" src="https://github.com/user-attachments/assets/8f28ea0b-abcd-446e-b9e3-5ffcaa26febd">
+
+* TODO: HERE
+
+### Finish with Empty - LTUP-BASC-0004
+
+Test Case 1 - Finish Empty Test with One:  
+
+<img width="313" alt="FinishEmptyWithOne" src="https://github.com/user-attachments/assets/585d8422-9ad9-4a47-980f-adcc5158408b">
+
+* TODO: HERE
+
+Test Case 2 - Finish Empty Test with Three:  
+
+<img width="311" alt="FinishEmptyWithThree" src="https://github.com/user-attachments/assets/f5be10d0-221e-484a-bac4-6116fa6852bd">
+
+* TODO: HERE
+
+### Must Light - LTUP-BASC-0005
+
+Test Case 1 - Must Light Test:  
+
+<img width="314" alt="MustLight" src="https://github.com/user-attachments/assets/eb9cd28f-2da4-4da8-95e2-fbccf0beb1a7">
+
+* TODO: HERE
 
 
 # Contradiction Rule Tests
@@ -101,4 +133,24 @@ Test Case 2 - Too Many Simple Test:
 
 # Case Rule Tests
 
-TODO:HERE
+### Light or Empty - LTUP-CASE-0001
+
+Test Case 1 - Light Or Empty Test:  
+
+<img width="314" alt="LightOrEmpty" src="https://github.com/user-attachments/assets/2212b1f4-2a3a-4fa7-975b-193a294da6cd">
+
+* TODO: HERE
+
+### Satisfy Number - LTUP-CASE-0002
+
+Test Case 1 - Satisfy Number Test:  
+
+<img width="313" alt="SatisfyNumber" src="https://github.com/user-attachments/assets/df2933f6-8e64-4f9d-a665-aa4ba66d9e44">
+
+* TODO: HERE
+
+Test Case 2 - Satisfy Number Test Two:  
+
+<img width="314" alt="SatisfyNumberTwo" src="https://github.com/user-attachments/assets/bf31af55-74f0-4b05-a0f9-05d542be2902">
+
+* TODO: HERE
