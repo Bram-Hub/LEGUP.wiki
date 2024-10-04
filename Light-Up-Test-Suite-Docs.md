@@ -1,5 +1,28 @@
 # Direct Rule Tests
 
+### Empty Cells in Light - LTUP-BASC-0001
+
+Test Case 1 - Empty Cell in Light Direct Rule:  
+
+<img width="314" alt="EmptyCells" src="https://github.com/user-attachments/assets/367281ad-979e-426e-b99a-09e7791782b0">
+
+* Checks that the rule correctly detects empty cells in light (yellow tiles), and doesn't erroneously detect black cells, lightbulbs, or unlit empty cells as empty cells in light.
+
+### Empty Corners - LTUP-BASC-0002
+
+Test Case 1 - Empty Corners Test:  
+
+<img width="313" alt="EmptyCorners" src="https://github.com/user-attachments/assets/7ab00758-de97-4fda-88d5-08a5dba0abb3">
+
+* TODO: HERE
+
+### Finish with Bulbs - LTUP-BASC-0003
+
+TODO: HERE
+
+
+# Contradiction Rule Tests
+
 ### Bulbs In Path - LTUP-CONT-0001
 
 Test Case 1 - Light in Horizontal Path:  
@@ -49,7 +72,7 @@ Test Case 3 - Can Light Test:
 
 ### Too Few Bulbs - LTUP-CONT-0003
 
-Test Case 1 - Too Few Bulbs Contradiction Rule:  
+Test Case 1 - Full Too Few Test:  
 
 <img width="314" alt="FullTooFewTest" src="https://github.com/user-attachments/assets/e41e2e54-72be-4e9e-a373-a658fecc6c1f">
 
@@ -61,350 +84,21 @@ Test Case 2 - Too Few Simple Test:
 
 * Checks that the rule correctly detects that the center square (1,1) is impossible to satisfy
 
-### Fillin Black - NURI-BASC-0004
+### Too Many Bulbs - LTUP-CONT-0004
 
-Test Case 1 - Unknown Surround Black:  
-XBX  
-BBB  
-XBX  
+Test Case 1 - Full Too Many Test:  
 
-* Checks if the rule correctly detects a black fillin at (1,1)
+<img width="314" alt="FullTooManyTest" src="https://github.com/user-attachments/assets/54344130-57e8-4d52-9876-d8e52e1d3712">
 
-Test Case 2 - Corner Test 1:  
-BBX  
-BXX
-XXX
+* Checks that the rule correctly detects that (1,1) and (1,4) have too many bulbs surrounding the black tiles
 
-* Checks if the rule correctly detects a black fillin in the corner at (0,0)
+Test Case 2 - Too Many Simple Test:  
 
-Test Case 3 - Corner Test 2:  
-XXX  
-XXB  
-XBB  
+<img width="316" alt="TooMany" src="https://github.com/user-attachments/assets/774fd82d-9f60-4ce8-aebe-c6459ee65dba">
 
-* Checks if the rule correctly detects a black fillin in the corner at (2,2)
+* Checks that the rule correctly detects that (1,1) has too many bulbs surrounding the black tiles
 
-Test Case 4 - False Fillin Black:  
-XBX  
-BBX  
-XB2  
-
-* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
-
-### Fillin White - NURI-BASC-0005
-
-Test Case 1 - Unknown Surround White:  
-BWX  
-WWW  
-XWX  
-
-* Checks if the rule correctly detects a white fillin at (1,1)
-
-Test Case 2 - Corner Test 1:  
-WWX  
-WBX
-XXX
-
-* Checks if the rule correctly detects a white fillin in the corner at (0,0)
-
-Test Case 3 - Corner Test 2:  
-XXX  
-XBW  
-XWW  
-
-* Checks if the rule correctly detects a white fillin in the corner at (2,2)
-
-Test Case 4 - False Fillin White:  
-2WX  
-WWW  
-XXX  
-
-* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
-
-### Prevent Black Square - NURI-BASC-0006
-
-Test Case 1 - Bottom Left White:  
-BB  
-WB  
-
-* Checks if the rule correctly detects a prevented black square, with white inserted at (0,1)
-
-Test Case 2 - Bottom Right White:  
-BB  
-BW  
-
-* Checks if the rule correctly detects a prevented black square, with white inserted at (1,1)
-
-Test Case 3 - Top Left White:  
-WB  
-BB  
-
-* Checks if the rule correctly detects a prevented black square, with white inserted at (0,0)
-
-Test Case 4 - Top Right White:  
-BW  
-BB  
-
-* Checks if the rule correctly detects a prevented black square, with white inserted at (1,0)
-
-Test Case 5 - False Black Square:  
-BBX  
-WXX  
-XXX  
-
-* Checks that the rule does not erroneously detect a valid application of the rule at (1,1)
-
-### Surround Region - NURI-BASC-0007
-
-Test Case 1 - Surround Region Black:  
-XBX  
-BWB  
-XBX  
-
-* Checks if the white cell at (1,1) is entirely surrounded by black
-
-Test Case 2 - Surround Region Black in Corner:  
-WBX
-BXX
-XXX
-
-* Checks if the white cell in the corner at (0,0) is entirely surrounded by black 
-
-Test Case 3 - False Surround Region:  
-XXX  
-XWX  
-XXX  
-
-* Checks that the rule does erroneously detect a valid application of the rule
-
-### Cannot Reach Cell - NURI-BASC-0008
-
-Test Case 1 - Simple Unreachable Cell:  
-BXX  
-XXX  
-XX4  
-
-* Checks if the rule correctly detects an unreachable cell at (0,0)
-
-Test Case 2 - All Cells Reachable:  
-BBBBB  
-2BBB2  
-BBBBB  
-BB5BB  
-BBBBB  
-
-* Checks if the rule correctly determines that all cells are reachable
-
-### White Bottle Neck - NURI-BASC-0009
-
-Test Case 1 - Simple White Bottle Neck:  
-XBX  
-B2W  
-XBX  
-
-* Checks if the rule correctly detects a white bottle neck at (2,1)
-
-Test Case 2 - False Bottle Neck:  
-WXXXXXXXXW  
-XXXXXXXXXX  
-XXX2X5XXXX  
-XXXXXXX3XX  
-XXXXX9XXXX  
-XXXX8XXXXX  
-XX4XXXXXXX  
-XXXX3X2XXX  
-XXXXXXXXXX  
-WXXXXXXXXX  
-
-* Checks if the rule correctly detects that there is no bottle neck at (0,0)
-
-Test Case 3 - Secondary False Bottle Neck:  
-XBX  
-X2W  
-XBX  
-
-* Checks that the rule does not erroneously detect a valid application of the rule at (2,1)
-
-# Contradiction Rule Tests
-
-### Black Square - NURI-CONT-0001
-
-Test Case 1 - Simple Black Square:  
-XXXX  
-XBBX  
-XBBX  
-XXXX  
-
-* Checks if the rule correctly detects a black square in the middle of the board
-
-Test Case 2 - Corner Black Square:  
-XXXX  
-XXXX  
-XXBB  
-XXBB  
-
-* Checks if the rule correctly detects a black square in the corner of the board
-
-Test Case 3 - False Black Square:  
-XXXX  
-XBBX  
-XBXX  
-XXXX  
-
-* Checks that the rule does not erroneously detect a contradiction
-
-### Unreachable White Cell - NURI-CONT-0002
-
-Test Case 1 - Simple Unreachable Cell:  
-4XX  
-XXX  
-XXW  
-
-* Checks if the rule correctly determines that the cell at (2,2) is unreachable
-
-Test Case 2 - All Cells Reachable:  
-3XXXW  
-WXXXX  
-XXXX3  
-XXXWX  
-XXXXX  
-
-* Checks that all white cells are reachable
-
-### Isolate Black - NURI-CONT-0003
-
-Test Case 1 - Simple Isolated Black:  
-BXW  
-XWX  
-WXB  
-
-* Checks if the rule correctly detects isolated black squares at (0,0) and (2,2)
-
-Test Case 2 - Diagonal Black:  
-BWX  
-WBW  
-XWB  
-
-* Checks if the rule correctly detects diagonally connected isolated black squares at (0,0) (1,1) and (2,2)
-
-Test Case 3 - False Isolate Black:  
-BXB  
-XXX  
-XXX  
-
-* Checks that the rule does not erroneously detect a contradiction
-
-### Multiple Numbers - NURI-CONT-0004
-
-Test Case 1 - Linear Region Multiple Numbers:  
-4W4  
-XXX  
-XXX  
-
-* Checks if the rule correctly detects the multiple numbers at (0,0) and (2,0) within the linear region of white cells
-
-Test Case 2 - Complex Region Multiple Numbers:  
-6W6W6  
-XXWXX  
-XXXXX  
-XX5WX  
-XXWW5  
-
-* Checks if the rule correctly detects multiple numbers at (0,0) (2,0) (4,0) (2,3) (4,4) within more complex regions
-
-Test Case 3 - False Contradiction:  
-4WXX  
-WWXX  
-XX4W  
-XXWW
-
-* Checks if the rule correctly determines that there is no contradiction
-
-### No Number - NURI-CONT-0005
-
-Test Case 1 - No Number Surround Black:  
-XBX  
-BWB  
-XBX  
-
-* Checks if the rule correctly detects a white region at (1,1) surrounded by black
-
-Test Case 2 - All Cells Reachable:  
-WB7  
-XBX  
-XWX  
-
-* Checks if the rule correctly detects no contradiction in the board
-
-Test Case 3 - False No Number:  
-XBBX  
-BWXB  
-BX3B  
-XBBX  
-
-* Checks if the rule correctly detects no contradiction in the board
-
-### Too Few Spaces - NURI-CONT-0006
-
-Test Case 1 - Completely Enclosed Number:  
-XBX  
-B2B  
-XBX  
-
-* Checks if the rule correctly detects a completely enclosed isolated number at (1,1)
-
-Test Case 2 - Enclosed Region:  
-BBB  
-W4W  
-BBB  
-
-* Checks if the rule correcly detects a region with insifficient space
-
-Test Case 3 - False Too Few Spaces:  
-XBXXX  
-B2BXX  
-BWBX4  
-XBXXX  
-XXXXX  
-
-* Checks if the rule correctly detects no contradiction in the board
-
-### Too Many Spaces - NURI-CONT-0007
-
-Test Case 1 - Extraneous Space:  
-XWX  
-W2W  
-XWX  
-
-* Checks if the rule correctly detects a region with too many white cells
-
-Test Case 2 - Extra Diagonal Space:  
-2WB  
-BBW  
-XXX  
-
-* Checks if the rule correctly detects that there is no contradiction
 
 # Case Rule Tests
 
-### Black Or White - NURI-CASE-0001
-
-Test Case 1 - Simple Black or White:
-
-Input Board:  
-XXX  
-XXX  
-XXX  
-
-Generated Boards:  
-WXX  
-XXX  
-XXX  
-
-BXX  
-XXX  
-XXX  
-
-* Checks that the rule correctly correctly generates two boards that have the same size as the initial board.
-* Checks that the two generated boards have the same size, and are identical except for cell (0,0) which must be either black or white.
-* Checks that (0,0) is different for both boards.
+TODO:HERE
