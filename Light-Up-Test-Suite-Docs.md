@@ -33,37 +33,33 @@ Test Case 1 - Full Light Test:
 <img width="312" alt="FullLightTest" src="https://github.com/user-attachments/assets/84edcf87-d169-44c6-83db-c7af2d66b2a2">
 
 * Checks that the rule correctly detects that (1,3) and (3,3) are unable to be lit
-* Checks that the rule doesn't erroneously detect (0,0), (1,0), (1,0), and (3,2) as unable to be lit
+* Checks that the rule doesn't erroneously detect (0,0), (1,1), (1,0), and (3,2) as unable to be lit
 
-Test Case 2 - Corner Bottle Neck:  
-BWB  
-BXX  
-XXX  
+Test Case 2 - Cannot Light Test:  
 
-* Checks if the rule correctly detects a black bottle neck from the corner at (0,1)
+<img width="313" alt="CannotLightTest" src="https://github.com/user-attachments/assets/9c784f2b-9aaf-4509-9752-59e6de05cf58">
 
-Test Case 3 - False Bottle Neck:  
-BWX  
-BWX  
-XXX  
+* Checks that the rule correctly detects that (1,1) is unable to be lit
 
-* Checks if the rule detects that there is no bottleneck at (0,1)
+Test Case 3 - Can Light Test:  
 
-### Corner Black - NURI-BASC-0003
+<img width="314" alt="CanLightTest" src="https://github.com/user-attachments/assets/b9351aa4-eeff-49c0-ae8b-3580d4376439">
 
-Test Case 1 - Simple Corner Black:  
-BXB  
-B2X  
-BBX  
+* Checks that the rule doesn't erroneously detect a contradiction on the board
 
-* Checks if the rule correctly detects a corner black at (2,0)
+### Too Few Bulbs - LTUP-CONT-0003
 
-Test Case 2 - False Corner Black:  
-BXB  
-B2X  
-BXX  
+Test Case 1 - Too Few Bulbs Contradiction Rule:  
 
-* Checks that the rule does not erroneously detect a valid application of the rule at (2,0)
+<img width="314" alt="FullTooFewTest" src="https://github.com/user-attachments/assets/e41e2e54-72be-4e9e-a373-a658fecc6c1f">
+
+* Checks that the rule correctly detects that (1,1), (4,1), and (1,4) do not have sufficient bulbs surrounding the black tiles
+
+Test Case 2 - Too Few Simple Test:  
+
+<img width="316" alt="TooFew" src="https://github.com/user-attachments/assets/b9d6ebe8-f469-4db3-b530-ce9279404091">
+
+* Checks that the rule correctly detects that the center square (1,1) is impossible to satisfy
 
 ### Fillin Black - NURI-BASC-0004
 
