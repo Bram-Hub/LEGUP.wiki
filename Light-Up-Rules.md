@@ -55,7 +55,7 @@ Rule is a derivation of rule #2 and the goal state. There is no possible way for
 
 Rule comes directly from Rule #3. There is no way to satisfy a number in a black square
 
-### Many Bulbs
+### Too Many Bulbs
 
 [![bkc4sV.th.jpg](https://iili.io/bkc4sV.th.jpg)](https://freeimage.host/i/bkc4sV)
 
