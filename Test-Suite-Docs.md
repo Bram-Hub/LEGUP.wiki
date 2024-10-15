@@ -1,4 +1,6 @@
-Place individual test suite doc links below:
+[Here](https://github.com/Bram-Hub/LEGUP/wiki/Creating-a-Test-Suite) is a tutorial for creating tests.
+
+These are the existing test suite docs:
 
 # [Nurikabe Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Nurikabe-Test-Suite-Docs)
 
