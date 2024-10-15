@@ -1074,7 +1074,7 @@ public class NurikabeCellFactory extends ElementFactory {
 }
 ```
 
-### Note: Puzzles with modifiable non-cell objects (Not yet merged)
+### Note: Puzzles with modifiable non-cell objects
 
 _This is only necessary if the user can make non-cell changes while solving the puzzle_
 
