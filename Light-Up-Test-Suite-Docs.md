@@ -38,13 +38,13 @@ Test Case 1 - Finish Empty Test with One:
 
 <img width="313" alt="FinishEmptyWithOne" src="https://github.com/user-attachments/assets/585d8422-9ad9-4a47-980f-adcc5158408b">
 
-* TODO: HERE
+* Verifies that the rule logically holds when three cells adjacent to a "1" clue (located at (1,1)) are set to empty, ensuring other cells do not satisfy the rule.
 
 Test Case 2 - Finish Empty Test with Three:  
 
 <img width="311" alt="FinishEmptyWithThree" src="https://github.com/user-attachments/assets/f5be10d0-221e-484a-bac4-6116fa6852bd">
 
-* TODO: HERE
+* Verifies that the rule logically holds when one cell above a "3" clue (located at (1,1)) is set to empty, ensuring other cells follow the rule and other unrelated cells do not.
 
 ### Must Light - LTUP-BASC-0005
 
