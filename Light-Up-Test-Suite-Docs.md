@@ -149,10 +149,10 @@ Test Case 1 - Satisfy Number Test:
 
 <img width="313" alt="SatisfyNumber" src="https://github.com/user-attachments/assets/df2933f6-8e64-4f9d-a665-aa4ba66d9e44">
 
-* TODO: HERE
+* Verifies that the case rule correctly generates all valid board configurations for a specific numbered cell in the Light Up puzzle, ensuring that the expected number of cases (2) is produced.
 
 Test Case 2 - Satisfy Number Test Two:  
 
 <img width="314" alt="SatisfyNumberTwo" src="https://github.com/user-attachments/assets/bf31af55-74f0-4b05-a0f9-05d542be2902">
 
-* TODO: HERE
+* Verifies that the case rule generates the correct number of valid board configurations (6) for the specific numbered cell above.
