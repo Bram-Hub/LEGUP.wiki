@@ -52,7 +52,7 @@ Test Case 1 - Must Light Test:
 
 <img width="314" alt="MustLight" src="https://github.com/user-attachments/assets/eb9cd28f-2da4-4da8-95e2-fbccf0beb1a7">
 
-* TODO: HERE
+* Ensures that the rule logically holds when a bulb is placed at (1,2), verifying that the cell directly above follows the rule and other unrelated cells do not.
 
 
 # Contradiction Rule Tests
