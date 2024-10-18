@@ -24,7 +24,7 @@ Test Case 1 - Finish Bulb Test:
 
 <img width="314" alt="FinishWithBulbs" src="https://github.com/user-attachments/assets/a86f8b3b-2af5-4469-b60e-6653b4b628e7">
 
-* TODO: HERE
+* Verifies that the FinishWithBulbs rule is logically followed by checking that the rule is satisfied at the specific cell (1,0), while confirming that the rule fails at all other cells, except for the one logically connected to the rule.
 
 Test Case 2 - Finish Bulb Test with Three:  
 
