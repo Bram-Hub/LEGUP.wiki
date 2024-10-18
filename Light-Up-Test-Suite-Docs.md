@@ -30,7 +30,7 @@ Test Case 2 - Finish Bulb Test with Three:
 
 <img width="314" alt="FinishWithBulbsWithThree" src="https://github.com/user-attachments/assets/8f28ea0b-abcd-446e-b9e3-5ffcaa26febd">
 
-* TODO: HERE
+* Verifies that the rule logically holds when three bulbs are placed at specific cells (1,2), (0,1), and (2,1), while ensuring that other cells do not satisfy the rule.
 
 ### Finish with Empty - LTUP-BASC-0004
 
