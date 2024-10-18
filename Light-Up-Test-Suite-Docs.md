@@ -141,7 +141,7 @@ Test Case 1 - Light Or Empty Test:
 
 <img width="314" alt="LightOrEmpty" src="https://github.com/user-attachments/assets/2212b1f4-2a3a-4fa7-975b-193a294da6cd">
 
-* TODO: HERE
+* Verifies that the getCases function of the LightOrEmptyCaseRule class correctly generates the expected number of possible board configurations (two cases in this example).
 
 ### Satisfy Number - LTUP-CASE-0002
 
