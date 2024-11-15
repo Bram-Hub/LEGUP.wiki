@@ -45,7 +45,7 @@ cells A and B are next to each other. Take the number of cells in the vision of 
 
 ### Bomb Or Filled
 
-<img width="107" alt="BombOrFilled" src="https://github.com/user-attachments/assets/de9d78d6-1d7b-4104-8b9f-f4cbdd65d4e5">
+![BombOrFilled]<img width="107" alt="BombOrFilled" src="https://github.com/user-attachments/assets/de9d78d6-1d7b-4104-8b9f-f4cbdd65d4e5">
 
 An unknown cell must either contain a bomb or be empty
 
