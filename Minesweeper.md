@@ -8,7 +8,7 @@ The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will adv
 # Rules
 
 1. Each Unset cell must be changed to either Bomb or Empty
-2. Each Clue cell (cell with a number 1-8) must see that number of Bomb cells. A cell sees itself and its eight neighbors. 
+2. Each Clue cell (cell with a number 1-8) must see that number of Bomb cells. A cell sees its eight neighbors. 
 3. Every Bomb cell must see at least one Clue cell.
 
 
