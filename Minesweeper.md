@@ -1,4 +1,4 @@
-# Minesweeper (Rules not completed)
+# Minesweeper (WIP but more real than the other minesweeper WIP)
 
 Minesweeeper is a puzzle where each cell is a bomb, empty, clue, or unknown. The goal of the puzzle is to determine if each unknown cell must contain a bomb or be empty according to the rules.
 
