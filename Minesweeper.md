@@ -37,8 +37,7 @@ Say clue cells A and B are next to each other. Take the number of bomb cells in 
 ### OneTwoBomb
 
 ![OneTwoBomb](https://github.com/user-attachments/assets/54b96766-8e34-4556-bb0e-a94d783a7b0a)
-
-Say clue 
+ 
 Say clue cells A and B are next to each other. Take the number of bomb cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, and call it c. Then there are B - A + c Bombs in the part of the vision of B that does not overlap with the vision of A.
 
 ## Case Rules
