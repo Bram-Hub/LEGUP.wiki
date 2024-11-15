@@ -49,9 +49,9 @@ cells A and B are next to each other. Take the number of cells in the vision of 
 
 An unknown cell must either contain a bomb or be empty
 
-### Satisfy Clue
+### Satisfy C
 
-![SafisfyClue](https://github.com/user-attachments/assets/626ffe5a-a2cb-454b-a094-23ced1f30b3b)
+![SafisfyClue](https://github.com/user-attachments/assets/fc5f565b-ada6-4474-8151-2baf6afbbd94)
 
 Every possible way for the unknown cells around a clue to be filled with a bomb or empty according to the number of the clue
 
