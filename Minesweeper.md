@@ -1,0 +1,36 @@
+# Minesweeper (Rules not completed)
+
+Minesweeeper is a puzzle with unknown squares shown in gray. The goal of the puzzle is to determine if each square must contain a bomb or not according to the rules.
+
+The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Bomb or Bomb -> Empty and right clicking on a tile will detract the cycle by one color (Empty -> Bomb or Bomb -> Unset. The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
+
+
+# Rules
+
+1. Each Unset cell must be either Bomb or Empty
+2. Each Clue cell (cell with a number 1-8) must see that number of Bomb cells. A cell sees itself and its eight neighbors. 
+3. Every Bomb cell must see at least one Clue cell.
+
+
+# LEGUP Proof Rules
+
+## Direct Rules
+
+### Must Contain Bomb
+
+For at least one of the clues that the a cell sees, the number of unset tiles plus the number of bomb tiles in that clue's vision must be equal to the clue number for the cell to be a bomb.
+
+### Must Not Contain Bomb
+
+For at least one of the clues that a cell sees, the number of bombs that the clue sees must be equal to the clue number for the cell to be empty. It is also possible that the cell does not see any clues, which also must mean it is empty.
+
+## OneOneEmpty
+
+Say clue cells A and B are next to each other. Take the number of cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, call it c. Then there are B - A + c Bombs in the vision of B that does not overlap with the vision of A.
+
+## OneTwoBomb
+
+Say clue cells A and B are next to each other. Take the number of cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, call it c. Then there are B - A + c Bombs in the vision of B that does not overlap with the vision of A.
+
+
+
