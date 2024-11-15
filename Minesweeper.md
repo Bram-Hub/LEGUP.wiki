@@ -51,7 +51,7 @@ An unknown cell must either contain a bomb or be empty
 
 ### Satisfy Clue
 
-<img width="128" alt="Satisfy_Flag" src="https://github.com/user-attachments/assets/626ffe5a-a2cb-454b-a094-23ced1f30b3b">
+![Idk](https://github.com/user-attachments/assets/626ffe5a-a2cb-454b-a094-23ced1f30b3b)
 
 Every possible way for the unknown cells around a clue to be filled with a bomb or empty according to the number of the clue
 
