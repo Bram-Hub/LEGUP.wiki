@@ -18,6 +18,8 @@ The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will adv
 
 ### Must Contain Bomb
 
+![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
+
 For at least one of the clues that the a cell sees, the number of unset tiles plus the number of bomb tiles in that clue's vision must be equal to the clue number for the cell to be a bomb.
 
 ### Must Not Contain Bomb
