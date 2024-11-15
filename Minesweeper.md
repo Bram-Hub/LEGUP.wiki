@@ -16,13 +16,13 @@ The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will adv
 
 ## Direct Rules
 
-### Fill With Bombs
+### Finish With Bombs
 
 ![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
 
 For at least one of the clues that the an unset cell sees, the number of unset tiles plus the number of bomb tiles in that clue's vision must be equal to the clue number for the cell to be a bomb.
 
-### Fill with Empty
+### Finish with Empty
 
 ![MustNotBeBomb](https://github.com/user-attachments/assets/180d4ac2-a5cd-4d95-bd3a-ee36ef86b6e7)
 
