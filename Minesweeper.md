@@ -1,6 +1,6 @@
 # Minesweeper (Rules not completed)
 
-Minesweeeper is a puzzle with unknown squares shown in gray. The goal of the puzzle is to determine if each square must contain a bomb or not according to the rules.
+Minesweeeper is a puzzle where each cell is a bomb, empty, clue, or unknown. The goal of the puzzle is to determine if each unknown cell must contain a bomb or be empty according to the rules.
 
 The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Bomb or Bomb -> Empty and right clicking on a tile will detract the cycle by one color (Empty -> Bomb or Bomb -> Unset. The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
 
