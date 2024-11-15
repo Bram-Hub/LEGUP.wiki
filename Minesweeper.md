@@ -24,15 +24,22 @@ For at least one of the clues that the a cell sees, the number of unset tiles pl
 
 ### Must Not Contain Bomb
 
+![MustNotBeBomb](https://github.com/user-attachments/assets/180d4ac2-a5cd-4d95-bd3a-ee36ef86b6e7)
+
 For at least one of the clues that a cell sees, the number of bombs that the clue sees must be equal to the clue number for the cell to be empty. It is also possible that the cell does not see any clues, which also must mean it is empty.
 
 ## OneOneEmpty
+
+![OneOneEmpty](https://github.com/user-attachments/assets/9745fae9-dc5d-4d9d-bb67-b3b4d35e48b4)
 
 Say clue cells A and B are next to each other. Take the number of cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, call it c. Then there are B - A + c Bombs in the vision of B that does not overlap with the vision of A.
 
 ## OneTwoBomb
 
-Say clue cells A and B are next to each other. Take the number of cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, call it c. Then there are B - A + c Bombs in the vision of B that does not overlap with the vision of A.
+![OneTwoBomb](https://github.com/user-attachments/assets/54b96766-8e34-4556-bb0e-a94d783a7b0a)
+
+Say clue 
+cells A and B are next to each other. Take the number of cells in the vision of cell A that does not overlap with the vision of cell B, and subtract that number from A, call it c. Then there are B - A + c Bombs in the vision of B that does not overlap with the vision of A.
 
 
 
