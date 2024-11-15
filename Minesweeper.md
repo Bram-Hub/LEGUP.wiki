@@ -1,6 +1,6 @@
 # Minesweeper (WIP but more real than the other minesweeper WIP)
 
-Minesweeeper is a puzzle where each cell is a bomb, empty, clue, or unknown. The goal of the puzzle is to determine if each unknown cell must contain a bomb or be empty according to the rules.
+Minesweeeper is a puzzle where each cell is a bomb, empty, unknown, or number. The goal of the puzzle is to determine if each unknown cell must contain a bomb or be empty according to the rules.
 
 The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Bomb or Bomb -> Empty) and right clicking on a tile will detract the cycle by one state (Empty -> Bomb or Bomb -> Unset). The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
 
@@ -8,7 +8,7 @@ The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will adv
 # Rules
 
 1. Each Unset cell must be changed to either Bomb or Empty
-2. Each Clue cell (cell with a number 1-8) must see that number of Bomb cells. A cell sees its eight neighbors. 
+2. Each Number cell (cell with a number 1-8) must see that number of Bomb cells. A cell sees its eight neighbors. 
 3. Every Bomb cell must see at least one Clue cell.
 
 
@@ -16,13 +16,13 @@ The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will adv
 
 ## Direct Rules
 
-### Must Contain Bomb
+### Fill With Bombs
 
 ![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
 
 For at least one of the clues that the an unset cell sees, the number of unset tiles plus the number of bomb tiles in that clue's vision must be equal to the clue number for the cell to be a bomb.
 
-### Must Not Contain Bomb
+### Fill with Empty
 
 ![MustNotBeBomb](https://github.com/user-attachments/assets/180d4ac2-a5cd-4d95-bd3a-ee36ef86b6e7)
 
@@ -42,13 +42,13 @@ Say clue cells A and B are next to each other. Take the number of bomb cells in 
 
 ## Case Rules
 
-### Bomb Or Filled
+### Bomb Or Empty
 
 ![BombOrFilled](https://github.com/user-attachments/assets/de9d78d6-1d7b-4104-8b9f-f4cbdd65d4e5)
 
 An unknown cell must either contain a bomb or be empty
 
-### Satisfy Clue
+### Satisfy Numbee
 
 ![SafisfyClue](https://github.com/user-attachments/assets/fc5f565b-ada6-4474-8151-2baf6afbbd94)
 
@@ -56,13 +56,13 @@ Every possible way for the unknown cells around a clue to be filled with a bomb 
 
 ## Contradiction Rules
 
-### Less Bombs than Clue 
+### Too Few Bombs 
 
 ![TooFewBombs](https://github.com/user-attachments/assets/ad3e0464-725d-40fc-9cad-ee8e0d295929)
 
 The maximum number of bombs around a clue, by adding up the bomb cells and unknown cells, is less than the number of the clue
 
-### More Bombs than Clue
+### Too Many Bombs
 
 ![TooManyBombs](https://github.com/user-attachments/assets/1056006f-685b-4800-b559-a974f195842f)
 
