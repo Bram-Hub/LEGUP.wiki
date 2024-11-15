@@ -2,7 +2,7 @@
 
 Minesweeeper is a puzzle where each cell is a bomb, empty, clue, or unknown. The goal of the puzzle is to determine if each unknown cell must contain a bomb or be empty according to the rules.
 
-The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Bomb or Bomb -> Empty and right clicking on a tile will detract the cycle by one state (Empty -> Bomb or Bomb -> Unset. The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
+The cycle of tiles is { Unset, Bomb, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Bomb or Bomb -> Empty and right clicking on a tile will detract the cycle by one state (Empty -> Bomb or Bomb -> Unset). The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
 
 
 # Rules
