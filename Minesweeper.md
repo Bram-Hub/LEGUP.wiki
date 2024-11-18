@@ -48,7 +48,7 @@ Say clue cells A and B are next to each other. Take the number of bomb cells in 
 
 An unknown cell must either contain a bomb or be empty
 
-### Satisfy Numbee
+### Satisfy Number
 
 ![SafisfyClue](https://github.com/user-attachments/assets/fc5f565b-ada6-4474-8151-2baf6afbbd94)
 
