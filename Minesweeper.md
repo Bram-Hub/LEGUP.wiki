@@ -9,7 +9,7 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 
 1. Each Unset cell must be changed to either Mine or Empty
 2. Each Number cell (cell with a number 1-8) must see that number of Mine cells. A cell sees its eight neighbors. 
-3. Every Mine cell must see at least one Clue cell.
+3. Every Mine cell must see at least one Number cell.
 
 
 # LEGUP Proof Rules
@@ -20,13 +20,13 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 
 ![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
 
-For at least one of the clues that the an unset cell sees, the number of unset tiles plus the number of mine tiles in that clue's vision must be equal to the clue number for the cell to be a mine.
+For at least one of the numbers that the an unset cell sees, the amount of unset tiles plus the number of mine tiles in the number cell's vision must be equal to its number for the cell to be a mine.
 
 ### Finish with Empty
 
 ![MustNotBeBomb](https://github.com/user-attachments/assets/180d4ac2-a5cd-4d95-bd3a-ee36ef86b6e7)
 
-For at least one of the clues that an unset cell sees, the number of mines that the clue sees must be equal to the clue number for the unset cell to be empty. It is also possible that the cell does not see any clues, which also must mean it is empty.
+For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. It is also possible that the cell does not see any number cells, which also must mean it is empty.
 
 ### Non Touching Shared Empty
 
@@ -52,7 +52,7 @@ An unknown cell must either contain a mine or be empty
 
 ![SafisfyClue](https://github.com/user-attachments/assets/fc5f565b-ada6-4474-8151-2baf6afbbd94)
 
-Every possible way for the unknown cells around a clue to be filled with a mine or empty according to the number of the clue
+Every possible way for the unknown cells around a number to be filled with a mine or empty according to its number
 
 ## Contradiction Rules
 
@@ -60,12 +60,12 @@ Every possible way for the unknown cells around a clue to be filled with a mine 
 
 ![TooFewBombs](https://github.com/user-attachments/assets/ad3e0464-725d-40fc-9cad-ee8e0d295929)
 
-The maximum number of mines around a clue, by adding up the mine cells and unknown cells, is less than the number of the clue
+A number cell can not have less than it's number of mines around it
 
 ### Too Many Bombs
 
 ![TooManyBombs](https://github.com/user-attachments/assets/1056006f-685b-4800-b559-a974f195842f)
 
-There are more mines around a clue than the number of the clue
+A number cell can not have more than it's number of mines around it
 
 
