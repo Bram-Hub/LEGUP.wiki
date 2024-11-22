@@ -16,7 +16,7 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 
 ## Direct Rules
 
-### Finish With Mine
+### Finish With Mines
 
 ![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
 
