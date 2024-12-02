@@ -2,7 +2,7 @@
 
 Minesweeeper is a puzzle where each cell is a mine, empty, unknown, or number. The goal of the puzzle is to determine if each unknown cell must contain a mine or be empty according to the rules.
 
-The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Mine or Mine -> Empty) and right clicking on a tile will detract the cycle by one state (Empty -> Mine or Mine -> Unset). The cycle does not wrap around, so for example a left click on an Empty tile will do nothing.
+The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will advance the cycle by one state (Unset -> Mine or Mine -> Empty or Empty -> Unset) and right clicking on a tile will detract the cycle by one state (Empty -> Mine or Mine -> Unset or Unset -> Empty). 
 
 
 # Rules
