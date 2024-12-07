@@ -68,4 +68,8 @@ A number cell can not have less than it's number of mines around it
 
 A number cell can not have more than it's number of mines around it
 
+### isolate Mine
 
+![IsolateMine](https://github.com/user-attachments/assets/67f2dce1-a84e-4b6d-82ab-0e9415710ed5)
+
+A mine cell must be able to see a number cell
