@@ -2,6 +2,7 @@
 * [Home][home]
 * [For Developers][dev]
     * [Programming Standards][standards]
+    * [Naming Convention][convention]
     * [Developer Setup Guide][dev_setup]
     * [Alternative Developer Setup Guide (linux)][dev_setup_linux]
     * [Pointers for Getting Started][pointers_for_getting_started]
@@ -34,6 +35,7 @@
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
+[convention]: https://github.com/Bram-Hub/LEGUP/wiki/Project-Convention
 [dev]: https://github.com/Bram-Hub/Legup/wiki/For-Developers
 [dev_setup]: https://github.com/Bram-Hub/Legup/wiki/Developer-Setup-Guide
 [dev_setup_linux]: https://github.com/Bram-Hub/LEGUP/wiki/Alternative-Developer-Setup-Guide-(Linux)
