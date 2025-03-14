@@ -1,4 +1,4 @@
-# Minesweeper (WIP but mostly done)
+# Minesweeper (the real version)
 
 Minesweeeper is a puzzle where each cell is a mine, empty, unknown, or number. The goal of the puzzle is to determine if each unknown cell must contain a mine or be empty according to the rules.
 
@@ -11,6 +11,7 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 2. Each Number cell (cell with a number 1-8) must see that number of Mine cells. A cell sees its eight neighbors. 
 3. Every Mine cell must see at least one Number cell.
 
+Notice: LEGUP minesweeper is a bit different from minesweeper on other platforms. In order to make it possible to do proofs, randomness and revealed information do not exist in LEGUP minesweeper.
 
 # LEGUP Proof Rules
 
