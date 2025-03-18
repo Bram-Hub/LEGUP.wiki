@@ -19,33 +19,33 @@ Notice: LEGUP minesweeper is a bit different from minesweeper on other platforms
 
 ### Finish With Mines
 
-![MustBeBomb](https://github.com/user-attachments/assets/c5f8fb3c-6871-4927-abed-cb94d67b3591)
+![FinishWithMines](https://github.com/user-attachments/assets/1c29b91b-db9b-4017-9d93-110c96e80a63)
 
 For at least one of the numbers that the an unset cell sees, the amount of unset tiles plus the number of mine tiles in the number cell's vision must be equal to its number for the cell to be a mine.
 
 ### Finish with Empty
 
-![MustNotBeBomb](https://github.com/user-attachments/assets/180d4ac2-a5cd-4d95-bd3a-ee36ef86b6e7)
+![FinishWithEmpty](https://github.com/user-attachments/assets/8d92030f-9885-48c7-a232-52cf1e9cb9eb)
 
 For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. It is also possible that the cell does not see any number cells, which also must mean it is empty.
 
-### Non Touching Shared Empty
+### Non Touching Shared Mine
 
-![OneOneEmpty](https://github.com/user-attachments/assets/9745fae9-dc5d-4d9d-bb67-b3b4d35e48b4)
+![NonSharedMine](https://github.com/user-attachments/assets/8691d6f4-db0f-4a44-9492-69744ced55ee)
 
 Adjacent cells with numbers have the same difference in mine in their unshared regions as the difference in their numbers
 
-### Non Touching Shared Bomb
+### Non Touching Shared Empty
 
-![OneTwoBomb](https://github.com/user-attachments/assets/54b96766-8e34-4556-bb0e-a94d783a7b0a)
- 
+![NonSharedEmpty](https://github.com/user-attachments/assets/b4d8d5bd-19d0-4064-a4f2-0d8cb8068da0)
+
 Adjacent cells with numbers have the same difference in mine in their unshared regions as the difference in their numbers
 
 ## Case Rules
 
 ### Mine Or Empty
 
-![BombOrFilled](https://github.com/user-attachments/assets/de9d78d6-1d7b-4104-8b9f-f4cbdd65d4e5)
+<img width="107" alt="MineOrEmpty" src="https://github.com/user-attachments/assets/585432ba-6f58-487c-ab4d-b7cd695d2474" />
 
 An unknown cell must either contain a mine or be empty
 
