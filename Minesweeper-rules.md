@@ -1,4 +1,4 @@
-# Minesweeper (the real version)
+# Minesweeper
 
 Minesweeeper is a puzzle where each cell is a mine, empty, unknown, or number. The goal of the puzzle is to determine if each unknown cell must contain a mine or be empty according to the rules.
 
@@ -33,13 +33,13 @@ For at least one of the numbers that an unset cell sees, the amount of mines tha
 
 ![NonSharedMine](https://github.com/user-attachments/assets/8691d6f4-db0f-4a44-9492-69744ced55ee)
 
-Adjacent cells with numbers have the same difference in mine in their unshared regions as the difference in their numbers
+Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
 
 ### Non Touching Shared Empty
 
 ![NonSharedEmpty](https://github.com/user-attachments/assets/b4d8d5bd-19d0-4064-a4f2-0d8cb8068da0)
 
-Adjacent cells with numbers have the same difference in mine in their unshared regions as the difference in their numbers
+Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
 
 ## Case Rules
 
@@ -47,13 +47,13 @@ Adjacent cells with numbers have the same difference in mine in their unshared r
 
 <img width="300" alt="MineOrEmpty" src="https://github.com/user-attachments/assets/585432ba-6f58-487c-ab4d-b7cd695d2474" />
 
-An unknown cell must either contain a mine or be empty
+An unset cell must either contain a mine or be empty
 
 ### Satisfy Number
 
 <img width="300" alt="SatisfyNumber" src="https://github.com/user-attachments/assets/30e39ee2-9f62-409a-8089-d3d16b99369b" />
 
-Every possible way for the unknown cells around a number to be filled with a mine or empty according to its number
+Every possible way for the unset cells around a number to be filled with a mine or empty according to its number
 
 ## Contradiction Rules
 
