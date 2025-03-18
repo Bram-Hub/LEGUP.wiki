@@ -45,32 +45,32 @@ Adjacent cells with numbers have the same difference in mine in their unshared r
 
 ### Mine Or Empty
 
-<img width="107" alt="MineOrEmpty" src="https://github.com/user-attachments/assets/585432ba-6f58-487c-ab4d-b7cd695d2474" />
+<img width="300" alt="MineOrEmpty" src="https://github.com/user-attachments/assets/585432ba-6f58-487c-ab4d-b7cd695d2474" />
 
 An unknown cell must either contain a mine or be empty
 
 ### Satisfy Number
 
-![SafisfyClue](https://github.com/user-attachments/assets/fc5f565b-ada6-4474-8151-2baf6afbbd94)
+<img width="300" alt="SatisfyNumber" src="https://github.com/user-attachments/assets/30e39ee2-9f62-409a-8089-d3d16b99369b" />
 
 Every possible way for the unknown cells around a number to be filled with a mine or empty according to its number
 
 ## Contradiction Rules
 
-### Too Few Bombs 
+### Too Few Mines
 
-![TooFewBombs](https://github.com/user-attachments/assets/ad3e0464-725d-40fc-9cad-ee8e0d295929)
+![TooFewMines](https://github.com/user-attachments/assets/bebc98c3-988e-44d1-80a4-6a1fd8cd0656)
 
 A number cell can not have less than it's number of mines around it
 
-### Too Many Bombs
+### Too Many Mines
 
-![TooManyBombs](https://github.com/user-attachments/assets/1056006f-685b-4800-b559-a974f195842f)
+![TooManyMines](https://github.com/user-attachments/assets/f8b0b736-a19b-4979-933c-c58fa2f09e0c)
 
 A number cell can not have more than it's number of mines around it
 
 ### isolate Mine
 
-![IsolateMine](https://github.com/user-attachments/assets/c1ba9ed4-c000-4749-9c88-1949b90211b1)
+![IsolateMine](https://github.com/user-attachments/assets/4c08db6e-a218-4c01-98ed-016fa6453448)
 
 A mine cell must be able to see a number cell
