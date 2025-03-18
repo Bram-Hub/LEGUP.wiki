@@ -69,7 +69,7 @@ A number cell can not have less than it's number of mines around it
 
 A number cell can not have more than it's number of mines around it
 
-### isolate Mine
+### Isolate Mine
 
 ![IsolateMine](https://github.com/user-attachments/assets/4c08db6e-a218-4c01-98ed-016fa6453448)
 
