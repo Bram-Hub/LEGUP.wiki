@@ -10,16 +10,11 @@ There are currently 6 different goals:
 5. Prove the cell(s) has a specific value
 6. Prove the cell(s) can have multiple values
 
-All of these should be applicable to every puzzle type.
+All of these should apply to every puzzle type. The first two are the default goal, which is typically unnecessary to explain.
 
 The Proof conditions for specific cells can be visualized as a 2x2 grid
-------------------------------------------------------
+
 |                 | Given Type    | Unspecified Type |
 | --------------- | ------------- | ---------------- |
 | One Value       | Goal 3        | Goal 5           |
 | Multiple Values | Goal 4        | Goal 6           |
-------------------------------------------------------
-
-## Default Goal
-
-The default goal is to find all solutions. 
