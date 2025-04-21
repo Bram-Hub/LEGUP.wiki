@@ -27,7 +27,7 @@ For at least one of the numbers that the an unset cell sees, the amount of unset
 
 ![FinishWithEmpty](https://github.com/user-attachments/assets/8d92030f-9885-48c7-a232-52cf1e9cb9eb)
 
-For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. It is also possible that the cell does not see any number cells, which also must mean it is empty.
+For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. 
 
 ### Non Touching Shared Mine
 
