@@ -7,9 +7,9 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 
 # Rules
 
-1. Each Unset cell must be changed to either Mine or Empty
-2. Each Number cell (cell with a number 1-8) must see that number of Mine cells. A cell sees its eight neighbors. 
-3. A cell that does not see any Number cells may either be Mine or Empty
+1. Each unset cell must be changed to either Mine or Empty
+2. Each number cell (cell with a number 1-8) must see that number of Mine cells. A cell sees its eight neighbors. 
+3. A cell that does not see any number cells may either be mine or empty
 
 Notice: LEGUP minesweeper is a bit different from minesweeper on other platforms. In order to make it possible to do proofs, randomness and revealed information do not exist in LEGUP minesweeper.
 
