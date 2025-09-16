@@ -5,7 +5,9 @@ The LEGUP repository can be daunting at first glance. Here is some general start
 ## Puzzle Statuses
 ### Fully Functioning
 These are the puzzles that are fully functioning. If you are new to LEGUP and want to get used to the software, you should first take a look at these puzzles:
+* Binary
 * Light Up
+* Minesweeper
 * Nurikabe
 * Short Truth Table
 * Tree Tent
@@ -13,24 +15,22 @@ These are the puzzles that are fully functioning. If you are new to LEGUP and wa
 
 ### Actively In Development
 These are the puzzles that are midway through development. They are at various points in the development process.
-* Minesweeper
-* Sudoku
 * Star Battle
 
 ### Just started development
 We do not recommend using these puzzles to get acquainted with the software, as they have major functionality that has not been implemented yet.
 * Battleship
+* Masyu
 
 ### Mid-way through development
 While you can use these puzzles to get acquainted with the software, expect there to be bugs (documenting these bugs would be greatly appreciated).
-* Hey Awake
-* Masyu
 * Thermometer
+* Yin Yang (branch)
+* Kakurasu (branch)
 
 ### Mostly through development
 These puzzles are mostly done and are only missing a test suite. You can use these puzzles to get acquainted with the software, and you may come across a few bugs (documenting these bugs would be greatly appreciated).
 * Fill-A-Pix
-* Binary
 
 ## Where exactly is the code?
 Most likely, the path for the code you are looking for from the repository root is located in `src/main/java/edu/rpi/legup`. 
