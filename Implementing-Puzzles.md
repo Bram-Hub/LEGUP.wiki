@@ -117,6 +117,9 @@ public class NurikabeCell extends GridCell<Integer> {
         copy.setGiven(isGiven);
         return copy;
     }
+
+    @Override
+    public boolean isKnown() {return data != -2;}
 }
 ```
 Finally, we create our `NurikabeBoard`:
@@ -903,8 +906,11 @@ the `initializeBoard()` method.
 ```java
 package edu.rpi.legup.puzzle.nurikabe;
 
+import edu.rpi.legup.model.Goal;
+import edu.rpi.legup.model.GoalType;
 import edu.rpi.legup.model.PuzzleImporter;
 import edu.rpi.legup.save.InvalidFileFormatException;
+import java.awt.*;
 import org.w3c.dom.Element;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
@@ -941,6 +947,24 @@ public class NurikabeImporter extends PuzzleImporter {
 
             if (nurikabeBoard == null) {
                 throw new InvalidFileFormatException("nurikabe Importer: invalid board dimensions");
+            }
+
+            if (boardElement.getElementsByTagName("goal").getLength() != 0) {
+                Element goalElement = (Element) boardElement.getElementsByTagName("goal").item(0);
+                Goal goal = puzzle.getFactory().importGoal(goalElement, nurikabeBoard);
+
+                NodeList cellList = goalElement.getElementsByTagName("cell");
+                for (int i = 0; i < cellList.getLength(); i++) {
+                    NurikabeCell cell =
+                            (NurikabeCell)
+                                    puzzle.getFactory()
+                                            .importCell(cellList.item(i), nurikabeBoard);
+                    goal.addCell(cell);
+                }
+                puzzle.setGoal(goal);
+            } else {
+                Goal goal = new Goal(null, GoalType.DEFAULT);
+                puzzle.setGoal(goal);
             }
 
             int width = nurikabeBoard.getWidth();
