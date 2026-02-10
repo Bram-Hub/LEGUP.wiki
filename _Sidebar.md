@@ -1,17 +1,5 @@
 # LEGUP Wiki
 * [Home][home]
-* [For Developers][dev]
-    * [Programming Standards][standards]
-    * [Naming Convention][convention]
-    * [Developer Setup Guide][dev_setup]
-    * [Alternative Developer Setup Guide (linux)][dev_setup_linux]
-    * [Pointers for Getting Started][pointers_for_getting_started]
-    * [Guide to Implementing Puzzles][implementing_puzzles]
-    * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
-    * [Native Binary Compilation Information for Windows][windows_installer_compilation]
-    * [Test Suite Documentation][test_docs] 
-    * [UML Diagrams][puzzle_umls]
-    * [Notes for a Future Rewrite][rewrite_notes]
 * For End Users
     * [User Setup Guide][user_setup]
         * [Troubleshooting on Windows][windows_troubleshooting]
@@ -33,6 +21,18 @@
         * [Fill-A-Pix Tutorial][Fill-A-Pix_tutorial]
             * [Fill-A-Pix Strategy Guide][fillapix_strategies]
         * [Sudoku Tutorial][Sudoku_Tutorial]
+* [For Developers][dev]
+    * [Programming Standards][standards]
+    * [Naming Convention][convention]
+    * [Developer Setup Guide][dev_setup]
+    * [Alternative Developer Setup Guide (linux)][dev_setup_linux]
+    * [Pointers for Getting Started][pointers_for_getting_started]
+    * [Guide to Implementing Puzzles][implementing_puzzles]
+    * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
+    * [Native Binary Compilation Information for Windows][windows_installer_compilation]
+    * [Test Suite Documentation][test_docs] 
+    * [UML Diagrams][puzzle_umls]
+    * [Notes for a Future Rewrite][rewrite_notes]
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
