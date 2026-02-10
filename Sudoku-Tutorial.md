@@ -28,6 +28,7 @@ For some cell, there is no number which can be legally placed there.
 
 The solver has reached a rule-breaking scenario. In some column or region or row, some digit appears more than once.
 ## Direct Rules
+LEGUP's Direct rule-group is for when the solver has the opportunity to use the principal rules of Sudoku to say with certainty where a certain number belongs. 
 ### Last Cell for Number
 > This is the only cell open in its group for some number.
 
