@@ -9,7 +9,8 @@
     * [Guide to Implementing Puzzles][implementing_puzzles]
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
-    * [Test Suite Documentation][test_docs]
+    * [Test Suite Documentation][test_docs] 
+    * [UML Diagrams][puzzle_umls]
     * [Notes for a Future Rewrite][rewrite_notes]
 * For End Users
     * [User Setup Guide][user_setup]
@@ -41,6 +42,7 @@
 [dev_setup_linux]: https://github.com/Bram-Hub/LEGUP/wiki/Alternative-Developer-Setup-Guide-(Linux)
 [user_setup]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide
 [test_docs]: https://github.com/Bram-Hub/LEGUP/wiki/Test-Suite-Docs
+[puzzle_umls]: https://github.com/Bram-Hub/LEGUP/wiki/Puzzle-UMLs
 [windows_troubleshooting]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide#troubleshooting-on-windows
 [macos_troubleshooting]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide#troubleshooting-on-windows
 [pointers_for_getting_started]: https://github.com/Bram-Hub/Legup/wiki/Some-Pointers-for-Getting-Started
