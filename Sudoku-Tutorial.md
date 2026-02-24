@@ -7,15 +7,15 @@ There are three principal rules of Sudoku.
 3. The REGION rule: Within each 3x3 region, each of the digits 1 through 9 must appear *exactly once*.
 ## Contradiction Rules
 In LEGUP's sudoku, the Contradiction rule-group is based on the idea of *reductio ad absurdum*; the point is that the solver can narrow down the number of possibilities for a cell by proving that some of them will lead to a rule-breaking scenario.
-### No Cell for Number (Column)
+### No Cell for Number - Column
 > Process of elimination yields no valid numbers for an empty cell in a column.
 
 In some column, for a certain number, none of the 'given cells' contain that number and there are no 'playing cells' which can legally hold that number.
-### No Cell for Number (Region)
+### No Cell for Number - Region
 > Process of elimination yields no valid numbers for an empty cell in a region.
 
 In some region, for a certain number, none of the 'given cells' contain that number and there are no 'playing cells' which can legally hold that number.
-### No Cell for Number (Row)
+### No Cell for Number - Row
 > Process of elimination yields no valid numbers for an empty cell in a row.
 
 In some row, for a certain number, none of the 'given cells' contain that number and there are no 'playing cells' which can legally hold that number.
