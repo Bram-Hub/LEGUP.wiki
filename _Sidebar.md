@@ -29,6 +29,7 @@
     * [Pointers for Getting Started][pointers_for_getting_started]
     * [Guide to Implementing Puzzles][implementing_puzzles]
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
+    * [Template for the Wiki][puzzle_template]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
     * [Test Suite Documentation][test_docs] 
     * [UML Diagrams][puzzle_umls]
@@ -66,3 +67,4 @@
 [fillapix_strategies]: https://github.com/Bram-Hub/LEGUP/wiki/Fillapix-Strategy-Guide
 [Sudoku_Tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Sudoku-Tutorial
 [rewrite_notes]: https://github.com/Bram-Hub/LEGUP/wiki/Notes-for-a-Future-Rewrite-of-LEGUP
+[puzzle_template]:https://github.com/Bram-Hub/LEGUP/wiki/Template-for-Puzzle-Wikis
