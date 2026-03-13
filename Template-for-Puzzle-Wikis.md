@@ -2,7 +2,7 @@
 A general quick description of the puzzle. Describing the board and stating the goal of the puzzle.
 
 ### Interactions 
-list of How to interact with the puzzle
+List of how to interact with the puzzle.
 
 ### Definitions 
 
@@ -15,18 +15,18 @@ List of the rules for the puzzle
 
 ## Case Rules
 ### Name of the rule
-   image of icon
+   Image of icon
 
-   description of the rule
+   Description of the rule
 
 ## Contradiction Rules
 ### Name of the rule
-   image of icon
+   Image of icon
 
-   description of the rule
+   Description of the rule
 
 ## Direct Rules
 ### Name of the rule
-   image of icon
+   Image of icon
 
-   description of the rule
+   Description of the rule
