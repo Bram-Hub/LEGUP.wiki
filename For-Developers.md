@@ -42,18 +42,18 @@
 [dev_setup_linux]: https://github.com/Bram-Hub/LEGUP/wiki/Alternative-Developer-Setup-Guide-(Linux)
 [pointers_for_getting_started]: https://github.com/Bram-Hub/Legup/wiki/Some-Pointers-for-Getting-Started
 [implementing_puzzles]: https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles
-[Organization_Classes]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#organization-and-classes
-[adding-rules]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#adding-rules
-[gui]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#gui 
+[Organization_Classes]: https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles#organization-and-classes
+[adding-rules]: https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles#adding-rules
+[gui]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles#gui 
 
 [implementing-puzzle-editor-functionality]: https://github.com/Bram-Hub/Legup/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle
-[enable-puzzle-file-creation]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#enabling-puzzle-file-creation 
-[specifying-valid-board-dimensions]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#specifying-valid-board-dimensions 
- [creating-tiles]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#creating-tiles
-[initializing-an-empty-puzzle-from-row-and-column-input]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#initializing-an-empty-puzzle-from-row-and-column-input
-[initializing-an-empty-puzzle-from-text-input]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#initializing-an-empty-puzzle-from-text-input
-[implementing-cell-modification-functionality]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#implementing-cell-modification-functionality
-[implementing-the-ability-to-save-files]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle/_edit#implementing-the-ability-to-save-files
+[enable-puzzle-file-creation]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#enabling-puzzle-file-creation 
+[specifying-valid-board-dimensions]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#specifying-valid-board-dimensions 
+ [creating-tiles]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#creating-tiles
+[initializing-an-empty-puzzle-from-row-and-column-input]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#initializing-an-empty-puzzle-from-row-and-column-input
+[initializing-an-empty-puzzle-from-text-input]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#initializing-an-empty-puzzle-from-text-input
+[implementing-cell-modification-functionality]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#implementing-cell-modification-functionality
+[implementing-the-ability-to-save-files]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#implementing-the-ability-to-save-files
 
 [puzzle-files-importing-and-exporting]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#puzzle-files-importing-and-exporting 
 [puzzle_template]:https://github.com/Bram-Hub/LEGUP/wiki/Template-for-Puzzle-Wikis
