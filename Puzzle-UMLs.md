@@ -1,8 +1,6 @@
 # Contents
 This is where all the UMLs of the puzzles are stored. For simplicity only the main puzzle files are shown and not the rules. You can see the general trends in puzzle structure that can be traced back to the [general structure](https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles) of Legup but also unique attributes that allow for extra functionality.
 
-# Generating UMLs
-In IntelliJ you can generate UMLs by right-clicking on a package or class and selecting "Diagrams" -> "Show Diagram". From there select the "methods" and "show dependencies" buttons at the top left. Then right click in the empty space and select "Layout"->"Orthogonal"->"Hierarchic Groups". Then you can export the UML as a PNG by selecting the "Export Diagram" button then select "Export to Image".
 
 ## Puzzles
 * [Battleship](#Battleship-UML)
