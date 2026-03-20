@@ -10,7 +10,7 @@ a simple puzzle game played on a rectangular grid.
 - [Adding Rules](#adding-rules)
   - [Contradiction Rule(s)](#contradiction-rules)
   - [Case Rule(s)](#case-rules)
-  - [Basic Rule(s)](#basic-rules)
+  - [Direct Rule(s)](#direct-rules)
 - [GUI](#gui)
 - [Puzzle Files, Importing, and Exporting](#puzzle-files-importing-and-exporting)
 - [Next Steps](#next-steps)
@@ -150,14 +150,14 @@ extra convenience methods to their boards, and uniformity justifies making a `Nu
 
 ## Adding Rules
 LEGUP allows a user to find a solution by applying simple axioms, or rules. There are
-three types of rules in LEGUP: basic, case, and contradiction. Basic rules represent a
+three types of rules in LEGUP: direct, case, and contradiction. Direct rules represent a
 logical continuation of the puzzle solution; case rules represent two possible paths on
 which the solution may go, and create a branch in the proof tree; contradiction rules
 show that a contradiction with the rules of the puzzle has been derived, and kill the
 current branch of the proof tree.
 
-In general, basic rules are *not* required to solve a puzzle, since they can be derived
-from the other two types. For example, one such basic rule for Nurikabe may be the following:
+In general, direct rules are *not* required to solve a puzzle, since they can be derived
+from the other two types. For example, one such direct rule for Nurikabe may be the following:
 > If a cell is surrounded by white squares, the cell must be white.
 
 However, if we apply the case rule (that the cell can be either black or white), in the case
@@ -167,7 +167,7 @@ where the cell is black, we can apply the contradiction rule:
 This kills the branch, and we have proven that the cell is white.
 
 Thus, for brevity's sake, we will implement every contradiction rule in Nurikabe
-and the one case rule since they are necessary, but only one basic rule as an example.
+and the one case rule since they are necessary, but only one direct rule as an example.
 The following rules make up Nurikabe:
 > Each connected set of white cells must contain exactly one numbered cell.
 
@@ -194,21 +194,24 @@ import edu.rpi.legup.puzzle.nurikabe.NurikabeBoard;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeCell;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeType;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeUtilities;
-import edu.rpi.legup.utility.DisjointSets;
 
 import java.util.Set;
 
 public class NoNumberContradictionRule extends ContradictionRule {
+
     private final String NO_CONTRADICTION_MESSAGE = "Does not contain a contradiction at this index";
     private final String INVALID_USE_MESSAGE = "Contradiction must be a white cell";
     private final String NOT_SURROUNDED_BY_BLACK_MESSAGE = "Must be surrounded by black cells";
 
     public NoNumberContradictionRule() {
-        super("No Number",
+        super(
+                "NURI-CONT-0005",
+                "No Number",
                 "All enclosed white regions must have a number.",
                 "edu/rpi/legup/images/nurikabe/contradictions/NoNumber.png");
     }
 
+    
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
@@ -217,29 +220,27 @@ public class NoNumberContradictionRule extends ContradictionRule {
         if (cell.getType() != NurikabeType.WHITE) {
             return super.getInvalidUseOfRuleMessage() + ": " + this.INVALID_USE_MESSAGE;
         }
-        DisjointSets<NurikabeCell> regions = NurikabeUtilities.getNurikabeRegions(nurikabeBoard);
-        Set<NurikabeCell> whiteRegion = regions.getSet(cell);
-        for (NurikabeCell c : whiteRegion) {
+
+        Set<NurikabeCell> region = NurikabeUtilities.getSurroundedRegionOf(nurikabeBoard, cell);
+
+        boolean numberExists = false;
+        for (NurikabeCell c : region) {
             if (c.getType() == NurikabeType.NUMBER) {
-                return super.getNoContradictionMessage() + ": " + this.NO_CONTRADICTION_MESSAGE;
+                numberExists = true;
+                break;
             }
         }
-        for (NurikabeCell c : whiteRegion) {
-            NurikabeCell top = nurikabeBoard.getCell(c.getLocation().x, c.getLocation().y+1);
-            NurikabeCell left = nurikabeBoard.getCell(c.getLocation().x-1, c.getLocation().y);
-            NurikabeCell right = nurikabeBoard.getCell(c.getLocation().x+1, c.getLocation().y);
-            NurikabeCell bottom = nurikabeBoard.getCell(c.getLocation().x, c.getLocation().y-1);
-
-            if (isEmptyCell(top) || isEmptyCell(left) || isEmptyCell(right) || isEmptyCell(bottom))
-                return super.getInvalidUseOfRuleMessage() + ": " + this.NOT_SURROUNDED_BY_BLACK_MESSAGE;
+        if (!numberExists) {
+            return null;
         }
-        return null;
+        return super.getNoContradictionMessage() + ": " + this.NO_CONTRADICTION_MESSAGE;
     }
 
-    private boolean isEmptyCell(NurikabeCell cell)
-    {
-        if (cell == null)
+    
+    private boolean isEmptyCell(NurikabeCell cell) {
+        if (cell == null) {
             return false;
+        }
         NurikabeType cellType = cell.getType();
         return cellType != NurikabeType.BLACK && cellType != NurikabeType.WHITE;
     }
@@ -277,21 +278,25 @@ import edu.rpi.legup.utility.DisjointSets;
 import java.util.Set;
 
 public class MultipleNumbersContradictionRule extends ContradictionRule {
+
     private final String NO_CONTRADICTION_MESSAGE = "Does not contain a contradiction at this index";
     private final String INVALID_USE_MESSAGE = "Contradiction must be a numbered cell";
 
     public MultipleNumbersContradictionRule() {
-        super("Multiple Numbers",
+        super(
+                "NURI-CONT-0004",
+                "Multiple Numbers",
                 "All white regions cannot have more than one number.",
-                "edu/rpi/legup/images/nurikabe/contradictions/MultipleNumber.png");
+                "edu/rpi/legup/images/nurikabe/contradictions/MultipleNumbers.png");
     }
 
+    
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
 
         NurikabeCell cell = (NurikabeCell) nurikabeBoard.getPuzzleElement(puzzleElement);
-        if(cell.getType() != NurikabeType.NUMBER) {
+        if (cell.getType() != NurikabeType.NUMBER) {
             return super.getInvalidUseOfRuleMessage() + ": " + INVALID_USE_MESSAGE;
         }
         DisjointSets<NurikabeCell> regions = NurikabeUtilities.getNurikabeRegions(nurikabeBoard);
@@ -325,15 +330,19 @@ import edu.rpi.legup.utility.DisjointSets;
 import java.util.Set;
 
 public class TooFewSpacesContradictionRule extends ContradictionRule {
+
     private final String NO_CONTRADICTION_MESSAGE = "Does not contain a contradiction at this index";
     private final String INVALID_USE_MESSAGE = "Contradiction must be a white or a numbered cell";
 
     public TooFewSpacesContradictionRule() {
-        super("Too Few Spaces",
+        super(
+                "NURI-CONT-0006",
+                "Too Few Spaces",
                 "A region cannot contain less spaces than its number.",
                 "edu/rpi/legup/images/nurikabe/contradictions/TooFewSpaces.png");
     }
 
+   
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
@@ -343,7 +352,8 @@ public class TooFewSpacesContradictionRule extends ContradictionRule {
             return super.getInvalidUseOfRuleMessage() + ": " + this.INVALID_USE_MESSAGE;
         }
 
-        DisjointSets<NurikabeCell> regions = NurikabeUtilities.getPossibleWhiteRegions(nurikabeBoard);
+        DisjointSets<NurikabeCell> regions =
+                NurikabeUtilities.getPossibleWhiteRegions(nurikabeBoard);
         Set<NurikabeCell> whiteRegion = regions.getSet(cell);
         NurikabeCell numberedCell = null;
         for (NurikabeCell c : whiteRegion) {
@@ -381,11 +391,14 @@ public class TooManySpacesContradictionRule extends ContradictionRule {
     private final String INVALID_USE_MESSAGE = "Contradiction must be a white or a numbered cell";
 
     public TooManySpacesContradictionRule() {
-        super("Too Many Spaces",
+        super(
+                "NURI-CONT-0007",
+                "Too Many Spaces",
                 "A region cannot contain more spaces than its number.",
                 "edu/rpi/legup/images/nurikabe/contradictions/TooManySpaces.png");
     }
 
+    
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
@@ -435,11 +448,14 @@ public class IsolateBlackContradictionRule extends ContradictionRule {
     private final String INVALID_USE_MESSAGE = "Contradiction must be a black cell";
 
     public IsolateBlackContradictionRule() {
-        super("Isolated Black",
+        super(
+                "NURI-CONT-0003",
+                "Isolated Black",
                 "There must still be a possibility to connect every Black cell",
                 "edu/rpi/legup/images/nurikabe/contradictions/BlackArea.png");
     }
 
+    
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
@@ -448,7 +464,8 @@ public class IsolateBlackContradictionRule extends ContradictionRule {
             return super.getInvalidUseOfRuleMessage() + ": " + this.INVALID_USE_MESSAGE;
         }
 
-        DisjointSets<NurikabeCell> blackRegions = NurikabeUtilities.getPossibleBlackRegions(nurikabeBoard);
+        DisjointSets<NurikabeCell> blackRegions =
+                NurikabeUtilities.getPossibleBlackRegions(nurikabeBoard);
         boolean oneRegion = false;
         for (Set<NurikabeCell> region : blackRegions.getAllSets()) {
             for (NurikabeCell c : region) {
@@ -489,11 +506,14 @@ public class BlackSquareContradictionRule extends ContradictionRule {
     private final String INVALID_USE_MESSAGE = "Does not contain a contradiction at this index";
 
     public BlackSquareContradictionRule() {
-        super("Black Square",
+        super(
+                "NURI-CONT-0001",
+                "Black Square",
                 "There cannot be a 2x2 square of black.",
                 "edu/rpi/legup/images/nurikabe/contradictions/BlackSquare.png");
     }
 
+    
     @Override
     public String checkContradictionAt(Board board, PuzzleElement puzzleElement) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board;
@@ -505,12 +525,16 @@ public class BlackSquareContradictionRule extends ContradictionRule {
             return super.getInvalidUseOfRuleMessage() + ": " + this.INVALID_USE_MESSAGE;
         }
 
-        for (int x = cell.getLocation().x - 1; x >= 0 && x < cell.getLocation().x + 1 && x < width - 1; x++) {
-            for (int y = cell.getLocation().y - 1; y >= 0 && y < cell.getLocation().y + 1 && y < height - 1; y++) {
-                if (nurikabeBoard.getCell(x, y).getType() == NurikabeType.BLACK &&
-                        nurikabeBoard.getCell(x + 1, y).getType() == NurikabeType.BLACK &&
-                        nurikabeBoard.getCell(x, y + 1).getType() == NurikabeType.BLACK &&
-                        nurikabeBoard.getCell(x + 1, y + 1).getType() == NurikabeType.BLACK) {
+        for (int x = cell.getLocation().x - 1;
+                x >= 0 && x < cell.getLocation().x + 1 && x < width - 1;
+                x++) {
+            for (int y = cell.getLocation().y - 1;
+                    y >= 0 && y < cell.getLocation().y + 1 && y < height - 1;
+                    y++) {
+                if (nurikabeBoard.getCell(x, y).getType() == NurikabeType.BLACK
+                        && nurikabeBoard.getCell(x + 1, y).getType() == NurikabeType.BLACK
+                        && nurikabeBoard.getCell(x, y + 1).getType() == NurikabeType.BLACK
+                        && nurikabeBoard.getCell(x + 1, y + 1).getType() == NurikabeType.BLACK) {
                     return null;
                 }
             }
@@ -532,6 +556,7 @@ import edu.rpi.legup.model.gameboard.CaseBoard;
 import edu.rpi.legup.model.gameboard.PuzzleElement;
 import edu.rpi.legup.model.rules.CaseRule;
 import edu.rpi.legup.model.tree.TreeTransition;
+import edu.rpi.legup.puzzle.nurikabe.NurikabeBoard;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeCell;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeType;
 
@@ -541,9 +566,12 @@ import java.util.List;
 public class BlackOrWhiteCaseRule extends CaseRule {
 
     public BlackOrWhiteCaseRule() {
-        super("Black or White",
+        super(
+                "NURI-CASE-0001",
+                "Black or White",
                 "Each blank cell is either black or white.",
                 "edu/rpi/legup/images/nurikabe/cases/BlackOrWhite.png");
+        this.MAX_CASES = 2;
     }
 
     @Override
@@ -555,25 +583,30 @@ public class BlackOrWhiteCaseRule extends CaseRule {
 
         TreeTransition case1 = childTransitions.get(0);
         TreeTransition case2 = childTransitions.get(1);
-        if (case1.getBoard().getModifiedData().size() != 1 ||
-                case2.getBoard().getModifiedData().size() != 1) {
-            return super.getInvalidUseOfRuleMessage() + ": This case rule must have 1 modified cell for each case.";
+        if (case1.getBoard().getModifiedData().size() != 1
+                || case2.getBoard().getModifiedData().size() != 1) {
+            return super.getInvalidUseOfRuleMessage()
+                    + ": This case rule must have 1 modified cell for each case.";
         }
 
         NurikabeCell mod1 = (NurikabeCell) case1.getBoard().getModifiedData().iterator().next();
         NurikabeCell mod2 = (NurikabeCell) case2.getBoard().getModifiedData().iterator().next();
         if (!mod1.getLocation().equals(mod2.getLocation())) {
-            return super.getInvalidUseOfRuleMessage() + ": This case rule must modify the same cell for each case.";
+            return super.getInvalidUseOfRuleMessage()
+                    + ": This case rule must modify the same cell for each case.";
         }
 
-        if (!((mod1.getType() == NurikabeType.WHITE && mod2.getType() == NurikabeType.BLACK) ||
-                (mod2.getType() == NurikabeType.WHITE && mod1.getType() == NurikabeType.BLACK))) {
-            return super.getInvalidUseOfRuleMessage() + ": This case rule must an empty white and black cell.";
+        if (!((mod1.getType() == NurikabeType.WHITE && mod2.getType() == NurikabeType.BLACK)
+                || (mod2.getType() == NurikabeType.WHITE
+                        && mod1.getType() == NurikabeType.BLACK))) {
+            return super.getInvalidUseOfRuleMessage()
+                    + ": This case rule must an empty white and black cell.";
         }
 
         return null;
     }
 
+   
     @Override
     public CaseBoard getCaseBoard(Board board) {
         NurikabeBoard nurikabeBoard = (NurikabeBoard) board.copy();
@@ -620,7 +653,7 @@ complex since (1) the proof tree must be split into two branches and (2) the boa
 special state in which the user can select the cell to which the rule should be applied.
 
 In general, for case rules, we have to implement four methods: `checkRuleRaw()`, `checkRuleRawAt()`,
-`getCaseBoard()`, and `getCases()`. The first two make much more sense in the context of basic
+`getCaseBoard()`, and `getCases()`. The first two make much more sense in the context of direct
 and contradiction rules, and for this reason, one or both may just return `null`. In this case,
 we use `checkRuleRaw()` to make sure the rule has been applied correctly to the board. The `CaseBoard`
 that we use in `getCaseBoard()` is the special-state board from above, and its use is rather simple.
@@ -635,33 +668,37 @@ if (puzzleElement == null) {
 ``` 
 after initalizing `ArrayList<Board> cases`. This will prevent an exception from being thrown causing the proof tree to lock when attempting to delete a transition of the case rule that does not produce any branches.
 
-### Basic Rule(s)
-Many basic rules, for the reason given in the introduction to this section, are simply shortcuts
+### Direct Rule(s)
+Many direct rules, for the reason given in the introduction to this section, are simply shortcuts
 to avoid branches and contradictions.
-We will implement the one basic rule mentioned earlier:
+We will implement the one direct rule mentioned earlier:
 > If a cell is surrounded by white squares, the cell must be white.
 
-In `FillinWhiteBasicRule.java`:
+In `FillinWhiteDirectRule.java`:
 ```java
 package edu.rpi.legup.puzzle.nurikabe.rules;
 
 import edu.rpi.legup.model.gameboard.Board;
 import edu.rpi.legup.model.gameboard.PuzzleElement;
-import edu.rpi.legup.model.rules.BasicRule;
 import edu.rpi.legup.model.rules.ContradictionRule;
+import edu.rpi.legup.model.rules.DirectRule;
 import edu.rpi.legup.model.tree.TreeNode;
 import edu.rpi.legup.model.tree.TreeTransition;
+import edu.rpi.legup.puzzle.nurikabe.NurikabeBoard;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeCell;
 import edu.rpi.legup.puzzle.nurikabe.NurikabeType;
 
-public class FillinWhiteBasicRule extends BasicRule {
+public class FillinWhiteDirectRule extends DirectRule {
 
-    public FillinWhiteBasicRule() {
-        super("Fill In White",
+    public FillinWhiteDirectRule() {
+        super(
+                "NURI-BASC-0005",
+                "Fill In White",
                 "If there an unknown region surrounded by white, it must be white.",
                 "edu/rpi/legup/images/nurikabe/rules/FillInWhite.png");
     }
 
+    
     @Override
     public String checkRuleRawAt(TreeTransition transition, PuzzleElement puzzleElement) {
         NurikabeBoard board = (NurikabeBoard) transition.getBoard();
@@ -673,7 +710,7 @@ public class FillinWhiteBasicRule extends BasicRule {
         if (cell.getType() != NurikabeType.WHITE) {
             return "Only white cells are allowed for this rule!";
         }
-        NurikabeBoard modified = (NurikabeBoard) origBoard.copy();
+        NurikabeBoard modified = origBoard.copy();
         modified.getPuzzleElement(puzzleElement).setData(NurikabeType.BLACK.toValue());
         if (contraRule.checkContradictionAt(modified, puzzleElement) != null) {
             return "white cells must be placed in a region of white cells!";
@@ -681,19 +718,20 @@ public class FillinWhiteBasicRule extends BasicRule {
         return null;
     }
 
+    
     @Override
     public Board getDefaultBoard(TreeNode node) {
         return null;
     }
 }
 ```
-Most basic rules need only override `checkRawRuleAt()`, which functions similarly to the
+Most direct rules need only override `checkRawRuleAt()`, which functions similarly to the
 `checkContradictionAt()` method we saw earlier. The implementation here demonstrates the principle
-above: we use a contradiction rule to implement the corresponding basic rule.
+above: we use a contradiction rule to implement the corresponding direct rule.
 
 **WARNING:** `checkRawRuleAt()` should never reference the parameter `transition` or its respective `board` in `checkContradictionAt`. Doing so will likely cause self-validation issues. 
 
-*Note.* `BasicRule` also requires you to implement `getDefaultBoard()`, which is a method used for
+*Note.* `DirectRule` also requires you to implement `getDefaultBoard()`, which is a method used for
 default-rule applications. This feature is, however, experimental, and it is not implemented in
 many puzzles.
 
