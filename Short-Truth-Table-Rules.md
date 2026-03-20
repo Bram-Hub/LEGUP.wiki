@@ -111,7 +111,7 @@ Use this rule to end a line of reasoning if the value of the NOT operator is inc
 Use this rule to end a line of reasoning if the value a variable in two locations has two different truth values.
 
 
-## Basic rules
+## Direct rules
 
 ### True or False Rule
 
