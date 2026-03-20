@@ -47,7 +47,7 @@ To simplify, each puzzle consists of a board, multiple rules, importer, and expo
 The board is the grid that is manipulated for the puzzle. While a board class will exist for each puzzle, there are also other components (such as cells) that will also make up the board. What each of these classes does is out of the scope of this getting started guide.
 
 ### The Rules
-There are 3 types of rules: basic rules, contradiction rules, and case rules. Basic rules are just "A leads to B because of X rule". Contradiction rules are just "A is invalid because of X contradiction". Case rules branch off multiple possibilities. For example, in Nurikabe, each cell can be black or white. Therefore, the Black or White case rule will create 2 branches: one where the selected cell is black and one where the selected cell is white.
+There are 3 types of rules: direct rules, contradiction rules, and case rules. Direct rules are just "A leads to B because of X rule". Contradiction rules are just "A is invalid because of X contradiction". Case rules branch off multiple possibilities. For example, in Nurikabe, each cell can be black or white. Therefore, the Black or White case rule will create 2 branches: one where the selected cell is black and one where the selected cell is white.
 
 Each rule has its own corresponding ID, which can be found within the class or within a text file called `puzzlename_reference_sheet.txt` in the corresponding `rules` package. The implementation of each rule will require you to look at the information on the board and interpret it.
 
