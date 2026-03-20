@@ -35,7 +35,6 @@
     * [UML Diagrams][uml_diagrams]
         * [UML UI][ui_umls]
         * [UML Puzzles][puzzle_umls]
-        
     * [Notes for a Future Rewrite][rewrite_notes]
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
