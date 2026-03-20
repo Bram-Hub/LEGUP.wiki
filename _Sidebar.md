@@ -32,7 +32,10 @@
     * [Template for the Wiki][puzzle_template]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
     * [Test Suite Documentation][test_docs] 
-    * [UML Diagrams][puzzle_umls]
+    * [UML Diagrams][uml_diagrams]
+        * [UML UI][ui_umls]
+        * [UML Puzzles][puzzle_umls]
+        
     * [Notes for a Future Rewrite][rewrite_notes]
 
 [home]: https://github.com/Bram-Hub/Legup/wiki
@@ -43,6 +46,8 @@
 [dev_setup_linux]: https://github.com/Bram-Hub/LEGUP/wiki/Alternative-Developer-Setup-Guide-(Linux)
 [user_setup]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide
 [test_docs]: https://github.com/Bram-Hub/LEGUP/wiki/Test-Suite-Docs
+[uml_diagrams]:https://github.com/Bram-Hub/LEGUP/wiki/UML-Diagrams
+[ui_umls]: https://github.com/Bram-Hub/LEGUP/wiki/UI-UMLS
 [puzzle_umls]: https://github.com/Bram-Hub/LEGUP/wiki/Puzzle-UMLs
 [windows_troubleshooting]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide#troubleshooting-on-windows
 [macos_troubleshooting]: https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide#troubleshooting-on-windows
