@@ -14,7 +14,7 @@ If you haven't already, read over the _Adding Rules_ section on the [[Implementi
 
 As a summary, a rule's function will return either a string describing why the rule does not apply or null when the rule is valid. We want to create test cases for both scenarios. Each rule has a function that will run on a cell to make sure the move made at that point follows the given rule and an equivalent function that will check through all modified cells during a given transition. 
 
-## Basic Rule and Contradiction Rule
+## Direct Rule and Contradiction Rule
 Let's start by taking a look at a Direct Rule (or Basic Rule) in Nurikabe, src/test/java/puzzles/BlackBottleNeckDirectRuleTest. Creating a rule for a contradiction rule follows the same format.
 
 Tests run by creating a fake scenario in which the player makes a move on the board, and the rule runs to check that the move made matches the conditions set by the rule. The first test does the equivalent of making the move depicted below and then clicking on the Black Bottleneck Direct Rule. 
