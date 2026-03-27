@@ -32,7 +32,10 @@
     * [Tree Tent Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Tree-Tent-Test-Suite-Docs) 
     * [Star Battle Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Star-Battle-Test-Suite-Docs)
     * [Light Up Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Light-Up-Test-Suite-Docs) 
-* [UML Diagrams][puzzle_umls] - Collection of all the UML Diagram for the each of the Puzzles. 
+
+* [UML Diagrams][uml_diagrams] - A description of how to create UMLs 
+  * [UML UI][ui-diagrams] - Collection of all the UML Diagrams for the UI
+  * [UML Puzzles][puzzle_umls] - Collection of all the UML Diagram for the each of the Puzzles. 
 
 
 [standards]: https://github.com/Bram-Hub/Legup/wiki/Our-Programming-Standards
@@ -60,4 +63,6 @@
 [windows_installer_compilation]: https://github.com/Bram-Hub/Legup/wiki/Windows-Installer-Compilation
 [test_docs]: https://github.com/Bram-Hub/LEGUP/wiki/Test-Suite-Docs
 
+[uml_diagrams]:https://github.com/Bram-Hub/LEGUP/wiki/UML-Diagrams 
+[ui-diagrams]: https://github.com/Bram-Hub/LEGUP/wiki/UI-UMLS 
 [puzzle_umls]: https://github.com/Bram-Hub/LEGUP/wiki/Puzzle-UMLs
