@@ -30,98 +30,99 @@ If you reach a Contradiction in your proof, you can close a Tree branch by selec
 
 ## Case Rules
 
-### Atomic Case
+### True or False
 
-[![Hn3w9qb.jpg](https://iili.io/Hn3w9qb.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/case/Atomic.png>
 
 Use this case on a variable of Undetermined truth value to create a split in the current branch of the Tree where the variable is True in one branch, and False in another.
 
 ### Biconditional Case
 
-[![Hn3wqI1.jpg](https://iili.io/Hn3wqI1.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/case/Biconditional.png>
 
 Use this case on a Biconditional operator of known truth value to create a split in the current branch of the Tree where the surrounding expressions will satisfy the condition in different ways in the two new branches.
 
 ### Conditional Case
 
-[![Hn3w7It.jpg](https://iili.io/Hn3w7It.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/case/Conditional.png>
+
 
 Use this case on a Conditional operator of known truth value to create a split in the current branch of the Tree where the surrounding expressions will satisfy the condition in different ways in the two new branches.
 
-### Conjunction Case
+### Conjunction(AND) Case
 
-[![Hn3jig4.jpg](https://iili.io/Hn3jig4.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/case/And.png>
 
 Use this case on a an AND operator that is known to be False to create a split in the current branch of the Tree where the surrounding expressions will satisfy the condition in different ways in the two new branches.
 
-### Disjunction Case
+### Disjunction(OR) Case
 
-[![Hn3wVv2.jpg](https://iili.io/Hn3wVv2.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/case/Or.png>
 
 Use this case on an OR operator that is known to be True to create a split in the current branch of the Tree where the surrounding expressions will satisfy the condition in different ways in the two new branches.
 
 
 ## Contradiction Rules
 
-### Biconditional Contradiction
+### Contradicting Biconditional 
 
-[![Hn3ja0x.jpg](https://iili.io/Hn3ja0x.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/Biconditional.png>
 
 Use this rule to end a line of reasoning if the value of the Biconditional operator is incorrect based on the surrounding expressions. Specifically:
 * If both sides of the Biconditional statement are True or False, the Biconditional cannot be False
 * If one side of the Biconditional statement is False while the other is True, the Biconditional itself cannot be True
 
-### Conditional Contradiction
+### Contradicting Conditional 
 
-[![Hn3jEOP.jpg](https://iili.io/Hn3jEOP.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/Conditional.png>
 
 Use this rule to end a line of reasoning if the value of the Conditional operator is incorrect based on the surrounding expressions. Specifically: 
 * If the right side of the Conditional statement is True, the Conditional cannot be False
 * If the left side of the Conditional statement is False, the Conditional cannot be False
 * If the right side of the Conditional statement is False while the left side is True, the Conditional itself cannot be True
 
-### Conjunction Contradiction
+### Contradicting And
 
-[![Hn3jTb9.jpg](https://iili.io/Hn3jTb9.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/And.png>
 
 Use this rule to end a line of reasoning if the value of the AND operator is incorrect based on the surrounding expressions. Specifically:
 * If both sides of the AND statement are True, the AND itself cannot be False
 * If either side of the AND statement is False, the AND itself cannot be True
 
-### Disjunction Contradiction
+### Contradicting Or 
 
-[![Hn3jveI.jpg](https://iili.io/Hn3jveI.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/Or.png>
 
 Use this rule to end a line of reasoning if the value of the OR operator is incorrect based on the surrounding expressions. Specifically:
 * If either side of the OR statement is True, the OR itself cannot be False
 * If both sides of the OR statement are False, the OR itself cannot be True
 
-### Negation Contradiction
+###  Contradicting Negation
 
-[![Hn3jw0v.jpg](https://iili.io/Hn3jw0v.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/Not.png>
 
 Use this rule to end a line of reasoning if the value of the NOT operator is incorrect based on the surrounding expression. Specifically:
 * If the negated variable is False, the NOT cannot be False
 * If the negated variable is True, the NOT cannot be True
 
-### Variable Contradiction
+### Contradicting Variable 
 
-[![Hn3ja0x.jpg](https://iili.io/Hn3ja0x.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/contradiction/Atomic.png>
 
 Use this rule to end a line of reasoning if the value a variable in two locations has two different truth values.
 
 
 ## Direct rules
 
-### True or False Rule
+### Atomic Rule
 
-[![Hn3hHZu.jpg](https://iili.io/Hn3hHZu.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/Atomic.png>
 
 The same variable must hold its truth value in all cases. Use this rule to assign all instances of a given variable the same value.
 
 ### Biconditional Elimination 
 
-[![Hn3h5ap.jpg](https://iili.io/Hn3h5ap.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/elimination/Biconditional.png>
 
 Use this rule to assign an expression in a Biconditional statement a truth value depending on the known truth value of the Biconditional operator. Specifically:
 * If the Biconditional is True, the statements on either side must have the same truth value
@@ -129,33 +130,33 @@ Use this rule to assign an expression in a Biconditional statement a truth value
 
 ### Conditional Elimination 
 
-[![Hn3h5ap.jpg](https://iili.io/Hn3h5ap.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/elimination/Conditional.png>
 
 Use this rule to assign a truth value to an expression in a Conditional statement depending on the truth value of the Conditional operator. Specifically:
 * If the Conditional is True and the right side is False, the left side must be False
 * If the Conditional is True and the left side is True, the right side must be True
 * If the Conditional is False then the left side must be True and the right side must be False
 
-### Conjunction Elimination
+### Conjunction(AND) Elimination
 
-[![Hn3hnu1.jpg](https://iili.io/Hn3hnu1.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/elimination/And.png>
 
 Use this rule to assign a truth value to an expression in an AND statement depending on the truth value of the AND operator. Specifically:
 * If the AND is True, both sides must be True
 * If the AND is False and the right side is True, the left side must be False, and vice versa
 * If the AND is False and the left side is True, the right side must be False, and vice versa
 
-### Disjunction Elimination 
+### Disjunction(OR) Elimination 
 
-[![Hn3hSPj.jpg](https://iili.io/Hn3hSPj.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/elimination/Or.png>
 
 Use this rule to assign a truth value to an expression in an OR statement depending on the truth value of the OR operator. Specifically:
 * If the OR is True and the right side is False, the left side must be True, and vice versa
 * If the OR is True and the left side is False, the right side must be True, and vice versa
 
-### Negation Elimination 
+### Not Elimination 
 
-[![Hn3h8Mb.jpg](https://iili.io/Hn3h8Mb.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/elimination/Not.png>
 
 Use this rule to assign a truth value to an expression in a NOT statement depending on the truth value of the NOT operator. Specifically:
 * If the NOT is True, the negated expression must be False
@@ -163,7 +164,7 @@ Use this rule to assign a truth value to an expression in a NOT statement depend
 
 ### Biconditional Introduction
 
-[![Hn3hLDF.jpg](https://iili.io/Hn3hLDF.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/introduction/Biconditional.png>
 
 Use this rule to assign a truth value to a Biconditional operator depending on the truth value of the surrounding expressions. Specifically:
 * If both expressions are either True or False, the Biconditional is True
@@ -171,24 +172,24 @@ Use this rule to assign a truth value to a Biconditional operator depending on t
 
 ### Conditional Introduction 
 
-[![Hn3hLDF.jpg](https://iili.io/Hn3hLDF.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/introduction/Conditional.png>
 
 Use this rule to assign a truth value to a Conditional operator depending on the truth value of the surrounding expressions. Specifically:
 * If the left side is False, the Conditional is True
 * If the right side is True, the Conditional is False
 * If the left side is True and the right side is False, the Conditional is False
 
-### Conjunction Introduction
+### Conjunction(AND) Introduction
 
-[![Hn3hiAP.jpg](https://iili.io/Hn3hiAP.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/introduction/And.png>
 
 Use this rule to assign a truth value to an AND operator depending on the truth value of the surrounding expressions. Specifically:
 * If both expressions are True, the AND is True
 * If either expression is False, the AND is False
 
-### Disjunction Introduction 
+### Disjunction(OR) Introduction 
 
-[![Hn3jFxn.jpg](https://iili.io/Hn3jFxn.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/introduction/Or.png>
 
 Use this rule to assign a truth value to an OR operator depending on the truth value of the surrounding expressions. Specifically:
 * If either expression is True, the OR is True
@@ -196,7 +197,7 @@ Use this rule to assign a truth value to an OR operator depending on the truth v
 
 ### Negation Introduction 
 
-[![Hn3jFxn.jpg](https://iili.io/Hn3jFxn.jpg)](https://freeimage.host/)
+<img width="200" alt="image" src=https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/shorttruthtable/ruleimages/basic/introduction/Not.png>
 
 Use this rule to assign a truth value to a NOT operator depending on the truth value of the negated expression. Specifically:
 * If the negated expression is False, the NOT is True
