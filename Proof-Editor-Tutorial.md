@@ -110,8 +110,9 @@ If this leave you with a transition node as a leaf, you can re-add the circular 
 
 ### Merge branches
 
-What if I have multiple identical leaf nodes in my Proof Tree? You can merge them by selecting them both by clicking while holding Ctrl, and then pressing the merge button to the left of the Proof Tree, which looks like this:
-<img width="65" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/9bf321f5-d95d-4586-a348-c57039938eea"> to merge them to one node.
+What if I have multiple identical leaf nodes in my Proof Tree? You can merge them by selecting them both by clicking while holding Ctrl, and then pressing the merge button to the left of the Proof Tree to merge them to one node. The merge button looks like this:
+
+<img width="65" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/9bf321f5-d95d-4586-a348-c57039938eea"> 
 
 ## To check if you properly solved the puzzle
 
