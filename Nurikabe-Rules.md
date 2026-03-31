@@ -28,43 +28,51 @@ Clicking on a black tile returns it to gray
 ### Black or White
 
 [![DwvEge.th.jpg](https://iili.io/DwvEge.th.jpg)](https://freeimage.host/i/DwvEge)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 If a tile can be colored either white or black based on the current state of the board, create a split in the tree where the tile is black in one path, and white in the other to show the different cases
 
 ### Finish Room
 
 ![FinishRoom](https://github.com/Bram-Hub/LEGUP/assets/157537291/616088f0-31f6-443d-98b0-4c7b00e22bc0)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 If a room can be finished in up to two ways but less than ten ways, create a split in the tree with branches of each possible way white tiles can be added to finish the room.
 
 ## Contradiction Rules
 ### Black Square
 [![Dwvrmv.th.jpg](https://iili.io/Dwvrmv.th.jpg)](https://freeimage.host/i/Dwvrmv)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #5. If a black 2x2 square is formed and there is no derivation around forming said square, the board is in a state of contradiction.
 
 ### Isolated Black
 [![DwUJ07.th.jpg](https://iili.io/DwUJ07.th.jpg)](https://freeimage.host/i/DwUJ07)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #4. If a black wall is unable to meet when following a derivation of a board, there is a contradiction and the board is in a state of contradiction.
 
 ### Multiple Numbers
 [![DwUBzx.th.jpg](https://iili.io/DwUBzx.th.jpg)](https://freeimage.host/i/DwUBzx)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #3. If a white region containing multiple numbers is formed, place a wall between the regions to avoid a contradiction
 
 ### No Number
 [![DwUIg1.th.jpg](https://iili.io/DwUIg1.th.jpg)](https://freeimage.host/i/DwUIg1)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #3. If a derivation leads to a white region that contains no numbers, the board is in a state of contradiction
 
 ### Too Few Spaces
 [![DwU5mJ.th.jpg](https://iili.io/DwU5mJ.th.jpg)](https://freeimage.host/i/DwU5mJ)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #2. If a derivation that leads to a white region containing too few white tiles is unable to be fixed by expanding the region, the board case is in a state of contradiction
 
 ### Too Many Spaces
 [![DwUeB2.th.jpg](https://iili.io/DwUeB2.th.jpg)](https://freeimage.host/i/DwUeB2)
+ <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/treetent/caseLinkTent.png">
 
 This rule comes directly from Rule #2. If a derivation that leads to a white region containing too many white tiles is unable to be fixed without placing illegal black tiles, the board is in a state of contradiction.
 
