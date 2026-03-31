@@ -47,13 +47,13 @@ Comes from Rule #1. Use this when Cell For Number returns no cases. No possible 
 
 Comes from Rule #1. Use this when Number For Cell returns no cases. Elimination leaves no possible number for a cell.
 
-### Too Few Visible
+### Insufficient Visibility
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/skyscrapers/contradictions/InsufficientVisibility.png">
 
 Derived from Rule #2. Use this when there are less skyscrapers visible in a row or column than there should be.
 
-### Too Many Visible
+### Exceeding Visibility
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/skyscrapers/contradictions/ExceedingVisibility.png">
 
@@ -73,13 +73,13 @@ Derived Rule #2. Use this when the row/col isn't full yet, but a visibility cont
 
 A combination of Rules #1 and #2. Use this when N, the width of the board, appears as a clue. The numbers must appear in order increasing away from that clue.
 
-### Last Non-Duplicate Cell
+### Last Cell for Number
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/skyscrapers/rules/LastCell.png">
 
 From Rule #1. Use this when there is only one Cell For Number that does not create a Duplicate Contradiction.
 
-### Last Non-Duplicate Number
+### Last Number for Cell
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/skyscrapers/rules/LastNumber.png">
 
