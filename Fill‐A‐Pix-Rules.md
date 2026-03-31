@@ -31,14 +31,14 @@ Application of this rule will create different branches for each possible case t
 
 ## Contradiction Rules
 
-### Too Few Black Squares
+### Too Few Black Cells
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/fillapix/contradictions/TooFewBlackCells.png">
 
 This rule comes directly from Rule #2. A clue (or numbered cell) must touch exactly that number of black cells, so if a clue is unable to touch that many, the board is in a state of contradiction.
 
 
-### Too Many Black Squares
+### Too Many Black Cells
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/fillapix/contradictions/TooManyBlackCells.png">
 
@@ -82,7 +82,7 @@ Similar to the Mirror rule, when two clues are adjacent, the difference between 
 Similar to the Touching Sides rule, when two clues are diagonally adjacent, the difference between the number of black cells in the unshared regions is equal to the difference in the values of the clues.
 
 
-### Untouching Shared 
+### NonTouching Shared 
 
 <img width="160" alt="image" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/fillapix/rules/NontouchingShared.png">
 
