@@ -18,20 +18,22 @@ The puzzle editor allows for the creation of new puzzles or editing previously c
 
 After running the `Legup.jar` file,
 
-<img width="335" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/61c0a410-54ed-4e70-90bd-2ac6eb14e4f5">
+<img width="450"  alt="LegupHomeMenu" src="https://github.com/user-attachments/assets/7fe28254-d272-432b-b06a-1d7ff7371778" />
+
 
 click Create Puzzle. The popup window will differ based on whether the puzzle accepts text input or grid size to initialize the board. The two images below show the input for a Nurikabe puzzle and a Short Truth Table puzzle.
 
-<img width="450" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/36fdb609-7589-46b6-926f-3f659e629f81">
+<img width="400"  alt="newNurikabe" src="https://github.com/user-attachments/assets/336b0b19-1b69-4161-b54f-f21cefa11b63" />
+<img width="400"  alt="newshorttruthtable" src="https://github.com/user-attachments/assets/41c20c13-0805-4012-aa63-752fe93415e9" />
 
-<img width="452" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/731844ad-bd58-45c5-a117-337df678502a">
 
 Some puzzles may have restrictions on the size of the board created. For example, when creating nurikabe puzzles, the number of rows and columns must both be greater than 1. Check the rules of the type of puzzle you want to create.
 
 
 Once valid dimensions are given, an empty board is created. In the image below, a Nurikabe puzzle with 3 rows and 4 columns is created.
 
-<img width="800" alt="Puzzle Editor with Empty Nurikabe Board" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/e13d40d3-fb2c-4879-aa47-474d580c2b4c">
+<img width="800"  alt="puzzleeditorview" src="https://github.com/user-attachments/assets/27c134b7-6492-48d8-91b9-060342e99aa1" />
+
 
 To start adding rules, skip ahead to the Adding Rules section.
 
@@ -47,12 +49,10 @@ In the Rules section of the window, there are two types of elements that can be 
 
 Click on an element, then click on a corresponding cell in the grid to set the content of the cell to the selected element. For a nurikabe clue tile, clicking on the tile advances the value by one, while right-clicking decreases the value by one.
 
-<img width="802" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/f6cd9349-28bf-4e9b-8b64-f25452b9163c">
+<img width="916"  alt="addingRule" src="https://github.com/user-attachments/assets/d8a3fe25-6122-485b-93ae-ec78da469444" />
+
 
 ## Saving the puzzle
 
-Go to File > Save As in the context menu. In the file navigation popup window, select a location to save your new puzzle. To leave the puzzle editor, go to File > Exit.
-
-<img width="157" alt="Context Menu with the File dropdown selected" src="https://github.com/Bram-Hub/LEGUP/assets/56417002/7a08b275-2a5d-4fe5-9186-5904936e1bdd">
-
+Click the top left icon that says save as and choose a location to store the puzzle so that you can save your puzzle. 
 Now all that's left to do is prove whether or not the puzzle is solvable! To solve the puzzle, click on Solve Puzzle, open your newly created puzzle, and follow the Proof Editor Tutorial to create a solution.
