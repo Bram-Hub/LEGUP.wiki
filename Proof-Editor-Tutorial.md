@@ -27,7 +27,8 @@ As an end user, your objective after opening a puzzle board is to logically prov
 
 After running the `Legup.jar` file,
 
-<img width="335" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/61c0a410-54ed-4e70-90bd-2ac6eb14e4f5">
+<img width="450"  alt="LegupHomeMenu" src="https://github.com/user-attachments/assets/a5190c55-71de-426f-8bb5-862fa025682f" />
+
 
 click Solve Puzzle. In the file navigation popup window, navigate to the LEGUP puzzles that you have downloaded. If you have cloned the repository, they can be found in `C:\Users\your_username\Documents\GitHub\LEGUP\puzzles files`. If you downloaded them for they class, they are in your computer's default download location.
 
@@ -37,7 +38,7 @@ LEGUP has multiple puzzles. Each puzzle has its own set of rules, but they all s
 
 For this example, we use a Light Up puzzle. [Light Up Rules](https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules)
 
-<img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/c94b81ad-d50a-42d6-a544-9e5f8cd1bc48">
+<img width="960" alt="legupLightupPuzzleSolver" src="https://github.com/user-attachments/assets/741d4cca-8c49-4aa5-b3f1-4457bb993ec8" />
 
 # Solving the Board
 
