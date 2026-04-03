@@ -35,7 +35,7 @@ click Solve Puzzle. In the file navigation popup window, navigate to the LEGUP p
 
 LEGUP has multiple puzzles. Each puzzle has its own set of rules, but they all share common elements to make defining or interpreting a new puzzle fairly straightforward. Select a puzzle and press Open to begin solving it. Note that depending on the puzzle, as well as the specific instance of the grid for that puzzle (each exact file opened), certain functionalities may be in development and thus not fully complete.
 
-For this example, we use a Light Up puzzle. Light Up Rules: [https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules](https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules)
+For this example, we use a Light Up puzzle. [Light Up Rules](https://github.com/Bram-Hub/Legup/wiki/Light%20up-Rules)
 
 <img width="960" alt="image" src="https://github.com/Bram-Hub/LEGUP/assets/98860754/c94b81ad-d50a-42d6-a544-9e5f8cd1bc48">
 
