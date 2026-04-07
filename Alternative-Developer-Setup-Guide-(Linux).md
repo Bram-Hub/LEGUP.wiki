@@ -89,7 +89,7 @@ to exit and save in neovim you must do Esc, :, w, q, Enter
 
 to run legup, you have to go to the directory where the "build.gradle file is"
 assuming you cloned the repository into your Documents/GitHub directory, you
-should go to (you can do cd and the following directory) ~/Documents/GitHub/*YOUR FORKED REPO*
+should go to (you can do cd and the following directory) ``~/Documents/GitHub/*YOUR FORKED REPO*``
 and enter
 
 ``  ./gradlew build `` 
