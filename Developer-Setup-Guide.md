@@ -44,11 +44,11 @@ To run LEGUP, you must build the project into a `.jar` file and then run the new
 
 Using IntelliJ, go to the Gradle window on the right side and run `Legup > Tasks > build > jar`. A terminal should appear at the bottom of the screen, and after a few minutes the terminal should print `Task execution finished 'jar'` (if the task never finishes successfully, you need to do some debugging). On the code navigation window, navigate to `Legup/build/libs`.
 
-NOTE: If the Legup.jar file or the build folder does not appear after running the jar file, try running the `buildNeeded` and `buildDependants` files (in that order)
+NOTE: If the `Legup.jar` file or the build folder does not appear after running the `jar` file, try running the `buildNeeded` and `buildDependants` files (in that order)
 
 ![](https://i.ibb.co/jMDCK06/jar-location.png)
 
-Right click the `Legup.jar` file and then press "Run 'Legup.jar'" to launch your build of LEGUP.
+Right click the `Legup.jar` file and then press Run `Legup.jar` to launch your build of LEGUP.
 
 ## Update Work Directory
 After running LEGUP, you will be presented with the home screen. At the top left, you will see a "Settings" menu button. Select that button, and click the "Preferences" option in the drop-down menu. Once you are in preferences, you will see at the top your "Work Directory." For convenience, you can change this directory to ``C:\Users\(your_username)\Documents\GitHub\Legup\puzzles files`` directory to always have the puzzle files directory opened first, instead of having to manually go through the folders each time you run LEGUP.
@@ -77,5 +77,5 @@ There is a chance that after reformatting, you may still see a bunch of problems
 To fix this, download this `LegupDefault.zip` attachment:
 [LegupDefault.zip](https://github.com/Bram-Hub/Legup/files/9293908/LegupDefault.zip). This contains `LegupDefault.xml`, which we will be using in the upcoming steps.
 
-Within IntelliJ, go to `File > Settings`. Then, in the pop up menu, go to `Editor > Code Style > Java`. Click on the little gear icon, then click on "Import Scheme > IntelliJ IDEA code style XML". Navigate to where you downloaded and unzipped `LegupDefault.xml` and click on it. Then, select "Apply". Now, when you reformat the code and then run Checkstyle, you should not have any problems.
+Within IntelliJ, go to `File > Settings`. Then, in the pop up menu, go to `Editor > Code Style > Java`. Click on the little gear icon, then click on `Import Scheme > IntelliJ IDEA code style XML`. Navigate to where you downloaded and unzipped `LegupDefault.xml` and click on it. Then, select "Apply". Now, when you reformat the code and then run Checkstyle, you should not have any problems.
 
