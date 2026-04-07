@@ -15,18 +15,18 @@ List of the rules for the puzzle
 
 ## Case Rules
 ### Name of the rule
-   Image of icon - use this format < img width="160" alt="image" src="url_of_image_in_the_repository" >  ( remove space between the command and the angle brackets. )
+   Image of icon - use this format `<img width="160" alt="image" src="url_of_image_in_the_repository">`  
 
    Description of the rule
 
 ## Contradiction Rules
 ### Name of the rule
-   Image of icon - use this format < img width="160" alt="image" src="url_of_image_in_the_repository" >  ( remove space between the command and the angle brackets. )
+   Image of icon - use this format `<img width="160" alt="image" src="url_of_image_in_the_repository">`
 
    Description of the rule
 
 ## Direct Rules
 ### Name of the rule
-   Image of icon - use this format < img width="160" alt="image" src="url_of_image_in_the_repository" >  ( remove space between the command and the angle brackets. )
+   Image of icon - use this format `<img width="160" alt="image" src="url_of_image_in_the_repository">`  
 
    Description of the rule
