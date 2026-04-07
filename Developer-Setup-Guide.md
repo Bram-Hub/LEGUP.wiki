@@ -26,7 +26,7 @@ Most of the work you will doing will be in your forked repository. Follow the fo
 ## Downloading the Project
 Once the link to your forked version has been copied, you must [clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) it onto your computer. 
 
-Navigate to your fork, click the green "Code" button, and then click on "Open in GitHub Desktop". After a few moments, GitHub Desktop should open and prompt you to clone the repository. The repository URL should already be filled in and the local path should, by default, be `C:\Users\your_username\Documents\GitHub\Legup`. You can change this local path if you want, but we don't recommend it. Click on the "Clone" button to clone the repository. Click on "Fetch Origin" to fetch from your fork.
+Navigate to your fork, click the green "Code" button, and then click on "Open in GitHub Desktop". After a few moments, GitHub Desktop should open and prompt you to clone the repository. The repository URL should already be filled in and the local path should, by default, be  ``C:\Users\your_username\Documents\GitHub\Legup``. You can change this local path if you want, but we don't recommend it. Click on the "Clone" button to clone the repository. Click on "Fetch Origin" to fetch from your fork.
 
 The one operation that GitHub Desktop cannot do is syncing your forked repository with the upstream repository. For information on how to do that, please refer to [GitHub's tutorial on syncing a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork).
 
@@ -51,7 +51,7 @@ NOTE: If the Legup.jar file or the build folder does not appear after running th
 Right click the `Legup.jar` file and then press "Run 'Legup.jar'" to launch your build of LEGUP.
 
 ## Update Work Directory
-After running LEGUP, you will be presented with the home screen. At the top left, you will see a "Settings" menu button. Select that button, and click the "Preferences" option in the drop-down menu. Once you are in preferences, you will see at the top your "Work Directory." For convenience, you can change this directory to "C:\Users\(your_username)\Documents\GitHub\Legup\puzzles files" directory to always have the puzzle files directory opened first, instead of having to manually go through the folders each time you run LEGUP.
+After running LEGUP, you will be presented with the home screen. At the top left, you will see a "Settings" menu button. Select that button, and click the "Preferences" option in the drop-down menu. Once you are in preferences, you will see at the top your "Work Directory." For convenience, you can change this directory to ``C:\Users\(your_username)\Documents\GitHub\Legup\puzzles files`` directory to always have the puzzle files directory opened first, instead of having to manually go through the folders each time you run LEGUP.
 
 ## Setting Up checkstyle within IntelliJ
 ### Installing the CheckStyle Plugin
