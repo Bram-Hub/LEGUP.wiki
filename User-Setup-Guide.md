@@ -6,7 +6,7 @@ Setting up the software is quite easy.
 2. Double click on the file to run it.
 
 ### Setup Guide for Linux
-Reference this website: https://askubuntu.com/questions/101746/how-can-i-execute-a-jar-file-from-the-terminal
+Reference this website: [Executing jar file in terminal](https://askubuntu.com/questions/101746/how-can-i-execute-a-jar-file-from-the-terminal)
 
 And that's it! But if you're still reading this, that means you probably ran into some problems. There are two troubleshooting guides: one for Windows and one for macOS.
 
