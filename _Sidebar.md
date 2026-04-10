@@ -29,6 +29,7 @@
     * [Pointers for Getting Started][pointers_for_getting_started]
     * [Guide to Implementing Puzzles][implementing_puzzles]
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
+    * [Goal Conditions][goal_conditions}
     * [Template for the Wiki][puzzle_template]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
     * [Test Suite Documentation][test_docs] 
@@ -53,6 +54,7 @@
 [pointers_for_getting_started]: https://github.com/Bram-Hub/Legup/wiki/Some-Pointers-for-Getting-Started
 [implementing_puzzles]: https://github.com/Bram-Hub/Legup/wiki/Implementing-Puzzles
 [implementing-puzzle-editor-functionality]: https://github.com/Bram-Hub/Legup/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle
+[goal_conditions]: https://github.com/Bram-Hub/LEGUP/wiki/Goal-Conditions
 [windows_installer_compilation]: https://github.com/Bram-Hub/Legup/wiki/Windows-Installer-Compilation
 [puzzle_editor_tutorial]: https://github.com/Bram-Hub/Legup/wiki/Puzzle-Editor-Tutorial
 [proof_editor_tutorial]: https://github.com/Bram-Hub/LEGUP/wiki/Proof-Editor-Tutorial
