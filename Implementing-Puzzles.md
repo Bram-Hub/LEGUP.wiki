@@ -998,6 +998,7 @@ public class NurikabeImporter extends PuzzleImporter {
                                     puzzle.getFactory()
                                             .importCell(cellList.item(i), nurikabeBoard);
                     goal.addCell(cell);
+                    nurikabeBoard.getCell(cell.getLocation()).setGoal(true);
                 }
                 puzzle.setGoal(goal);
             } else {
