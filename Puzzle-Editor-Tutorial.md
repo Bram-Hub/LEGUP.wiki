@@ -32,8 +32,7 @@ Some puzzles may have restrictions on the size of the board created. For example
 
 Once valid dimensions are given, an empty board is created. In the image below, a Nurikabe puzzle with 3 rows and 4 columns is created.
 
-<img width="800"  alt="puzzleeditorview" src="https://github.com/user-attachments/assets/27c134b7-6492-48d8-91b9-060342e99aa1" />
-
+<img width="596" height="560" alt="emptyBoard" src="https://github.com/user-attachments/assets/cca54c3d-c14c-4433-a970-4eabe59c6934" />
 
 To start adding rules, skip ahead to the Adding Rules section.
 
@@ -49,7 +48,7 @@ In the Rules section of the window, there are two types of elements that can be 
 
 Click on an element, then click on a corresponding cell in the grid to set the content of the cell to the selected element. For a nurikabe clue tile, clicking on the tile advances the value by one, while right-clicking decreases the value by one.
 
-<img width="916"  alt="addingRule" src="https://github.com/user-attachments/assets/d8a3fe25-6122-485b-93ae-ec78da469444" />
+<img width="596" height="560" alt="addingRule" src="https://github.com/user-attachments/assets/5d4fa9e9-ab4e-4159-a6f2-eefe199ca45a" />
 
 
 ## Saving the puzzle
