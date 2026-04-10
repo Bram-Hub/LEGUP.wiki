@@ -44,11 +44,23 @@ Click Edit Puzzle and select the premade puzzle file to edit. There are several 
 
 # Adding Rules
 
-In the Rules section of the window, there are two types of elements that can be added to a puzzle: Placeable elements and Non-placeable elements. Placeable elements are elements that the puzzle solver can edit. In our case, the player can toggle cells between white, black, and unknown. Non-placeable elements are tiles that the player cannot edit. The clue tiles are immutable by the player when they are solving the puzzle. Hovering over any tiles gives the name of the tile, along with a short description.
+Under the elements panel in the placeable tab each placeable tile is shown. Hovering over any tiles gives the name of the tile, along with a short description.
 
-Click on an element, then click on a corresponding cell in the grid to set the content of the cell to the selected element. For a nurikabe clue tile, clicking on the tile advances the value by one, while right-clicking decreases the value by one.
+Click on an element, then click on a corresponding cell in the grid to set the content of the cell to the selected element. For a number tile, clicking on the tile advances the value by one, while right-clicking decreases the value by one.
 
 <img width="596" height="560" alt="addingRule" src="https://github.com/user-attachments/assets/5d4fa9e9-ab4e-4159-a6f2-eefe199ca45a" />
+
+# Adding Goal Conditions
+
+Under the elements panel in the goal condition tab there are two dropdown boxes, goal type and goal data.
+
+<img width="593" height="560" alt="goalConditions" src="https://github.com/user-attachments/assets/9dc1c2c4-1c63-4356-a502-a43ed44ded36" />
+
+Select the goal type dropdown box and choose from the list to set the type of goal condition. Selecting the default option will result in the standard goal condition of finding all solutions to the puzzle or proving none exist.
+
+
+ 
+Once a goal type is chosen select the goal data dropdown box and choose a placeable element. Now if you select a cell in the grid, that cell will be made into a goal condition corresponding to the set goal type and data. In the editor goal condition tiles visually show their type and have a yellow outline, while when solving only the yellow outline is shown. The goal condition box above the board will show the puzzle's current  total goal condition, while hovering over a goal condition tile in the board will show its individual goal.     
 
 
 ## Saving the puzzle
