@@ -57,8 +57,6 @@ We then set the cell at position (2, 1) to black and "commit" it to the transiti
 
 Of course, this is not the only case where a black tile may be bottlenecked. Thus, we need to create more mock boards that will go through all possible cases of a black bottleneck. There are two more cases that the function tests: A black stuck in a corner, and a case where there is no black bottleneck at all. I would recommend reading through both of those cases as well.
 
-# Contradiction Rule
-Contradiction rules follow the same exact format as Direct Rules.
 
 # Case Rule
 Case rules are slightly different to test. Because a case rule is valid to use at any time, the test shouldn't check for the rule's validity. Instead, it checks that the number of cases is correct (if the case rule should create multiple cases) and that the newly created boards didn't magically change any tiles it shouldn't have. Read the BlackOrWhiteCaseRuleTest for an example.
