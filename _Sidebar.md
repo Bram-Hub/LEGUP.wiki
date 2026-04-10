@@ -29,7 +29,7 @@
     * [Pointers for Getting Started][pointers_for_getting_started]
     * [Guide to Implementing Puzzles][implementing_puzzles]
     * [Guide to Implementing the Puzzle Editor Functionality for a Puzzle][implementing-puzzle-editor-functionality]
-    * [Goal Conditions][goal_conditions}
+    * [Goal Conditions][goal_conditions]
     * [Template for the Wiki][puzzle_template]
     * [Native Binary Compilation Information for Windows][windows_installer_compilation]
     * [Test Suite Documentation][test_docs] 
