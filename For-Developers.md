@@ -24,6 +24,7 @@
         * [From text input (WIP)][initializing-an-empty-puzzle-from-text-input] - Shows how to interpret puzzles from a text based input. Need to add more code to show an example.  
      * [Implementing cell modification functionality][implementing-cell-modification-functionality] - shows how to allow for cell modification 
      * [Implementing the ability to save files][implementing-the-ability-to-save-files] - shows how to implement saving of files using the `PuzzleExporter`
+* [Goal Conditions][goals_conditions] - Explaining how to use goal conditions and how they are implemented 
 * [Template for the Wiki][puzzle_template] - A template for how to set up a wiki page for a puzzle.  
 * [Native Binary Compilation Information for Windows][windows_installer_compilation] - Shows how to compile the files on Windows using Launch4j.
 * [Test Suite Documentation][test_docs] - Where all the puzzle documentation for the test cases are.
@@ -58,7 +59,8 @@
 [implementing-cell-modification-functionality]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#implementing-cell-modification-functionality
 [implementing-the-ability-to-save-files]:https://github.com/Bram-Hub/LEGUP/wiki/Implementing-the-Puzzle-Editor-Functionality-for-a-Puzzle#implementing-the-ability-to-save-files
 
-[puzzle-files-importing-and-exporting]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#puzzle-files-importing-and-exporting 
+[puzzle-files-importing-and-exporting]: https://github.com/Bram-Hub/LEGUP/wiki/Implementing-Puzzles/_edit#puzzle-files-importing-and-exporting
+[goals_conditions]:https://github.com/Bram-Hub/LEGUP/wiki/Goal-Conditions  
 [puzzle_template]:https://github.com/Bram-Hub/LEGUP/wiki/Template-for-Puzzle-Wikis
 [windows_installer_compilation]: https://github.com/Bram-Hub/Legup/wiki/Windows-Installer-Compilation
 [test_docs]: https://github.com/Bram-Hub/LEGUP/wiki/Test-Suite-Docs
