@@ -17,7 +17,7 @@ If you're using Mac, refer to [this troubleshooting guide](https://github.com/Br
 Note: both setup guides assume that you have already downloaded the `Legup.jar` file.
 
 # Troubleshooting on Windows
-While the screenshots provided were taken on a laptop running Windows 10, these instructions should still work on Windows 7 and Windows 8 machines.
+While the screenshots provided were taken on a laptop running Windows 10, these instructions should still work on Windows 7 and Windows 8 and Windows 11 machines.
 
 ## Common Issues
 [Java is not installed](https://github.com/Bram-Hub/Legup/wiki/User-Setup-Guide/_edit#java-is-not-installed)
