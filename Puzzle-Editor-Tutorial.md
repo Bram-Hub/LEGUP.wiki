@@ -52,17 +52,18 @@ Click on an element, then click on a corresponding cell in the grid to set the c
 
 # Adding Goal Conditions
 
-Under the elements panel in the goal condition tab there are two dropdown boxes, goal type and goal data.
+Under the elements panel in the goal condition tab there are two dropdown boxes, goal type and goal data, as well as an assume solution checkbox.
 
-<img width="593" height="560" alt="goalConditions" src="https://github.com/user-attachments/assets/9dc1c2c4-1c63-4356-a502-a43ed44ded36" />
+<img width="593" height="560" alt="GoalTab" src="https://github.com/user-attachments/assets/8c81097a-758f-4082-a723-1793a069f924" />
 
 Select the goal type dropdown box and choose from the list to set the type of goal condition. Selecting the default option will result in the standard goal condition of finding all solutions to the puzzle or proving none exist.
-
 
  
 Once a goal type is chosen select the goal data dropdown box and choose a placeable element. Now if you select a cell in the grid, that cell will be made into a goal condition corresponding to the set goal type and data. In the editor goal condition tiles visually show their type and have a yellow outline, while when solving only the yellow outline is shown. The goal condition box above the board will show the puzzle's current  total goal condition, while hovering over a goal condition tile in the board will show its individual goal.     
 
+<img width="592" height="557" alt="Screenshot 2026-04-17 172410" src="https://github.com/user-attachments/assets/2e23e7c2-00dd-4075-a3e5-9bb8d6dcd1ce" />
 
+Select the assume solution checkbox if it is supposed to be assumed that the puzzle has a solution and leave unchecked if it is supposed to be assumed that there is no solution.
 ## Saving the puzzle
 
 Click the top left icon that says save as and choose a location to store the puzzle so that you can save your puzzle. 
