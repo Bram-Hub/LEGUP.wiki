@@ -772,7 +772,7 @@ the entire board.
 
 *Note.* Much of the following code makes heavy use of the Java AWT library, which is outside
 the purview of this guide. There is, though, no shortage of examples online and within LEGUP
-for its usage, to which we direct the reader.
+for its usage, as well as the [Guide to the UI](https://github.com/Bram-Hub/LEGUP/wiki/Guide-to-the-UI) wiki page, to which we direct the reader.
 
 LEGUP comes with two classes which will be especially useful here: `edu.rpi.legup.ui.boardview.GridElementView`
 and `edu.rpi.legup.ui.boardview.GridBoardView`. We will extend these classes for Nurikabe.
@@ -785,9 +785,6 @@ import java.awt.*;
 
 public class NurikabeElementView extends GridElementView {
 
-    private static final Font FONT = new Font("TimesRoman", Font.BOLD, 16);
-    private static final Color FONT_COLOR = Color.BLACK;
-
     public NurikabeElementView(NurikabeCell cell) {
         super(cell);
     }
@@ -799,45 +796,50 @@ public class NurikabeElementView extends GridElementView {
 
     @Override
     public void drawElement(Graphics2D graphics2D) {
+        Graphics2D g = (Graphics2D) graphics2D.create();
         NurikabeCell cell = (NurikabeCell) puzzleElement;
         NurikabeType type = cell.getType();
         if (type == NurikabeType.NUMBER) {
-            graphics2D.setStroke(new BasicStroke(1));
-            graphics2D.setColor(Color.WHITE);
-            graphics2D.fillRect(location.x, location.y, size.width, size.height);
+            g.setColor(UIManager.getColor("Nurikabe.white"));
+            g.fillRect(location.x, location.y, size.width, size.height);
 
-            graphics2D.setColor(Color.BLACK);
-            graphics2D.drawRect(location.x, location.y, size.width, size.height);
-
-            graphics2D.setColor(FONT_COLOR);
-            graphics2D.setFont(FONT);
-            FontMetrics metrics = graphics2D.getFontMetrics(FONT);
+            g.setColor(UIManager.getColor("Nurikabe.text"));
+            g.setFont(UIManager.getFont("Nurikabe.font"));
+            FontMetrics metrics = g.getFontMetrics(g.getFont());
             String value = String.valueOf(puzzleElement.getData());
             int xText = location.x + (size.width - metrics.stringWidth(value)) / 2;
             int yText = location.y + ((size.height - metrics.getHeight()) / 2) + metrics.getAscent();
-            graphics2D.drawString(String.valueOf(puzzleElement.getData()), xText, yText);
+            g.drawString(String.valueOf(puzzleElement.getData()), xText, yText);
         } else if (type == NurikabeType.BLACK) {
-            graphics2D.setStroke(new BasicStroke(1));
-            graphics2D.setColor(Color.BLACK);
-            graphics2D.fillRect(location.x, location.y, size.width, size.height);
+            g.setColor(UIManager.getColor("Nurikabe.black"));
+            g.fillRect(location.x, location.y, size.width, size.height);
         } else if (type == NurikabeType.WHITE) {
-            graphics2D.setStroke(new BasicStroke(1));
-            graphics2D.setColor(Color.WHITE);
-            graphics2D.fillRect(location.x, location.y, size.width, size.height);
-            graphics2D.setColor(Color.BLACK);
-            graphics2D.drawRect(location.x, location.y, size.width, size.height);
+            g.setColor(UIManager.getColor("Nurikabe.white"));
+            g.fillRect(location.x, location.y, size.width, size.height);
         } else if (type == NurikabeType.UNKNOWN) {
-            graphics2D.setStroke(new BasicStroke(1));
-            graphics2D.setColor(Color.LIGHT_GRAY);
-            graphics2D.fillRect(location.x, location.y, size.width, size.height);
-            graphics2D.setColor(Color.BLACK);
-            graphics2D.drawRect(location.x, location.y, size.width, size.height);
+            g.setColor(UIManager.getColor("Nurikabe.unknown"));
+            g.fillRect(location.x, location.y, size.width, size.height);
         }
+        g.dispose();
     }
 }
 ```
+The `drawElement()` method is looking for certain values for styling from the LookAndFeel via the
+calls to `UIManager.getColor()`, `UIManager.getInt()`, and `UIManager.getFont()`. We supply these
+values in the file `themes/FlatLaf.properties`. Here we add the following key-value pairs.
+```
+# Nurikabe
+Nurikabe.white = #FFF
+Nurikabe.black = #000
+Nurikabe.unknown = #C0C0C0
+Nurikabe.text = $Nurikabe.black
+Nurikabe.font = $Puzzle.font
+Nurikabe.borderColor = #000
+Nurikabe.borderWidth = 1
+```
+
 Any subclass of `GridElementView` must override `getPuzzleElement()` and return the corresponding
-`PuzzleElement`, and override `drawElement()`, where it can draw the cell appropriately.
+`PuzzleElement`, and override `drawElement()`, where it can draw the cell appropriately. 
 
 Now, we implement the general `NurikabeView`:
 ```java
