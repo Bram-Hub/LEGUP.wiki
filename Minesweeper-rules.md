@@ -14,33 +14,6 @@ The cycle of tiles is { Unset, Mine, Empty }. Left clicking on the tile will adv
 Notice: LEGUP minesweeper is a bit different from minesweeper on other platforms. In order to make it possible to do proofs, randomness and revealed information do not exist in LEGUP minesweeper.
 
 # LEGUP Proof Rules
-
-## Direct Rules
-
-### Finish With Mines
-
-![FinishWithMines](https://github.com/user-attachments/assets/1c29b91b-db9b-4017-9d93-110c96e80a63)
-
-For at least one of the numbers that the an unset cell sees, the amount of unset tiles plus the number of mine tiles in the number cell's vision must be equal to its number for the cell to be a mine.
-
-### Finish with Empty
-
-![FinishWithEmpty](https://github.com/user-attachments/assets/8d92030f-9885-48c7-a232-52cf1e9cb9eb)
-
-For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. 
-
-### Non Touching Shared Mine
-
-![NonSharedMine](https://github.com/user-attachments/assets/8691d6f4-db0f-4a44-9492-69744ced55ee)
-
-Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
-
-### Non Touching Shared Empty
-
-![NonSharedEmpty](https://github.com/user-attachments/assets/b4d8d5bd-19d0-4064-a4f2-0d8cb8068da0)
-
-Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
-
 ## Case Rules
 
 ### Mine Or Empty
@@ -59,12 +32,40 @@ Every possible way for the unset cells around a number to be filled with a mine 
 
 ### Too Few Mines
 
-![TooFewMines](https://github.com/user-attachments/assets/bebc98c3-988e-44d1-80a4-6a1fd8cd0656)
+<img width="300" alt="TooFewMines" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/contradictions/TooFewMines.png" />
 
 A number cell can not have less than it's number of mines around it
 
 ### Too Many Mines
 
-![TooManyMines](https://github.com/user-attachments/assets/f8b0b736-a19b-4979-933c-c58fa2f09e0c)
+<img width="300" alt="TooManyMines" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/contradictions/TooManyMines.png" />
 
 A number cell can not have more than it's number of mines around it
+
+## Direct Rules
+
+### Finish With Mines
+
+<img width="300" alt="FinishMines" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/direct/FinishWithMines.png" />
+
+For at least one of the numbers that the an unset cell sees, the amount of unset tiles plus the number of mine tiles in the number cell's vision must be equal to its number for the cell to be a mine.
+
+### Finish with Empty
+
+<img width="300" alt="FinishEmpty" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/direct/FinishWithEmpty.png" />
+
+For at least one of the numbers that an unset cell sees, the amount of mines that the number sees must be equal to its number for the unset cell to be empty. 
+
+### Non Touching Shared Mine
+
+<img width="300" alt="TooSharedMines" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/direct/NonSharedMine.png" />
+
+Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
+
+### Non Touching Shared Empty
+
+<img width="300" alt="NonSharedEmpty" src="https://github.com/Bram-Hub/LEGUP/blob/master/src/main/resources/edu/rpi/legup/images/minesweeper/direct/NonSharedEmpty.png" />
+
+Adjacent cells with numbers have the same difference in mines in their unshared regions as the difference in their numbers
+
+
