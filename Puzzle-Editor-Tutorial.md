@@ -59,7 +59,7 @@ Under the elements panel in the goal condition tab there are two dropdown boxes,
 Select the goal type dropdown box and choose from the list to set the type of goal condition. Selecting the default option will result in the standard goal condition of finding all solutions to the puzzle or proving none exist.
 
  
-Once a goal type is chosen select the goal data dropdown box and choose a placeable element. Now if you select a cell in the grid, that cell will be made into a goal condition corresponding to the set goal type and data. In the editor goal condition tiles visually show their type and have a yellow outline, while when solving only the yellow outline is shown. The goal condition box above the board will show the puzzle's current  total goal condition, while hovering over a goal condition tile in the board will show its individual goal.     
+Once a goal type is chosen select the goal data dropdown box and choose a placeable element. Now if you select a cell in the grid, that cell will be made into a goal condition corresponding to the set goal type and data. In the editor, goal condition tiles visually show their type and have a yellow outline, while when solving only the yellow outline is shown. The goal condition box above the board will show the puzzle's current total goal condition, while hovering over a goal condition tile in the board will show its individual goal.     
 
 <img width="592" height="557" alt="Screenshot 2026-04-17 172410" src="https://github.com/user-attachments/assets/2e23e7c2-00dd-4075-a3e5-9bb8d6dcd1ce" />
 
