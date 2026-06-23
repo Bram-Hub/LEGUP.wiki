@@ -9,7 +9,7 @@ This page aims to be an overview of how LEGUP's UI is structured and present a s
 - [The Tree and Board](#the-tree-and-board)
 
 ## Libraries
-LEGUP is made with `Swing`, itself built on `AWT`. Some background knowledge of this library will prove very helpful as its procedures and quirks are likely to result in painful debugging when used haphazardly. It is highly recommended that you familiarize yourself with Swing beforehand, such as with <a href="https://www.geeksforgeeks.org/java/introduction-to-java-swing/">this article</a>.
+LEGUP is made with `Swing`, itself built on `AWT`. Some background knowledge of this library will prove very helpful as its procedures and quirks are likely to result in painful debugging when used haphazardly. It is highly recommended that you familiarize yourself with Swing beforehand, such as with <a href="https://docs.oracle.com/javase/tutorial/uiswing/index.html/">these tutorials</a>.
 
 `FlatLaf` is used for the program's `LookAndFeel`. Documentation can be found <a href="https://www.formdev.com/flatlaf/">here</a>.
 `FlatLaf Extras` is used for rendering SVG images, which is itself dependent on `JSVG`.
