@@ -24,12 +24,6 @@ been closed by a contradiction rule, verus an "open" one that has not. A "comple
 one whose board holds a valid, proven solution to the puzzle, versus an "incomplete" leaf that
 has not.
 
-Any goal type that refers to "assuming a solution exists" can have an additional field specified
-in the xml goal element (assumeSolution="true"). This will allow for the proof to be shortened, and
-change the text of the goal to "Prove that if there is a solution, then...". This defaults to false
-if the field is not present. It is not accounted for in other goalTypes, where it either wouldn't
-make a difference (i.e. PROVE_MULTIPLE_CELL_VALUE) or would make no sense (i.e. PROVE_NO_SOLUTION)
-
 | **GoalType**                    | **Goal**                                                                             | **Conditions of proof tree**                                                                                                    |
 |---------------------------------|--------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
 | **DEFAULT**                     | Prove all possible solutions, or prove none exist                                    | Every open leaf is a complete one                                                                                               |
