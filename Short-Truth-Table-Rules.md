@@ -13,6 +13,27 @@ There are different final evaluations of logical arguments (collections of premi
 * Tautology: It is not possible for the statement in question to be false. To prove this, you can suppose the statement in question is false and derive a contradiction.
 * Contradiction: It is not possible for the statement to be true. To prove this, you can suppose the statement in question is true and derive a contradiction (which, in this sense, means that if the statement is true then some other statement or variable is assigned both true and false according to the Contradiction Rules later on).
 
+## Creating a Short Truth Table Puzzle
+
+Enter each claim on a separate line.
+
+Use the following symbols for logical operators:
+
+| Symbol | Meaning |
+|--------|---------|
+| `~` | Negation |
+| `|` | Disjunction |
+| `^` | Conjunction |
+| `>` | Conditional |
+| `-` | Biconditional |
+
+For example, to enter the claims "P implies Q" and "not P":
+
+    P > Q
+    ~P
+
+Each line represents a separate claim.
+
 ## Puzzle Instructions
 
 In LEGUP Short Truth Table, rather than annotating statements with truth values, we’ll turn the statements green (True) or red (False). The truth value of a statement is indicated by the truth value of its outermost operator. The truth values of operators and variables are linked to one another according to the rules in the following sections.
