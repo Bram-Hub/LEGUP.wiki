@@ -9,3 +9,5 @@ These are the existing test suite docs:
 # [Star Battle Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Star-Battle-Test-Suite-Docs)
 
 # [Light Up Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Light-Up-Test-Suite-Docs)
+
+# [Fillapix Test Suite Docs](https://github.com/Bram-Hub/LEGUP/wiki/Fillapix-Test-Suite-Docs)
