@@ -109,24 +109,24 @@ B X X X --> B X X X
 ### Touching Corners - FPIX-BASC-0005
 Test Case 1 - 4x4Differ7Up1Test:  
 B B B W --> B B B W  
-B 6 X B --> B 6 X B  
-X X 7 B --> W X 7 B  
+B 6 X B ---> B 6 X B  
+X X 7 B ---> W X 7 B  
 W B B X --> W B B B  
 
 * Checks if the rule correctly detects that there is a difference of 1 between the value cells on a 4x4 board. This means that since the 6-value cell has 4 black cells, the 7-value cell needs to go from 4 to 5 black cells.
 
 Test Case 2 - 4x4Differ6Up1Test:  
 B B W W --> B B W W  
-W 6 X B --> W 6 X B  
-X X 7 B --> B X 7 B  
-W B B X --> W B B W  
+W 6 X B ---> W 6 X B  
+X X 7 B ----> B X 7 B  
+W B B X ---> W B B W  
 
 * Checks if the rule correctly detects that there is a difference of 1 between the value cells on a 4x4 board. This means that since the 7-value cell has 4 black cells, the 6-value cell needs to go from 2 to 3 black cells.
 
 Test Case 3 - 4x4Differ7Up2Test:  
 B B B W --> B B B W  
-B 6 X B --> B 6 X B  
-X X 7 B --> W X 7 B  
+B 6 X B ---> B 6 X B  
+X X 7 B ---> W X 7 B  
 W B X X --> W B B B  
 
 * Checks if the rule correctly detects that there is a difference of 2 between the value cells on a 4x4 board. This means that since the 6-value cell has 4 black cells, the 7-value cell needs to go from 3 to 5 black cells.
@@ -134,14 +134,14 @@ W B X X --> W B B B
 Test Case 4 - 4x4FalseMatchBlackTest:  
 B B B W --> B B B W  
 W 6 X B --> W 6 X B  
-X X 7 B --> B X 7 B  
+X X 7 B ---> B X 7 B  
 W B B X --> W B B W  
 
 * Checks if the rule correctly detects a false application of the difference of 1 between the value cells on a 4x4 board. This means that the board starts correctly with the 6-value cell having 3 black cells and the 7-value cell having 4 black cells. However, this application has the 6-value cell obtain 4 black cells, falsely applying the value cell difference.
 
 Test Case 5 - 4x4FalseOverBlackTest:  
 B B W W --> B B W W  
-B 6 X B --> B 6 X B  
+B 6 X B ---> B 6 X B  
 W X 7 B --> W X 7 B  
 W B B X --> W B B B  
 
