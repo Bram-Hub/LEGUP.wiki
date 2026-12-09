@@ -116,9 +116,9 @@ W B B X --> W B B B
 * Checks if the rule correctly detects that there is a difference of 1 between the value cells on a 4x4 board. This means that since the 6-value cell has 4 black cells, the 7-value cell needs to go from 4 to 5 black cells.
 
 Test Case 2 - 4x4Differ6Up1Test:  
-B B W W --> B B W W
-W 6 X B --> W 6 X B
-X X 7 B --> B X 7 B
+B B W W --> B B W W  
+W 6 X B --> W 6 X B  
+X X 7 B --> B X 7 B  
 W B B X --> W B B W  
 
 * Checks if the rule correctly detects that there is a difference of 1 between the value cells on a 4x4 board. This means that since the 7-value cell has 4 black cells, the 6-value cell needs to go from 2 to 3 black cells.
