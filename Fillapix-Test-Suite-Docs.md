@@ -141,9 +141,9 @@ W B B X --> W B B W
 
 Test Case 5 - 4x4FalseOverBlackTest:  
 B B W W --> B B W W  
-B 6 X B ---> B 6 X B  
-W X 7 B --> W X 7 B  
-W B B X --> W B B B  
+B 6 X B ----> B 6 X B  
+W X 7 B ---> W X 7 B  
+W B B X ---> W B B B  
 
 * Checks if the rule correctly detects a false application of the difference of 1 between the value cells on a 4x4 board. This means that the board starts correctly with the 6-value cell having 3 black cells and the 7-value cell having 4 black cells. However, this application has the 7-value cell obtain 5 black cells, falsely applying the value cell difference.
 
